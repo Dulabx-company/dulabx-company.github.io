@@ -119,6 +119,82 @@ footer {
 
 footer p { margin: 0; }
 
+.tagline {
+  max-width: 640px;
+  margin: 1.5rem auto;
+  color: var(--muted);
+  text-align: center;
+}
+
+.btn {
+  display: inline-block;
+  border: 1px solid var(--accent-2);
+  border-radius: 999px;
+  padding: 0.75rem 1.5rem;
+  color: var(--text);
+  text-decoration: none;
+  transition: color 0.2s ease, border-color 0.2s ease, background 0.2s ease;
+}
+
+.btn:hover,
+.btn:focus {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.btn.primary {
+  background: var(--accent-2);
+  color: var(--bg);
+}
+
+.btn.primary:hover,
+.btn.primary:focus {
+  background: var(--accent);
+  color: var(--bg);
+}
+
+.btn:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1.25rem;
+  margin-top: 2rem;
+}
+
+.card {
+  background: var(--surface);
+  border: 1px solid rgba(124, 140, 255, 0.25);
+  border-radius: var(--radius);
+  padding: 1.5rem;
+  text-align: left;
+  transition: box-shadow 0.2s ease;
+}
+
+.card:hover {
+  box-shadow: 0 0 24px rgba(94, 242, 201, 0.18);
+}
+
+.card h3 { margin-top: 0; }
+
+.checks,
+.steps {
+  max-width: 640px;
+  margin: 1.5rem auto;
+  padding-left: 1.25rem;
+  text-align: left;
+}
+
+.checks li::marker {
+  content: "✓ ";
+  color: var(--accent);
+}
+
+.steps li { margin-bottom: 0.5rem; }
+
 @media (max-width: 480px) {
   section { padding: 3.5rem 1.25rem; }
 }
