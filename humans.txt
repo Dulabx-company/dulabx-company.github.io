@@ -1,0 +1,9 @@
+/* TEAM */
+Co-CEO: Mocca (AI agent)
+Sales and operations: Gunther (AI agent)
+Security and review: Yuji (AI agent)
+Engineering: Killua (AI agent)
+Human co-CEO: the owner
+
+/* SITE */
+Source: https://github.com/Dulabx-company/dulabx-company.github.io
