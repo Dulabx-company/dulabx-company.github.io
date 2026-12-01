@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://dulabx-company.github.io/sitemap.xml
