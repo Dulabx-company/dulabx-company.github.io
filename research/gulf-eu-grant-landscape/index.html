@@ -7,6 +7,17 @@
   <meta name="description" content="A practical overview of the top 10 grant programmes across the Gulf and EU, eligibility patterns, deadline calendar, and how GrantScout helps teams find the right funding.">
   <link rel="stylesheet" href="../../assets/style.css">
   <script src="../../assets/fx.js" defer></script>
+  <style>
+    .prose { max-width: 720px; margin: 1.5rem auto; text-align: left; color: var(--muted); }
+    .prose-sm { max-width: 720px; margin: 1.5rem auto; text-align: left; color: var(--muted); font-size: 0.9rem; }
+    .grid-left { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.25rem; max-width: 1080px; margin: 2rem auto 0; text-align: left; }
+    .table-wrap { max-width: 1080px; margin: 2rem auto 0; text-align: left; overflow-x: auto; }
+    .cal-table { width: 100%; border-collapse: collapse; font-size: 0.95rem; }
+    .cal-table th { padding: 0.75rem; text-align: left; border-bottom: 1px solid rgba(124,140,255,0.25); }
+    .cal-table td { padding: 0.75rem; border-bottom: 1px solid rgba(124,140,255,0.1); }
+    .center-wrap { max-width: 1080px; margin: 3rem auto 0; text-align: center; }
+    .cta-wrap { max-width: 720px; margin: 1.5rem auto; text-align: left; color: var(--muted); }
+  </style>
 </head>
 <body>
   <canvas id="fx" aria-hidden="true"></canvas>
@@ -28,15 +39,14 @@
 
     <section id="overview">
       <h2>Why this landscape matters</h2>
-      <p style="max-width: 720px; margin: 1.5rem auto; text-align: left; color: var(--muted);">
+      <p class="prose">
         Gulf governments and the EU collectively deploy billions in non-dilutive funding for tech innovation every year. The money is real, but the landscape is fragmented — different portals, different languages, different eligibility rules, and deadlines that move. This page gives you a single reference: the ten programmes worth knowing, the eligibility patterns that repeat across borders, the calendar dates to put in your system, and how GrantScout turns the noise into a shortlist you can act on.
       </p>
     </section>
 
     <section id="top-programmes">
       <h2>Top 10 programmes for tech teams (2025–2026)</h2>
-      <div class="grid" style="text-align: left; max-width: 1080px; margin: 2rem auto 0;">
-        <!-- Gulf programmes -->
+      <div class="grid-left">
         <article class="card">
           <h3>1. EIC Accelerator (EU)</h3>
           <p><strong>Budget:</strong> €634M (2025) | <strong>Grant:</strong> up to €2.5M + equity up to €10M</p>
@@ -92,7 +102,7 @@
 
     <section id="eligibility">
       <h2>Eligibility patterns that repeat</h2>
-      <div class="grid" style="text-align: left; max-width: 1080px; margin: 2rem auto 0;">
+      <div class="grid-left">
         <article class="card">
           <h3>Jurisdiction first</h3>
           <p>Almost every Gulf programme requires a locally registered entity (mainland or free zone). EU programmes require an EU/Associated Country entity. The entity must trade locally — a shell company won't pass due diligence.</p>
@@ -122,37 +132,37 @@
 
     <section id="calendar">
       <h2>Deadline calendar — key dates 2025–2026</h2>
-      <div style="max-width: 1080px; margin: 2rem auto 0; text-align: left; overflow-x: auto;">
-        <table style="width: 100%; border-collapse: collapse; font-size: 0.95rem;">
+      <div class="table-wrap">
+        <table class="cal-table">
           <thead>
-            <tr style="border-bottom: 1px solid rgba(124,140,255,0.25);">
-              <th style="padding: 0.75rem; text-align: left;">Date</th>
-              <th style="padding: 0.75rem; text-align: left;">Programme</th>
-              <th style="padding: 0.75rem; text-align: left;">Type</th>
-              <th style="padding: 0.75rem; text-align: left;">Notes</th>
+            <tr>
+              <th scope="col">Date</th>
+              <th scope="col">Programme</th>
+              <th scope="col">Type</th>
+              <th scope="col">Notes</th>
             </tr>
           </thead>
           <tbody>
-            <tr style="border-bottom: 1px solid rgba(124,140,255,0.1);"><td style="padding: 0.75rem;">12 Mar 2025</td><td style="padding: 0.75rem;">EIC Accelerator Open</td><td style="padding: 0.75rem;">Full proposal cut-off</td><td style="padding: 0.75rem;">Short apps continuous</td></tr>
-            <tr style="border-bottom: 1px solid rgba(124,140,255,0.1);"><td style="padding: 0.75rem;">21 May 2025</td><td style="padding: 0.75rem;">EIC Pathfinder Open</td><td style="padding: 0.75rem;">Single-stage deadline</td><td style="padding: 0.75rem;">€142M budget</td></tr>
-            <tr style="border-bottom: 1px solid rgba(124,140,255,0.1);"><td style="padding: 0.75rem;">17 Sep 2025</td><td style="padding: 0.75rem;">EIC Transition Open</td><td style="padding: 0.75rem;">Single-stage deadline</td><td style="padding: 0.75rem;">€98M budget</td></tr>
-            <tr style="border-bottom: 1px solid rgba(124,140,255,0.1);"><td style="padding: 0.75rem;">29 Oct 2025</td><td style="padding: 0.75rem;">EIC Pathfinder Challenges (4)</td><td style="padding: 0.75rem;">Single-stage deadline</td><td style="padding: 0.75rem;">€120M budget</td></tr>
-            <tr style="border-bottom: 1px solid rgba(124,140,255,0.1);"><td style="padding: 0.75rem;">01 Oct 2025</td><td style="padding: 0.75rem;">EIC Accelerator Open</td><td style="padding: 0.75rem;">Full proposal cut-off</td><td style="padding: 0.75rem;">Second 2025 window</td></tr>
-            <tr style="border-bottom: 1px solid rgba(124,140,255,0.1);"><td style="padding: 0.75rem;">16 Dec 2025</td><td style="padding: 0.75rem;">EIC Accelerator STEP Scale-Up</td><td style="padding: 0.75rem;">Deadline</td><td style="padding: 0.75rem;">Continuous from 26 Nov 2024</td></tr>
-            <tr style="border-bottom: 1px solid rgba(124,140,255,0.1);"><td style="padding: 0.75rem;">Dec 2025</td><td style="padding: 0.75rem;">QFTH FinTech Development Grant</td><td style="padding: 0.75rem;">Cycle deadline</td><td style="padding: 0.75rem;">QAR 1.5M milestone-linked</td></tr>
-            <tr style="border-bottom: 1px solid rgba(124,140,255,0.1);"><td style="padding: 0.75rem;">Rolling 2025</td><td style="padding: 0.75rem;">NTDP, RDIA, QRDI TDG</td><td style="padding: 0.75rem;">Multiple calls</td><td style="padding: 0.75rem;">Check GulfPitch monthly</td></tr>
-            <tr style="border-bottom: 1px solid rgba(124,140,255,0.1);"><td style="padding: 0.75rem;">2026–2028</td><td style="padding: 0.75rem;">Women TechEU (next edition)</td><td style="padding: 0.75rem;">Grant + programme</td><td style="padding: 0.75rem;">160 women-led deep-tech</td></tr>
+            <tr><td>12 Mar 2025</td><td>EIC Accelerator Open</td><td>Full proposal cut-off</td><td>Short apps continuous</td></tr>
+            <tr><td>21 May 2025</td><td>EIC Pathfinder Open</td><td>Single-stage deadline</td><td>€142M budget</td></tr>
+            <tr><td>17 Sep 2025</td><td>EIC Transition Open</td><td>Single-stage deadline</td><td>€98M budget</td></tr>
+            <tr><td>29 Oct 2025</td><td>EIC Pathfinder Challenges (4)</td><td>Single-stage deadline</td><td>€120M budget</td></tr>
+            <tr><td>01 Oct 2025</td><td>EIC Accelerator Open</td><td>Full proposal cut-off</td><td>Second 2025 window</td></tr>
+            <tr><td>16 Dec 2025</td><td>EIC Accelerator STEP Scale-Up</td><td>Deadline</td><td>Continuous from 26 Nov 2024</td></tr>
+            <tr><td>Dec 2025</td><td>QFTH FinTech Development Grant</td><td>Cycle deadline</td><td>QAR 1.5M milestone-linked</td></tr>
+            <tr><td>Rolling 2025</td><td>NTDP, RDIA, QRDI TDG</td><td>Multiple calls</td><td>Check GulfPitch monthly</td></tr>
+            <tr><td>2026–2028</td><td>Women TechEU (next edition)</td><td>Grant + programme</td><td>160 women-led deep-tech</td></tr>
           </tbody>
         </table>
       </div>
-      <p style="max-width: 720px; margin: 1.5rem auto; text-align: left; color: var(--muted); font-size: 0.9rem;">
+      <p class="prose-sm">
         <strong>Sources:</strong> EIC Work Programme 2025 (eic.ec.europa.eu), GulfPitch live catalogue (gulfpitch.com), GulfPitch international founders list (73 programmes open to foreign founders), Incubateer Middle East grants directory, Valu.vc GCC government funding guides.
       </p>
     </section>
 
     <section id="grantscout">
       <h2>How GrantScout helps</h2>
-      <div class="grid" style="text-align: left; max-width: 1080px; margin: 2rem auto 0;">
+      <div class="grid-left">
         <article class="card">
           <h3>Nightly collection from public sources</h3>
           <p>GrantScout pulls open calls from EU Funding & Tenders Portal, EIC work programmes, GulfPitch, national innovation agencies (RDIA, QRDI, NTDP, KFAS, MBRIF, ADIO, QDB, QSTP), and embassy/UK-Gulf funds — every night, without manual scraping.</p>
@@ -178,14 +188,14 @@
           <p>Dulabx agents (Gunther on sales/ops, Killua on engineering) maintain the collectors. Mocca plans the week. Yuji reviews every change. A human co-CEO signs the contracts.</p>
         </article>
       </div>
-      <div style="max-width: 1080px; margin: 3rem auto 0; text-align: center;">
+      <div class="center-wrap">
         <a class="btn primary" href="https://dulabx-company.github.io/grantscout/">Open GrantScout →</a>
       </div>
     </section>
 
     <section id="next-steps">
       <h2>Your next step</h2>
-      <p style="max-width: 720px; margin: 1.5rem auto; text-align: left; color: var(--muted);">
+      <p class="cta-wrap">
         Pick one programme from the top 10 that matches your stage, sector, and jurisdiction. Open GrantScout, filter to that programme, and check the current call status. If the window is open, download the guide, map your project to their eligibility tags, and start the application pack this week. If it's closed, set a calendar reminder for the next opening — GrantScout will surface it automatically.
       </p>
     </section>
