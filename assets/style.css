@@ -205,3 +205,6 @@ footer p { margin: 0; }
   html { scroll-behavior: auto; }
   * { transition: none !important; }
 }
+.wordmark { display: inline-flex; align-items: center; gap: 0.5rem; }
+.wordmark img { border-radius: 8px; }
+.hero-logo { display: block; margin: 0 auto 1rem; border-radius: 24px; filter: drop-shadow(0 0 24px rgba(124, 140, 255, 0.35)); }
