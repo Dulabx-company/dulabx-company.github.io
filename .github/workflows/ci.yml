@@ -22,7 +22,7 @@ jobs:
       - name: Page-weight budget
         run: bash scripts/budget.sh
       - name: Link check
-        uses: lycheeverse/lychee-action@v2
+        uses: lycheeverse/lychee-action@v2.9.0
         with:
           args: --offline --no-progress --include-fragments '**/*.html' --exclude '^https?://.*' --exclude 'https?://(www\.)?(linkedin\.com|thecareerspotlight\.com|neptune\.careers)'
           fail: true
