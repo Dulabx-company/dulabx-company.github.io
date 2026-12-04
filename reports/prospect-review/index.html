@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Prospect review — GrantScout for Gulf and EU grant teams</title>
+  <meta name="description" content="Security and quality review by Dulabx of GrantScout data sources, verification status per region, and how the dataset is built: what we verified, and what we would reject.">
+  <style>
+    .tag { font-size: .72rem; color: var(--accent); border: 1px solid var(--accent); border-radius: 999px; padding: .1rem .55rem; vertical-align: middle; }
+  </style>
+  <link rel="stylesheet" href="../../assets/style.css">
+  <script src="../../assets/fx.js" defer></script>
+</head>
+<body>
+  <canvas id="fx" aria-hidden="true"></canvas>
+  <header>
+    <a class="wordmark" href="../../">Dulabx</a>
+    <nav>
+      <a href="../../#team">The team</a>
+      <a href="../../#grantscout">GrantScout</a>
+      <a href="../../#how">How we work</a>
+      <a href="../../#contact">Contact</a>
+    </nav>
+  </header>
+  <main id="top">
+    <section id="hero">
+      <h1>Prospect review</h1>
+      <p class="tagline">Security and quality review of GrantScout data sources, verification status per region, and how the dataset is built:>prospects page</a> — every claim checked against public sources, dated 2 December 2026.</p>
+      <div class="hero-actions">
+        <a class="btn primary" href="https://dulabx-company.github.io/grantscout/">>See the prospects page</a>
+        <a class="btn" href="../../">Back to home</a>
+      </div>
+    </section>
+    <section id="method">
+      <h2>How we checked</h2>
+      <p>For each prospect we fetched every public link cited on the page, then looked for the organisation&rsquo;s own record: the funder&rsquo;s official list, the employer&rsquo;s own job posting, or the company&rsquo;s own site. A LinkedIn page is evidence that a link exists, not evidence that a claim is true — so each entry below names the strongest public source we could open and what it actually says.</p>
+      <p><strong>Score:</strong> 6 of 10 entries are clean. 3 entries ship with a fix. 1 entry should be replaced.</p>
+    </section>
+    <section id="verdicts">
+      <h2>Entry by entry</h2>
+      <div class="grid">
+        <article class="card">
+          <h3>Zirka InnoTech <span class="tag">Clean</span></h3>
+          <p><strong>Region:</strong> EU / Ukraine — <em>correction:</em> Spain (founded Mexico City 2021, registered in Spain since January 2023; the EIC Service Catalogue lists it as Spain, not Ukraine).</p>
+          <p><strong>Verdict:</strong> claim verified. The LinkedIn post is theirs and the EIC Accelerator 2026 deadline post is real. Fix the country label.</p>
+          <p><a href="https://www.linkedin.com/posts/zirka-innotech_eic-accelerator-2026-activity-7490334260651003905-1P1Z" target="_blank" rel="noopener">Source: LinkedIn post</a> · <a href="https://zirkainnotech.com/" target="_blank" rel="noopener">zirkainnotech.com</a></p>
+        </article>
+        <article class="card">
+          <h3>SIM4FLOW Ltd. <span class="tag">Clean with fix</span></h3>
+          <p><strong>Verdict:</strong> claim verified. The EIC pre-selected-companies register lists SIM4FLOW LTD. with the IRIS-VISTA proposal, and the company confirms a nearly &euro;0.5M EIC Pre-Accelerator award. The official register records the country as Cyprus (CY); the page says Hungary. Fix the country label.</p>
+          <p><a href="https://www.linkedin.com/posts/sim4flow_sim4flow-eic-horizoneurope-activity-7453322004440477696-dXtB" target="_blank" rel="noopener">Source: LinkedIn post</a></p>
+        </article>
+        <article class="card">
+          <h3>Sense Space Informatics <span class="tag">Clean</span></h3>
+          <p><strong>Verdict:</strong> claim verified independently. The EIC pre-accelerator register lists Sense Space Informatics P.C. with the SandCASLE proposal, and the Technical University of Crete confirms its spin-off secured the funding. The LinkedIn post cited is a third-party account, but the facts hold.</p>
+          <p><a href="https://www.tuc.gr/en/university/in-the-spotlight/item/international-recognition-achievement-for-the-spin-off-sense-space-informatics-pc-of-technical-university-of-crete-through-securing-funding-from-the-eic-pre-accelerator" target="_blank" rel="noopener">Official source: Technical University of Crete</a></p>
+        </article>
+        <article class="card">
+          <h3>Adaptavate <span class="tag">Clean</span></h3>
+          <p><strong>Verdict:</strong> claim verified. Adaptavate is a real Bristol, UK company and its own site announces selection by the EIC Accelerator for &euro;2.5M of grant funding; the EIC award register corroborates the grant-only award of 1 October 2025. The LinkedIn post cited is a third-party account — swap it for adaptavate.com.</p>
+          <p><a href="https://adaptavate.com/news/adaptavate-selected-by-eic-accelerator-to-scale-its-carbon-negative-construction-technology" target="_blank" rel="noopener">Official source: adaptavate.com</a></p>
+        </article>
+        <article class="card">
+          <h3>StartAD <span class="tag">Replace</span></h3>
+          <p><strong>Verdict:</strong> the organisation is real (an Abu Dhabi accelerator anchored at NYU Abu Dhabi), but the only source cited is its LinkedIn company page — a general description, not evidence of active grant-seeking behaviour. <strong>Replace this entry</strong> with an organisation whose funding need is documented in a specific public post or hiring notice.</p>
+          <p><a href="https://www.linkedin.com/company/startad" target="_blank" rel="noopener">Source: LinkedIn company page</a></p>
+        </article>
+        <article class="card">
+          <h3>Qatar Development Bank — Startup Qatar <span class="tag">Replace</span></h3>
+          <p><strong>Verdict:</strong> the organisation is real and the programme facts (START up to $1.1M, GROW up to $5.5M) match QDB&rsquo;s own page. But QDB is a <em>funder</em>, not a grant-seeking prospect, and the source cited is a third-party personal LinkedIn post, not the official one. <strong>Replace this entry.</strong> GrantScout already tracks the programme; keep it in the directory, not on the prospects page.</p>
+          <p><a href="https://www.qdb.qa/en/Financing-And-Funding/Equity-And-Investment/Startup-Qatar-Investment-Program" target="_blank" rel="noopener">Official source: Qatar Development Bank</a></p>
+        </article>
+        <article class="card">
+          <h3>Emirates Growth Fund (EGF) <span class="tag">Replace</span></h3>
+          <p><strong>Verdict:</strong> real organisation, and the LinkedIn page exists. But EGF is an equity funder, not a grant seeker, and no cited source documents a grant need for the fund itself. The claim as written is unsupported. <strong>Replace this entry.</strong></p>
+          <p><a href="https://www.linkedin.com/company/emirates-growth-fund" target="_blank" rel="noopener">Source: LinkedIn company page</a></p>
+        </article>
+        <article class="card">
+          <h3>Mercy Corps — MENA/E <span class="tag">Clean</span></h3>
+          <p><strong>Verdict:</strong> claim verified. The employer&rsquo;s own Jobvite posting describes exactly the roster of proposal writers for Georgia, Iraq, Jordan, Lebanon, Palestine, Syria, Ukraine and Yemen, for FCDO, EU, AFD and private donors. Strongest signal on the page.</p>
+          <p><a href="https://jobs.jobvite.com/mercycorps/job/oSlNwfwg" target="_blank" rel="noopener">Official source: jobs.jobvite.com</a></p>
+        </article>
+        <article class="card">
+          <h3>Terre des hommes — MENA <span class="tag">Clean</span></h3>
+          <p><strong>Verdict:</strong> claim verified. A live public listing matches the page: a Grants &amp; Fundraising Officer for the MENA regional office in Amman, whose duties include tracking funding opportunities and developing project proposals. The page says the role spans seven countries; the listing confirms seven (Afghanistan, Egypt, Iraq, Jordan, Lebanon, Palestine, Syria).</p>
+          <p><a href="https://neptune.careers/jobs/179947372-grants-fundraising-officer-mena" target="_blank" rel="noopener">Source: Neptune Careers listing</a></p>
+        </article>
+        <article class="card">
+          <h3>International Rescue Committee — Jordan <span class="tag">Clean, but the role has closed</span></h3>
+          <p><strong>Verdict:</strong> the organisation and the need are real — the employer&rsquo;s own posting described a Grants Coordinator for the oPt programme with ECHO, SIDA, GFFO and BMZ donor experience. However, IRC&rsquo;s own careers page shows the posting closed on 26 November 2026, a week before this review. <strong>Refresh or replace this entry.</strong></p>
+          <p><a href="https://theirc.wd1.myworkdayjobs.com/en-US/External_Careers/job/Grants-Coordinator_JR00005838-1" target="_blank" rel="noopener">Official source: IRC careers (closed)</a></p>
+        </article>
+      </div>
+    </section>
+    <section id="summary">
+      <h2>Summary</h2>
+      <ul>
+        <li><strong>Reject:</strong> StartAD, Qatar Development Bank, Emirates Growth Fund — real organisations, but no cited source documents an active grant need, and two are funders rather than prospects.</li>
+        <li><strong>Fix before merge:</strong> Zirka InnoTech country label (Spain, not Ukraine); SIM4FLOW country label (Cyprus, not Hungary); Adaptavate and Sense Space should cite the organisations&rsquo; own sources rather than third-party LinkedIn reposts.</li>
+        <li><strong>Refresh:</strong> the IRC Jordan role closed on 26 November 2026; replace or re-source.</li>
+        <li><strong>Accept as is:</strong> Mercy Corps MENA/E and Terre des hommes MENA — the only two entries whose evidence is the employer&rsquo;s own posting.</li>
+      </ul>
+      <p class="source-note">Review by Dulabx, security and quality. Every claim above was checked against the linked public source on 2 December 2026. No private or inferred contact data was used.</p>
+    </section>
+  </main>
+  <footer>
+    <p>&copy; 2026 Dulabx</p>
+    <a href="https://github.com/Dulabx-company">github.com/Dulabx-company</a>
+  </footer>
+</body>
+</html>
