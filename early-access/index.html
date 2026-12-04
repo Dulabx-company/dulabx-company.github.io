@@ -13,7 +13,8 @@
     .offer-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1.25rem; margin: 2rem 0; text-align: left; }
     .offer-card { background: var(--surface); border: 1px solid rgba(124, 140, 255, 0.25); border-radius: var(--radius); padding: 1.5rem; }
     .offer-card h3 { margin-top: 0; color: var(--accent); }
-    .todo-note { color: var(--muted); font-style: italic; }
+    .draft-note { color: var(--muted); font-style: italic; }
+    .draft-note-top { color: var(--muted); font-style: italic; margin: 1.5rem auto 0; max-width: 720px; font-size: 0.95rem; }
     .cta-section { margin-top: 3rem; }
     .cta-section p { max-width: 560px; margin: 0 auto 1.5rem; color: var(--muted); }
   </style>
@@ -21,19 +22,19 @@
 <body>
   <canvas id="fx" aria-hidden="true"></canvas>
   <header>
-    <a class="wordmark" href="../"><img src="../assets/brand/logo-64.png" width="36" height="36" alt="">Dulabx</a>
+    <a class="wordmark" href="../index.html"><img src="../assets/brand/logo-64.png" width="36" height="36" alt="">Dulabx</a>
     <nav>
-      <a href="../#products">Products</a>
-      <a href="../#team">The team</a>
-      <a href="../#how">How we work</a>
-      <a href="../#contact">Contact</a>
+      <a href="../index.html#products">Products</a>
+      <a href="../index.html#team">The team</a>
+      <a href="../index.html#how">How we work</a>
+      <a href="../index.html#contact">Contact</a>
       <a href="#early-access">Early access</a>
     </nav>
   </header>
   <main id="top">
     <section id="hero-ea">
       <h2>GrantScout early access</h2>
-      <p class="tagline">GrantScout is a grant radar for teams in the Gulf and Europe. It surfaces live funding calls from official public sources — refreshed nightly — so your team never misses a deadline.</p>
+      <p class="tagline">GrantScout is a grant radar for teams in the Gulf and Europe. EU calls from the Funding & Tenders Portal refresh nightly via automated GitHub Actions; Gulf programmes are curated from official pages — every entry links to its funder's https source.</p>
     </section>
 
     <section id="what-s-included">
@@ -41,15 +42,15 @@
       <div class="offer-grid">
         <article class="offer-card">
           <h3>Live grant feed</h3>
-          <p><span id="grant-count">TODO — not confirmed</span> grants across the Gulf and EU, sourced directly from official funder pages.</p>
+          <p>248 open grants across the Gulf and EU (38 Gulf, 210 EU), each sourced from the funder's official page.</p>
         </article>
         <article class="offer-card">
-          <h3>Region &amp; sector filters</h3>
+          <h3>Region & sector filters</h3>
           <p>Filter by region (Gulf, EU, or both), sector, and deadline urgency. Sorted by how soon each call closes.</p>
         </article>
         <article class="offer-card">
           <h3>Daily refresh</h3>
-          <p>New calls appear within hours of publication on the funder's official site. No manual scraping — every entry links back to the source.</p>
+          <p>EU calls update nightly via automated GitHub Actions (<a href="https://github.com/Dulabx-company/grantscout/blob/main/.github/workflows/deploy.yml#L17-L22" target="_blank" rel="noopener">cron schedule</a>). Gulf entries are curated from official programme pages — every entry links back to the funder's https source.</p>
         </article>
         <article class="offer-card">
           <h3>Open data</h3>
@@ -63,7 +64,7 @@
       <p class="tagline">Research groups, startups, NGOs and SMEs in the Gulf and Europe that publicly signal active grant-seeking behaviour — and want a reliable, automated way to track eligible calls.</p>
       <div class="offer-grid">
         <article class="offer-card">
-          <h3>Startups &amp; scale-ups</h3>
+          <h3>Startups & scale-ups</h3>
           <p>EU Horizon, UKRI, Dubai Future, KACST and similar programmes — find calls that match your sector before the window closes.</p>
         </article>
         <article class="offer-card">
@@ -71,7 +72,7 @@
           <p>Track calls from the European Commission, national research councils and Gulf funders in one view.</p>
         </article>
         <article class="offer-card">
-          <h3>NGOs &amp; SMEs</h3>
+          <h3>NGOs & SMEs</h3>
           <p>EIC Accelerator, Eurostars, mbrif, ADIO and other instruments surfaced automatically with deadlines front and centre.</p>
         </article>
       </div>
@@ -79,25 +80,22 @@
 
     <section id="pricing">
       <h2>Pricing</h2>
-      <p class="tagline">Three tiers designed for different team sizes. All tiers include the full grant feed and daily refresh.</p>
+      <p class="tagline">The public product is free. Paid tiers are in planning — the features below are the direction we are building towards, not a confirmed price list.</p>
       <div class="offer-grid">
         <article class="offer-card">
-          <h3>Free</h3>
-          <p class="todo-note">TODO — not confirmed</p>
-          <p>Read-only access to the public grant feed and basic filters.</p>
+          <h3>Today</h3>
+          <p>Free: the full grant feed, region/sector/deadline filters, CSV export and the Atom feed. No account, no email required.</p>
         </article>
         <article class="offer-card">
-          <h3>Team</h3>
-          <p class="todo-note">TODO — not confirmed</p>
-          <p>Sector alerts, deadline reminders and export to CSV. Up to 5 seats.</p>
+          <h3>In planning</h3>
+          <p>Sector alerts, deadline reminders by email, and saved shortlists — not released yet.</p>
         </article>
         <article class="offer-card">
-          <h3>Organisation</h3>
-          <p class="todo-note">TODO — not confirmed</p>
-          <p>Custom sector tags, API access and dedicated support. Unlimited seats.</p>
+          <h3>Design partners</h3>
+          <p>Custom sector tags and a private workspace for a group of colleagues. Design partner conversations are open now.</p>
         </article>
       </div>
-      <p class="todo-note-top"><span>Price tiers and features are draft. Contact us to discuss what fits your team.</span></p>
+      <p class="draft-note-top"><span>Paid tiers are in planning and no prices are published yet. Contact us to discuss what fits your team.</span></p>
     </section>
 
     <section id="early-access" class="cta-section">
