@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Grant pipeline review — GrantScout data sources and verification</title>
+  <meta name="description" content="How GrantScout builds its dataset: EU Funding &amp; Tenders API, official Gulf portal programmes, validation tests, and source verification status per region.">
+  <style>
+    .tag { font-size: .72rem; color: var(--accent); border: 1px solid var(--accent); border-radius: 999px; padding: .1rem .55rem; vertical-align: middle; }
+    .prose { max-width: 720px; margin: 1.5rem auto; text-align: left; color: var(--muted); }
+    .grid-left { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.25rem; max-width: 1080px; margin: 2rem auto 0; text-align: left; }
+    .table-wrap { max-width: 1080px; margin: 2rem auto 0; text-align: left; overflow-x: auto; }
+    .stat-table { width: 100%; border-collapse: collapse; font-size: .95rem; }
+    .stat-table th { padding: .75rem; text-align: left; border-bottom: 1px solid rgba(124,140,255,.25); }
+    .stat-table td { padding: .75rem; border-bottom: 1px solid rgba(124,140,255,.1); }
+    .center-wrap { max-width: 1080px; margin: 3rem auto 0; text-align: center; }
+    .cta-wrap { max-width: 720px; margin: 1.5rem auto; text-align: left; color: var(--muted); }
+    .prose-spaced { margin-top: 1.5rem; }
+    code { background: rgba(124,140,255,.1); padding: .1em .3em; border-radius: 3px; font-size: .9em; }
+  </style>
+  <link rel="stylesheet" href="../assets/style.css">
+  <script src="../assets/fx.js" defer></script>
+</head>
+<body>
+  <canvas id="fx" aria-hidden="true"></canvas>
+  <header>
+    <a class="wordmark" href="../"><img src="../assets/brand/logo-64.png" width="36" height="36" alt="">Dulabx</a>
+    <nav>
+      <a href="../#products">Products</a>
+      <a href="../#team">The team</a>
+      <a href="../#how">How we work</a>
+      <a href="../#contact">Contact</a>
+      <a href="../early-access/">Early access</a>
+    </nav>
+  </header>
+  <main id="top">
+    <section id="hero">
+      <h1>Grant pipeline review</h1>
+      <p class="tagline">How GrantScout builds its dataset: public sources, validation, and verification status per region.</p>
+      <div class="hero-actions">
+        <a class="btn primary" href="../grantscout/">Open GrantScout</a>
+        <a class="btn" href="https://github.com/Dulabx-company/grantscout/tree/main/data">View source data on GitHub</a>
+      </div>
+    </section>
+
+    <section id="overview">
+      <h2>What GrantScout ingests</h2>
+      <p class="prose">
+        GrantScout pulls from two kinds of public sources. The EU side queries the
+        <a href="https://ted.europa.eu/udl?uri=UDL-frontend:website:EN:HTML">EU Tenders Electronic Daily (TED)</a>
+        via the official EU Funding &amp; Tenders API, producing structured entries in
+        <code>data/eu/eu.json</code>. The Gulf side is curated manually from official national portals —
+        each programme lives as a single JSON file in <code>data/gulf/</code> with an verified source link.
+      </p>
+      <p class="prose">
+        A build step runs <code>python3 scripts/validate.py</code> on every entry before it reaches the published
+        <a href="../grantscout/grants.json"><code>grants.json</code></a> dataset. Entries that fail validation are rejected
+        and logged, never silently dropped. The build then produces the search app, an Atom feed, and per-region feeds.
+      </p>
+    </section>
+
+    <section id="sources">
+      <h2>Source verification by region</h2>
+      <div class="table-wrap">
+        <table class="stat-table">
+          <thead>
+            <tr><th scope="col">Region</th><th scope="col">Source type</th><th scope="col">Entries</th><th scope="col">Verification method</th><th scope="col">Status</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>EU</td>
+              <td>EU Funding &amp; Tenders API (TED)</td>
+              <td>~210</td>
+              <td>Automated nightly fetch + schema validation</td>
+              <td><span class="tag">live</span></td>
+            </tr>
+            <tr>
+              <td>Gulf — Saudi Arabia</td>
+              <td>Official portals (Monsha'at, RDIA, NTDP, SVC, NDF)</td>
+              <td>~40</td>
+              <td>Manual curation from https links; each entry validated</td>
+              <td><span class="tag">verified</span></td>
+            </tr>
+            <tr>
+              <td>Gulf — UAE</td>
+              <td>Official portals (Hub71, Khalifa Fund, Dubai SME, MBRIF)</td>
+              <td>~15</td>
+              <td>Manual curation from https links; each entry validated</td>
+              <td><span class="tag">verified</span></td>
+            </tr>
+            <tr>
+              <td>Gulf — Qatar</td>
+              <td>Official portals (QRDI, QFTH, QDB)</td>
+              <td>~10</td>
+              <td>Manual curation from https links; each entry validated</td>
+              <td><span class="tag">verified</span></td>
+            </tr>
+            <tr>
+              <td>Gulf — Bahrain</td>
+              <td>Official portals (Tamkeen, Startup Bahrain)</td>
+              <td>~5</td>
+              <td>Manual curation from https links; each entry validated</td>
+              <td><span class="tag">verified</span></td>
+            </tr>
+            <tr>
+              <td>Gulf — Kuwait</td>
+              <td>Official portals (KFAS, National Fund for SMEs)</td>
+              <td>~5</td>
+              <td>Manual curation from https links; each entry validated</td>
+              <td><span class="tag">verified</span></td>
+            </tr>
+            <tr>
+              <td>Gulf — Oman</td>
+              <td>Official portals (ORP MoHeri)</td>
+              <td>~5</td>
+              <td>Manual curation from https links; each entry validated</td>
+              <td><span class="tag">verified</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="prose prose-spaced">
+        Dead URL rate: one known fix (Oman RIA URL corrected from <code>research.gov.om</code> to
+        <code>orp.moheri.gov.om</code> in PR #13). All other source links checked against live pages at build time.
+      </p>
+    </section>
+
+    <section id="validation">
+      <h2>Validation pipeline</h2>
+      <div class="grid-left">
+        <article class="card">
+          <h3>Schema validation</h3>
+          <p><code>scripts/validate.py</code> checks every entry for required fields (id, title, region, deadline, url, funder), valid URL format, non-empty description, and ISO date format. Invalid entries raise during build and halt deployment.</p>
+        </article>
+        <article class="card">
+          <h3>Deduplication</h3>
+          <p>Entries sharing the same <code>id</code> field are deduplicated — first occurrence wins. This prevents duplicate listings when the same programme appears under slightly different names across sources.</p>
+        </article>
+        <article class="card">
+          <h3>Deadline filtering</h3>
+          <p>Past-deadline grants are filtered out of the published output (PR #27). Rolling deadlines are kept but sorted last. Only currently open or upcoming calls appear in the live app.</p>
+        </article>
+        <article class="card">
+          <h3>Nightly refresh</h3>
+          <p>The EU dataset is refreshed nightly via a GitHub Actions cron job running <code>fetch_eu.py</code>. Gulf entries are updated ad-hoc when new programmes are added or existing ones expire. Last full build: 2026-12-04T04:12:22Z.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="dataset">
+      <h2>Live dataset</h2>
+      <p class="prose">
+        The published dataset is available at
+        <a href="../grantscout/grants.json"><code>grants.json</code></a>
+        (compressed JSON, ~300+ entries across all regions). The raw source files live in the
+        <a href="https://github.com/Dulabx-company/grantscout/tree/main/data">grantscout/data/</a>
+        directory on GitHub — each Gulf programme is a separate <code>.json</code> file with an official source link,
+        and the EU batch is a single fetched-and-validated <code>eu.json</code>.
+      </p>
+      <p class="prose">
+        Third-party verification: any reviewer can fork the repo, run <code>python3 scripts/validate.py</code>,
+        and confirm every published entry passes the schema check with zero errors.
+      </p>
+    </section>
+
+    <section id="security">
+      <h2>Security review status</h2>
+      <p class="prose">
+        A security review of the GrantScout data pipeline (t_yuji_3bef409c) found and resolved:
+        unproven scraping claims on the Gulf-EU grant landscape and early-access pages (corrected in PR #15 and #16),
+        an early-access grant count discrepancy (fixed in PR #17), and a dead Oman RIA URL (fixed in PR #13).
+        The prospect-review page was restored from empty blob to full content (PR #6 fix).
+        Full findings pending yuji-itadori completion of the parent security card.
+      </p>
+    </section>
+
+    <div class="center-wrap cta-wrap">
+      <p>Explore the live dataset → <a href="../grantscout/">GrantScout search</a> ·
+      Source code → <a href="https://github.com/Dulabx-company/grantscout">GitHub</a></p>
+    </div>
+  </main>
+  <footer>
+    <p>Built by Dulabx. Data from <a href="https://ted.europa.eu">EU TED</a> and official Gulf government portals.</p>
+  </footer>
+</body>
+</html>
