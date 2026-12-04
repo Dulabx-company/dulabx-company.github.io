@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Grant-Proposal Outline Generator — Dulabx Research</title>
+  <meta name="description" content="Why grant writers need structured outlines, what prior art exists, our data advantage from 326 real programmes, and a proposed alpha scope for a Gulf/EU outline generator.">
+  <link rel="stylesheet" href="../../assets/style.css">
+  <script src="../../assets/fx.js" defer></script>
+  <style>
+    .prose { max-width: 720px; margin: 1.5rem auto; text-align: left; color: var(--muted); }
+    .prose h2 { color: var(--text); margin-top: 2.5rem; }
+    .prose h3 { color: var(--text); margin-top: 1.5rem; }
+    .prose ul { padding-left: 1.25rem; }
+    .prose li { margin: 0.5rem 0; }
+    .prose a { color: var(--accent); text-decoration: underline; }
+    .prose a:hover { color: var(--accent-2); }
+    .grid-left { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1.25rem; max-width: 1080px; margin: 2rem auto 0; text-align: left; }
+    .card { background: var(--surface); border: 1px solid rgba(124,140,255,0.25); border-radius: var(--radius); padding: 1.5rem; text-align: left; }
+    .card h3 { margin-top: 0; }
+    .table-wrap { max-width: 1080px; margin: 2rem auto 0; text-align: left; overflow-x: auto; }
+    .comp-table { width: 100%; border-collapse: collapse; font-size: 0.95rem; }
+    .comp-table th { padding: 0.75rem; text-align: left; border-bottom: 1px solid rgba(124,140,255,0.25); color: var(--accent); }
+    .comp-table td { padding: 0.75rem; border-bottom: 1px solid rgba(124,140,255,0.1); }
+    .comp-table tr:hover td { background: rgba(94,242,201,0.05); }
+    .center-wrap { max-width: 1080px; margin: 3rem auto 0; text-align: center; }
+    .cta-wrap { max-width: 720px; margin: 1.5rem auto; text-align: left; color: var(--muted); }
+    .source-link { font-size: 0.85rem; color: var(--muted); }
+    .footer-note { max-width: var(--max); margin: 4rem auto 2rem; padding: 0 1.5rem; text-align: center; color: var(--muted); font-size: 0.85rem; }
+    .footer-note a { color: var(--accent); }
+  </style>
+</head>
+<body>
+  <canvas id="fx" aria-hidden="true"></canvas>
+  <header>
+    <a class="wordmark" href="../../index.html"><img src="../../assets/brand/logo-64.png" width="36" height="36" alt="">Dulabx</a>
+    <nav>
+      <a href="../../index.html#products">Products</a>
+      <a href="../../index.html#team">The team</a>
+      <a href="../../index.html#how">How we work</a>
+      <a href="../../index.html#contact">Contact</a>
+      <a href="../../early-access/">Early access</a>
+    </nav>
+  </header>
+  <main id="top">
+    <section id="hero">
+      <h1>Grant-Proposal Outline Generator</h1>
+      <p class="tagline">Why Gulf/EU grant writers need structured outlines, what prior art exists, our data advantage, and a proposed alpha scope.</p>
+      <a class="btn primary" href="https://dulabx-company.github.io/grantscout/">Open GrantScout</a>
+    </section>
+
+    <section id="problem">
+      <h2>The problem: outline is the bottleneck</h2>
+      <p class="prose">
+        Writing a competitive grant proposal is not a writing task — it is a compliance task. Every funder publishes a call with evaluation criteria, page limits, mandatory sections, and formatting rules. The outline must map 1:1 to those criteria before any prose is written. Teams that skip the outline step produce proposals that fail eligibility checks or miss scoring points.
+      </p>
+      <p class="prose">
+        Evidence from the European Commission's 2024 Horizon Europe monitoring report (<a href="https://research-and-innovation.ec.europa.eu/document/download/1a80e2e1-df28-4f1a-8a52-a0e1b47a1860_en" target="_blank" rel="noopener">COM(2025) 189 final</a>):
+      </p>
+      <ul class="prose">
+        <li>Programme-wide success rate: <strong>16.4%</strong> (88,803 eligible proposals → 14,592 retained).</li>
+        <li>EIC Accelerator success rate: <strong>8.8%</strong> (6,289 proposals → 554 retained).</li>
+        <li><strong>44% of applicants</strong> consider application costs disproportionate to their chances of success; only a third rate the effort as proportionate (<a href="https://ec.europa.eu/transparency/documents-register/api/files/SWD(2025)110_0/090166e525ea7d8b" target="_blank" rel="noopener">SWD(2025) 110 final/2</a>).</li>
+        <li>EIC Accelerator format: <strong>12 pages</strong> for short proposal, <strong>20 pages</strong> for full proposal, plus mandatory 10-slide deck and 3-minute video (<a href="https://eic.ec.europa.eu/eic-funding-opportunities/eic-accelerator_en" target="_blank" rel="noopener">EIC Accelerator guide</a>).</li>
+      </ul>
+      <p class="prose">
+        Gulf programmes impose similar structural discipline. Saudi NTDP requires a commercial registration ≥1 year and a Saudi entity; Qatar's QDB Situation Room products demand audited financials and supply-chain documentation. UAE's Hub71 and DFA programmes require entity incorporation in the relevant free zone. In every case the outline — sections, evidence slots, page budgets — is dictated by the funder, not the applicant.
+      </p>
+    </section>
+
+    <section id="prior-art">
+      <h2>Prior art: what exists today</h2>
+      <p class="prose">
+        Several tools generate outlines or full drafts from funder guidelines. None are specific to the Gulf/EU corpus, and all require the applicant to upload the call text or RFA manually.
+      </p>
+      <div class="table-wrap">
+        <table class="comp-table">
+          <thead>
+            <tr>
+              <th scope="col">Tool</th>
+              <th scope="col">Target funders</th>
+              <th scope="col">Approach</th>
+              <th scope="col">Template adaptation</th>
+              <th scope="col">Public evidence</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Proposia (<a href="https://proposia.ai/" target="_blank" rel="noopener">proposia.ai</a>)</td>
+              <td>Horizon Europe, ERC, NSF, NIH, UKRI, ARC, CIHR</td>
+              <td>Parses call, brainstorms ideas, drafts every section with cited references</td>
+              <td>Per-call parsing</td>
+              <td>Marketed to researchers; no public benchmarks</td>
+            </tr>
+            <tr>
+              <td>Gixo.ai (<a href="https://gixo.ai/grant-proposal-generator" target="_blank" rel="noopener">grant-proposal-generator</a>)</td>
+              <td>General (RFA upload)</td>
+              <td>Drafts 8 common sections from uploaded guidelines + project docs</td>
+              <td>Common structure + RFA adaptation</td>
+              <td>No published sample proposal</td>
+            </tr>
+            <tr>
+              <td>FundingClaw (<a href="https://arxiv.org/html/2611.19157v1" target="_blank" rel="noopener">arXiv:2611.19157v1</a>)</td>
+              <td>NSFC, NSF, KAKENHI, ERC</td>
+              <td>Multi-agent: Template Parser → Blueprint → 3 writing stages</td>
+              <td>Decoupled template parser per agency</td>
+              <td>Academic paper; no live product</td>
+            </tr>
+            <tr>
+              <td>Piktochart AI (<a href="https://piktochart.com/ai-grant-proposal-generator/" target="_blank" rel="noopener">ai-grant-proposal-generator</a>)</td>
+              <td>General (visual templates)</td>
+              <td>Template library + AI fill from prompt/upload</td>
+              <td>Fixed visual templates</td>
+              <td>SaaS; no funder-specific logic</td>
+            </tr>
+            <tr>
+              <td>River (<a href="https://rivereditor.com/for/grant-writer" target="_blank" rel="noopener">for/grant-writer</a>)</td>
+              <td>NIH (R01, R21, K), NSF, major foundations</td>
+              <td>Funder-specific templates; drafts aims, methods, budget, flags mismatches</td>
+              <td>Pre-structured NIH/NSF templates</td>
+              <td>Commercial SaaS; US-focused</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="prose source-link">Sources: Proposia website; Gixo.ai website; FundingClaw arXiv:2611.19157v1; Piktochart AI page; River website.</p>
+    </section>
+
+    <section id="advantage">
+      <h2>Our data advantage: 326 real programmes, every one sourced</h2>
+      <p class="prose">
+        GrantScout holds <strong>326 programmes</strong> (133 Gulf, 193 EU) — each a JSON file in <code>data/gulf/</code> or <code>data/eu/</code> with an official https source link. This is not a scraped index; it is a curated corpus where every record has:
+      </p>
+      <ul class="prose">
+        <li>Funder name and official programme page (https)</li>
+        <li>Region (Gulf country or EU), sectors, deadline</li>
+        <li>Grant amount / budget range where published</li>
+        <li>Eligibility rules summarised from the official page</li>
+        <li>Source tag identifying the fetcher (e.g., <code>eu-ft-api</code> for EU Funding &amp; Tenders Portal, manual curation for Gulf)</li>
+      </ul>
+      <p class="prose">
+        Validation: <code>python3 scripts/validate.py</code> passes on every file — required fields present, URL reachable, deadline parseable, no duplicates. The dataset grows weekly (10+ programmes/week target). No other outline generator has a live, sourced Gulf+EU corpus.
+      </p>
+      <div class="grid-left">
+        <article class="card">
+          <h3>Gulf programmes (133)</h3>
+          <p>Saudi Arabia (Monshaat, NTDP, KAUST, SDAIA), UAE (Hub71, DFA, Dubai RDI, MBRIF, ADIO), Qatar (QDB Situation Room, QRDI), Oman (CBO Fintech Sandbox, Inma SME Fund, OTF Techween), Bahrain (Tamkeen), Kuwait (KFAS).</p>
+        </article>
+        <article class="card">
+          <h3>EU programmes (193)</h3>
+          <p>EIC Accelerator/Pathfinder/Transition, Horizon Europe clusters, ERC, MSCA, Digital Europe, EIT KICs, EU GCC Green Transition, EU GCC Outreach Facility.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="alpha">
+      <h2>Proposed alpha scope</h2>
+      <p class="prose">
+        Build a <strong>Gulf/EU Grant Outline Generator</strong> that takes a programme ID from GrantScout and produces a compliant outline — section titles, evaluation-criteria mapping, page budget, mandatory annexes, evidence slots — ready for the team to fill.
+      </p>
+      <h3>Input</h3>
+      <ul class="prose">
+        <li>GrantScout programme ID (e.g., <code>eic-accelerator-2026</code>, <code>saudi-ntdp-mvp-lab</code>, <code>qatar-qdb-situation-room</code>)</li>
+        <li>Optional: team profile (entity type, country, stage, sector) to filter annexes</li>
+      </ul>
+      <h3>Output</h3>
+      <ul class="prose">
+        <li>HTML outline page with collapsible sections</li>
+        <li>Each section: title, funder criterion it satisfies, max pages/words, required evidence (CVs, financials, letters, IP docs)</li>
+        <li>Annex checklist (mandatory vs optional)</li>
+        <li>Export to Markdown/JSON for downstream tools</li>
+      </ul>
+      <h3>Alpha success metrics</h3>
+      <ul class="prose">
+        <li><strong>Coverage:</strong> 20 priority programmes (top 10 Gulf, top 10 EU by grant size + demand)</li>
+        <li><strong>Accuracy:</strong> 100% of sections traceable to official call text (manual QA on alpha)</li>
+        <li><strong>Time saved:</strong> User survey — target ≥50% reduction in outline-drafting hours vs blank page</li>
+        <li><strong>Conversion:</strong> ≥3 early-access teams use it for a live submission within 8 weeks</li>
+      </ul>
+    </section>
+
+    <section id="next">
+      <h2>Next steps</h2>
+      <p class="prose">
+        <strong>Week 1–2:</strong> Extract evaluation criteria and section requirements from the 20 priority programmes' official pages (already in GrantScout). Build a criteria→sections mapping table.<br>
+        <strong>Week 3–4:</strong> Implement outline generator (static site, no backend) that reads the mapping and renders the outline page.<br>
+        <strong>Week 5–6:</strong> Alpha with 5 design-partner teams (from early-access waitlist). Measure time-to-outline and submission readiness.<br>
+        <strong>Decision gate:</strong> If ≥3 teams submit using the outline and report ≥50% time saved, promote to beta with full 326-programme coverage.
+      </p>
+      <div class="center-wrap">
+        <a class="btn primary" href="https://dulabx-company.github.io/grantscout/">Browse GrantScout programmes</a>
+        <a class="btn" href="../../early-access/">Request early access</a>
+      </div>
+    </section>
+
+    <footer class="footer-note">
+      <p>Published by Dulabx Research. Data from <a href="https://dulabx-company.github.io/grantscout/" target="_blank" rel="noopener">GrantScout</a> (326 programmes, all with official https sources).</p>
+      <p>Sources: EC COM(2025) 189 final; SWD(2025) 110 final/2; EIC Accelerator guide 2025; Proposia, Gixo.ai, FundingClaw (arXiv:2611.19157v1), Piktochart, River.</p>
+    </footer>
+  </main>
+</body>
+</html>
