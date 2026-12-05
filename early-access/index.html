@@ -42,7 +42,7 @@
       <div class="offer-grid">
         <article class="offer-card">
           <h3>Live grant feed</h3>
-          <p>287 open grants across the Gulf and EU (90 Gulf, 197 EU), each sourced from the funder's official page.</p>
+          <p id="grant-count">626 open grants across the Gulf and the EU (116 Gulf, 510 EU), each sourced from the funder's official page.</p>
         </article>
         <article class="offer-card">
           <h3>Region &amp; sector filters</h3>
@@ -109,6 +109,26 @@
     <p>&copy; 2026 Dulabx</p>
     <a href="https://github.com/Dulabx-company">github.com/Dulabx-company</a>
   </footer>
+  <script>
+    // Keep the advertised grant count in sync with the live dataset instead of
+    // editing a number by hand every time the feed changes.
+    (function () {
+      var GULF = ['Bahrain', 'Kuwait', 'Oman', 'Qatar', 'Saudi Arabia', 'UAE', 'GCC'];
+      var el = document.getElementById('grant-count');
+      if (!el) return;
+      var fallback = el.textContent;
+      fetch('https://dulabx-company.github.io/grantscout/grants.json')
+        .then(function (r) { return r.ok ? r.json() : Promise.reject(new Error('http ' + r.status)); })
+        .then(function (data) {
+          var list = Array.isArray(data) ? data : (data.grants || []);
+          var gulf = list.filter(function (g) { return GULF.indexOf(g.region) !== -1; }).length;
+          var eu = list.length - gulf;
+          el.textContent = list.length + ' open grants across the Gulf and the EU (' +
+            gulf + ' Gulf, ' + eu + ' EU), each sourced from the funder' + String.fromCharCode(39) + 's official page.';
+        })
+        .catch(function () { el.textContent = fallback; });
+    })();
+  </script>
   <script src="../assets/fx.js" defer></script>
 </body>
 </html>
