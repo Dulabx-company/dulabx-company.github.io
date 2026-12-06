@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Funding deadline digest — next 7 days | GrantScout by Dulabx</title>
+    <meta name="description" content="The grant funding calls closing in the next seven days across the Gulf and Europe, with funder, deadline and official link. Live data from GrantScout, refreshed nightly.">
+    <link rel="icon" type="image/png" href="../assets/brand/logo-64.png">
+    <link rel="stylesheet" href="../assets/style.css">
+    <script src="../assets/fx.js" defer></script>
+    <style>
+      #hero-dg { padding-top: 6rem; padding-bottom: 3rem; }
+      #hero-dg h1 { font-size: clamp(1.5rem, 4vw, 2.25rem); margin-bottom: 0.5rem; }
+      .wrap { max-width: 960px; margin: 0 auto; padding: 0 1.25rem; text-align: left; }
+      .lede { max-width: 760px; margin: 0 auto 2rem; color: var(--muted); }
+      #hero-dg .tagline { max-width: 760px; margin: 0 auto; }
+      .lede-tight { margin-top: 2.5rem; }
+      .stat-row { display: flex; flex-wrap: wrap; gap: 1.5rem; justify-content: center; margin: 1.75rem 0 0; }
+      .stat { text-align: center; }
+      .stat b { display: block; font-size: 1.6rem; color: var(--accent); }
+      .stat span { font-size: 0.85rem; color: var(--muted); }
+      .controls { display: flex; flex-wrap: wrap; gap: 0.6rem; align-items: center; margin: 2rem 0 1rem; }
+      .controls label { font-size: 0.85rem; color: var(--muted); }
+      .controls select { background: var(--surface); color: var(--text, #e9ecff); border: 1px solid rgba(124,140,255,0.3); border-radius: 8px; padding: 0.4rem 0.6rem; font: inherit; font-size: 0.9rem; }
+      .group { margin: 2.25rem 0 0; }
+      .group > h2 { font-size: 1.05rem; color: var(--accent); border-bottom: 1px solid rgba(124,140,255,0.25); padding-bottom: 0.4rem; margin: 0 0 0.9rem; }
+      .group > h2 .days { font-weight: 400; color: var(--muted); font-size: 0.85rem; }
+      ol.digest { list-style: none; margin: 0; padding: 0; }
+      ol.digest > li { display: flex; flex-wrap: wrap; gap: 0.5rem 1rem; align-items: baseline; padding: 0.85rem 0; border-bottom: 1px solid rgba(124,140,255,0.12); }
+      .dl { flex: 0 0 6.5rem; font-variant-numeric: tabular-nums; font-size: 0.9rem; color: var(--text, #e9ecff); }
+      .dl .in { display: block; font-size: 0.75rem; color: var(--accent); }
+      .body { flex: 1 1 22rem; min-width: 0; }
+      .body .t { font-weight: 600; line-height: 1.35; }
+      .body .t a { color: inherit; text-decoration: none; border-bottom: 1px solid rgba(124,140,255,0.35); }
+      .body .t a:hover { color: var(--accent); }
+      .body .m { font-size: 0.85rem; color: var(--muted); margin-top: 0.2rem; }
+      .tag { font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); border: 1px solid rgba(124,140,255,0.3); border-radius: 99px; padding: 0.1rem 0.5rem; }
+      .empty { padding: 1.25rem; border: 1px dashed rgba(124,140,255,0.3); border-radius: 10px; color: var(--muted); }
+      .source { font-size: 0.8rem; color: var(--muted); max-width: 760px; margin: 2.5rem auto 0; }
+      .source code { font-size: 0.95em; }
+      .cta-wrap { max-width: 720px; margin: 2rem auto 0; color: var(--muted); }
+      noscript .group { display: block; }
+    </style>
+  </head>
+  <body>
+    <canvas id="fx" aria-hidden="true"></canvas>
+    <header>
+      <a class="wordmark" href="../index.html"><img src="../assets/brand/logo-64.png" width="36" height="36" alt="">Dulabx</a>
+      <nav>
+        <a href="../index.html#products">Products</a>
+        <a href="../index.html#team">The team</a>
+        <a href="../index.html#how">How we work</a>
+        <a href="../index.html#contact">Contact</a>
+        <a href="../early-access/">Early access</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section id="hero-dg">
+        <h1>Funding deadline digest</h1>
+        <p class="tagline">
+          The public funding calls closing in the next seven days across the Gulf and Europe, one line each with the funder, the deadline and the funder's own link.
+        </p>
+        <div class="stat-row">
+          <div class="stat"><b id="stat-total">…</b><span>open programmes</span></div>
+          <div class="stat"><b id="stat-week">…</b><span>closing in 7 days</span></div>
+          <div class="stat"><b id="stat-gulf">…</b><span>Gulf programmes</span></div>
+        </div>
+      </section>
+
+      <div class="wrap">
+        <div class="controls">
+          <label for="f-region">Region</label>
+          <select id="f-region">
+            <option value="all">All</option>
+            <option value="gulf">Gulf &amp; GCC</option>
+            <option value="eu">Europe</option>
+          </select>
+          <label for="f-window">Window</label>
+          <select id="f-window">
+            <option value="7" selected>7 days</option>
+            <option value="14">14 days</option>
+            <option value="30">30 days</option>
+          </select>
+          <span id="asof" class="tag">loading…</span>
+        </div>
+
+        <div id="out">
+          <div class="empty">Loading the live grant dataset…</div>
+        </div>
+
+        <noscript>
+          <section class="group">
+            <h2>Snapshot — closing soonest</h2>
+            <ol class="digest">
+              <li>
+                <span class="dl">2026-12-08<span class="in">in 2 days</span></span>
+                <span class="body">
+                  <span class="t"><a href="https://webgate.ec.europa.eu/prospect/external/publishedcalls.htm?callId=187862">Estamos Juntos: joining forces for civic engagement</a></span>
+                  <span class="m">European Commission · EU programme</span>
+                </span>
+                <span class="tag">EU</span>
+              </li>
+              <li>
+                <span class="dl">2026-12-08<span class="in">in 2 days</span></span>
+                <span class="body">
+                  <span class="t"><a href="https://webgate.ec.europa.eu/prospect/external/publishedcalls.htm?callId=187862">International collaboration EU and Japan on semiconductors</a></span>
+                  <span class="m">European Commission · EU programme</span>
+                </span>
+                <span class="tag">EU</span>
+              </li>
+              <li>
+                <span class="dl">2026-12-15<span class="in">in 9 days</span></span>
+                <span class="body">
+                  <span class="t"><a href="https://dulabx-company.github.io/grantscout/">Kuwait Foundation for the Advancement of Sciences (KFAS) research grants</a></span>
+                  <span class="m">Kuwait Foundation for the Advancement of Sciences · research</span>
+                </span>
+                <span class="tag">Gulf</span>
+              </li>
+            </ol>
+            <p class="source">Snapshot of the GrantScout dataset on 6&nbsp;Dec&nbsp;2026. JavaScript gives you the live list with region and window filters; the dataset itself is open: <a href="https://dulabx-company.github.io/grantscout/grants.json">grants.json</a>.</p>
+          </section>
+        </noscript>
+
+        <p class="lede lede-tight">
+          Gulf programmes are mostly open-ended — the funder publishes a rolling or annual window rather than a fixed calendar date, so they are not counted in the
+          seven-day list above. The digest window is measured in whole days from today, in UTC; every line links to the funder's official page, and the underlying
+          data is the open <a href="https://dulabx-company.github.io/grantscout/grants.json">GrantScout dataset</a>, refreshed nightly.
+        </p>
+
+        <p class="cta-wrap">
+          <a class="btn" href="../early-access/">Request early access</a>
+          <a class="btn" href="https://dulabx-company.github.io/grantscout/">Open GrantScout</a>
+        </p>
+
+        <p class="source">
+          Source: <code>grants.json</code> in <a href="https://github.com/Dulabx-company/grantscout" target="_blank" rel="noopener">Dulabx-company/grantscout</a> —
+          626 open programmes (510 EU entries from the <a href="https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/home" target="_blank" rel="noopener">EU Funding &amp; Tenders Portal</a>,
+          116 Gulf entries curated from funder pages). Deadlines are those the funder publishes; a missing or expired date is left out of the digest rather than estimated.
+        </p>
+      </div>
+    </main>
+
+    <footer>
+      <p>&copy; 2026 Dulabx</p>
+      github.com/Dulabx-company
+    </footer>
+
+    <script>
+      (function () {
+        var DATA = 'https://dulabx-company.github.io/grantscout/grants.json';
+        var GULF = ['Bahrain', 'Kuwait', 'Oman', 'Qatar', 'Saudi Arabia', 'UAE', 'GCC'];
+        var DAY = 86400000;
+        var elRegion = document.getElementById('f-region');
+        var elWindow = document.getElementById('f-window');
+        var out = document.getElementById('out');
+        var elAsOf = document.getElementById('asof');
+        var grants = [];
+
+        function startOfToday() {
+          var d = new Date();
+          return Date.UTC(d.getUTCFullYear(), d.getUTCMonth(), d.getUTCDate());
+        }
+
+        function parse(deadline) {
+          var m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(String(deadline || '').trim());
+          if (!m) return null;
+          var t = Date.UTC(+m[1], +m[2] - 1, +m[3]);
+          return isNaN(t) ? null : t;
+        }
+
+        function fmt(ts) {
+          var d = new Date(ts);
+          var months = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+          return d.getUTCDate() + ' ' + months[d.getUTCMonth()] + ' ' + d.getUTCFullYear();
+        }
+
+        function oneLine(title) {
+          return String(title || '').replace(/\s+/g, ' ').trim();
+        }
+
+        function esc(s) {
+          return oneLine(s)
+            .replace(/\u0026/g, '\u0026' + 'amp;')
+            .replace(/\u003c/g, '\u0026' + 'lt;')
+            .replace(/\u003e/g, '\u0026' + 'gt;')
+            .replace(/\u0022/g, '\u0026' + 'quot;');
+        }
+
+        function render() {
+          var now = startOfToday();
+          var days = parseInt(elWindow.value, 10) || 7;
+          var zone = elRegion.value;
+          var horizon = now + days * DAY;
+
+          var rows = [];
+          for (var i = 0; i < grants.length; i++) {
+            var g = grants[i];
+            var ts = parse(g.deadline);
+            if (ts === null) continue;           // 'rolling' and unpublished dates excluded
+            if (ts <= now) continue;             // already closed
+            if (ts > horizon) continue;
+            if (zone === 'gulf' && GULF.indexOf(g.region) === -1) continue;
+            if (zone === 'eu' && GULF.indexOf(g.region) !== -1) continue;
+            rows.push({ g: g, ts: ts });
+          }
+          rows.sort(function (a, b) { return a.ts - b.ts; });
+
+          document.getElementById('stat-total').textContent = grants.length;
+          document.getElementById('stat-week').textContent = rows.length;
+          document.getElementById('stat-gulf').textContent = grants.filter(function (g) {
+            return GULF.indexOf(g.region) !== -1;
+          }).length;
+
+          if (!rows.length) {
+            out.innerHTML = '<div class="empty">No published deadline falls in the next ' + days + ' day' +
+              (days === 1 ? '' : 's') + ' for this filter. Gulf programmes mostly publish rolling windows rather than fixed dates — browse the full dataset in GrantScout.</div>';
+            return;
+          }
+
+          var html = '';
+          var lastDay = null;
+          for (var j = 0; j < rows.length; j++) {
+            var r = rows[j], key = fmt(r.ts);
+            if (key !== lastDay) {
+              if (lastDay !== null) html += '</ol></section>';
+              var inD = Math.round((r.ts - now) / DAY);
+              html += '<section class="group"><h2>' + key +
+                ' <span class="days">· ' + (inD === 0 ? 'closes today' : 'in ' + inD + ' days') + '</span></h2><ol class="digest">';
+              lastDay = key;
+            }
+            var url = r.g.url || 'https://dulabx-company.github.io/grantscout/';
+            var sectors = (r.g.sectors || []).slice(0, 2).join(', ');
+            html += '<li>' +
+              '<span class="dl">' + key + '<span class="in">' +
+                (Math.round((r.ts - now) / DAY) === 0 ? 'today' : Math.round((r.ts - now) / DAY) + 'd') + '</span></span>' +
+              '<span class="body">' +
+                '<span class="t"><a href="' + esc(url) + '" target="_blank" rel="noopener">' + esc(r.g.title) + '</a></span>' +
+                '<span class="m">' + esc(r.g.funder) + (sectors ? ' · ' + esc(sectors) : '') + '</span>' +
+              '</span>' +
+              '<span class="tag">' + esc(r.g.region) + '</span>' +
+              '</li>';
+          }
+          html += '</ol></section>';
+          out.innerHTML = html;
+        }
+
+        function showFallback() {
+          document.getElementById('stat-total').textContent = '626';
+          document.getElementById('stat-week').textContent = '9';
+          document.getElementById('stat-gulf').textContent = '116';
+          out.innerHTML = '<div class="empty">The live grant feed could not be loaded right now. The full dataset is <a href="https://dulabx-company.github.io/grantscout/grants.json">grants.json</a> — 626 open programmes, 9 closing within seven days of 6 Dec 2026.</div>';
+        }
+
+        fetch(DATA)
+          .then(function (r) { if (!r.ok) throw new Error('http ' + r.status); return r.json(); })
+          .then(function (data) {
+            grants = Array.isArray(data) ? data : (data.grants || []);
+            elAsOf.textContent = 'live · ' + grants.length + ' programmes';
+            if (elRegion.addEventListener) {
+              elRegion.addEventListener('change', render);
+              elWindow.addEventListener('change', render);
+            }
+            render();
+          })
+          .catch(showFallback);
+      })();
+    </script>
+  </body>
+</html>
