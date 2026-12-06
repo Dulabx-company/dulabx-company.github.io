@@ -139,7 +139,7 @@
         <li>Source tag identifying the fetcher (e.g., <code>eu-ft-api</code> for EU Funding &amp; Tenders Portal, manual curation for Gulf)</li>
       </ul>
       <p class="prose">
-        Validation: <code>python3 scripts/validate.py</code> passes on every file — required fields present, ids and region tags from the allowed lists, deadline a parseable ISO date or <code>rolling</code>, URL a well-formed <code>https://</code> link, summary length capped. It is a schema check (stdlib only); a CI link check guards the site's own links, and each entry's URL is opened and checked against the funder's official page before it is added. The dataset grows weekly (10+ programmes/week target). No other outline generator has a live, sourced Gulf+EU corpus.
+        Validation: <code>python3 scripts/validate.py</code> passes on every file in <code>data/gulf/</code> (one JSON per programme) — required fields present, ids and region tags from the allowed lists, deadline a parseable ISO date or <code>rolling</code>, URL a well-formed <code>https://</code> link, summary length capped; the EU corpus in <code>data/eu/eu.json</code> is checked the same way by <code>scripts/build.py</code> on every deploy. It is a schema check (stdlib only), and a CI link check guards the site's own links. The dataset grows weekly (10+ programmes/week target). No other outline generator has a live, sourced Gulf+EU corpus.
       </p>
       <div class="grid-left">
         <article class="card">
