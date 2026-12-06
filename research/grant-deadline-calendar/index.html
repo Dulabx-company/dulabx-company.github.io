@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Grant Deadline Calendars: What Exists, and the Gulf Gap</title>
+  <meta name="description" content="Survey of public grant-deadline calendars and ICS feeds for EU and Gulf funding calls, with the Gulf gap re-scoped against the feeds that actually exist. Verified 6 Dec 2026.">
+  <link rel="stylesheet" href="../../assets/style.css">
+  <script src="../../assets/fx.js" defer></script>
+  <style>
+    .prose { max-width: 720px; margin: 1.5rem auto; text-align: left; color: var(--muted); }
+    .grid-left { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.25rem; max-width: 1080px; margin: 2rem auto 0; text-align: left; }
+    .evidence-card { border-left: 3px solid var(--accent); padding-left: 1rem; margin: 1rem 0; }
+    .evidence-card h4 { margin: 0 0 0.5rem; font-size: 1rem; }
+    .evidence-card p { margin: 0 0 0.5rem; font-size: 0.95rem; }
+    .source-link { font-size: 0.85rem; color: var(--accent); }
+    .table-wrap { max-width: 1080px; margin: 2rem auto 0; text-align: left; overflow-x: auto; }
+    .comp-table { width: 100%; border-collapse: collapse; font-size: 0.9rem; }
+    .comp-table th { padding: 0.75rem; text-align: left; border-bottom: 1px solid rgba(124,140,255,0.25); }
+    .comp-table td { padding: 0.75rem; border-bottom: 1px solid rgba(124,140,255,0.1); vertical-align: top; }
+    .cta-wrap { max-width: 720px; margin: 1.5rem auto; text-align: left; color: var(--muted); }
+    .note { max-width: 720px; margin: 1rem auto; font-size: 0.85rem; color: var(--muted); text-align: left; }
+  </style>
+</head>
+<body>
+  <canvas id="fx" aria-hidden="true"></canvas>
+  <header>
+    <a class="wordmark" href="../../index.html"><img src="../../assets/brand/logo-64.png" width="36" height="36" alt="">Dulabx</a>
+    <nav>
+      <a href="../../index.html#products">Products</a>
+      <a href="../../index.html#team">The team</a>
+      <a href="../../index.html#how">How we work</a>
+      <a href="../../index.html#contact">Contact</a>
+      <a href="../../early-access/">Early access</a>
+    </nav>
+  </header>
+  <main id="top">
+    <section id="hero">
+      <h1>Grant Deadline Calendars: What Exists, and the Gulf Gap</h1>
+      <p class="tagline">A survey of the public ICS and deadline-calendar feeds for EU and Gulf funding calls — what they cover, what they miss, and where the Gulf gap actually sits. All links verified live on 6 Dec 2026.</p>
+      <a class="btn primary" href="https://dulabx-company.github.io/grantscout/">Open GrantScout</a>
+    </section>
+
+    <section id="today">
+      <h2>What teams do today about deadlines</h2>
+      <p class="prose">
+        Across the services surveyed below, three patterns cover how a team tracks funding-call deadlines: manual checks of each funder's own pages, email digests, and calendar-file (ICS) subscriptions. Even the calendar services themselves tell users to keep checking the funder's page — The Grant Lattice's calendar carries the note "check the funder's time zone, exact deadline and any institutional sign-off before you rely on them," and Cedulor's deadlines are prefaced with "confirm each call's status, conditions and exact deadline time on its official topic page."
+      </p>
+      <div class="grid-left">
+        <article class="card evidence-card">
+          <h4>Manual checks of funder pages</h4>
+          <p>The baseline for every team: each GCC programme (RDIA, QRDI, NTDP, KFAS, MBRIF, ADQF) and each EU call (Horizon, EIC, Digital Europe) publishes deadlines on its own site, and rolling or call-based programmes often publish no fixed date at all. The Gulf–EU Grant Landscape page documents this funder-by-funder.</p>
+          <p class="source-link">See: <a href="../gulf-eu-grant-landscape/" rel="noopener">Gulf–EU Grant Landscape</a></p>
+        </article>
+        <article class="card evidence-card">
+          <h4>Email digests</h4>
+          <p>SBIR Radar sends a weekly digest of new topics and everything closing in 14 days; The Grant Lattice offers a free weekly digest of open calls; GulfPitch caps its deadline alerts at "one email a week at most."</p>
+          <p class="source-link">Sources: <a href="https://sbirradar.com/digest/" target="_blank" rel="noopener">sbirradar.com/digest</a> · <a href="https://thegrantlattice.com/faq.html" target="_blank" rel="noopener">thegrantlattice.com FAQ</a> · <a href="https://gulfpitch.com/programs/" target="_blank" rel="noopener">gulfpitch.com/programs</a></p>
+        </article>
+        <article class="card evidence-card">
+          <h4>ICS calendar subscriptions</h4>
+          <p>Four public services ship an ICS feed today: The Grant Lattice (all confirmed deadlines), Cedulor (EU calls), SciGrant Radar (monthly deadlines), and SBIR Radar (all deadlines free, personal calendar in Pro). One GCC feed exists: GulfPitch's deadlines.ics. No feed we surveyed combines GCC and EU calls in a single calendar.</p>
+          <p class="source-link">All six feed URLs in the table below, verified 6 Dec 2026</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="feeds">
+      <h2>The public feeds, side by side</h2>
+      <div class="table-wrap">
+        <table class="comp-table">
+          <thead>
+            <tr><th scope="col">Service</th><th scope="col">Coverage</th><th scope="col">Calendar / ICS</th><th scope="col">Notes (as shown on the service)</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><a href="https://thegrantlattice.com/calendar.html" target="_blank" rel="noopener">The Grant Lattice</a></td>
+              <td>Recurring research calls — fellowships, prizes, SBIR/STTR rounds, beamtime — plus open calls in chemistry, materials, crystallization and pharma process research</td>
+              <td><a href="https://thegrantlattice.com/calendar/deadlines.ics" target="_blank" rel="noopener">deadlines.ics</a> (verified live)</td>
+              <td>Confirmed dates only, estimates excluded; events are all-day date reminders; per-call ICS also available</td>
+            </tr>
+            <tr>
+              <td><a href="https://cedulor.com/" target="_blank" rel="noopener">Cedulor</a></td>
+              <td>EU calls — Horizon Europe, EIC, MSCA, ERC, Digital Europe, EU4Health and more</td>
+              <td><a href="https://cedulor.com/blog/calendar/cedulor-eu-funding-deadlines.ics" target="_blank" rel="noopener">ICS file</a> (verified live)</td>
+              <td>Daily editions; EU calls only; no GCC coverage</td>
+            </tr>
+            <tr>
+              <td><a href="https://scigrantradar.com/deadlines/" target="_blank" rel="noopener">SciGrant Radar</a></td>
+              <td>International research grants and fellowships (Europe, China and others)</td>
+              <td><a href="https://scigrantradar.com/calendar.ics" target="_blank" rel="noopener">calendar.ics</a> (verified live)</td>
+              <td>Monthly deadline calendar with iCalendar subscription; no GCC coverage</td>
+            </tr>
+            <tr>
+              <td><a href="https://sbirradar.com/" target="_blank" rel="noopener">SBIR Radar</a></td>
+              <td>US federal SBIR/STTR topics (DoD, NSF, NIH/HHS, DOE, NASA), refreshed daily from SBIR.gov and the DoD Innovation Portal</td>
+              <td><a href="https://sbirradar.com/alerts/" target="_blank" rel="noopener">All deadlines (.ics)</a> free; personal filtered ICS in Pro</td>
+              <td>Free weekly digest; Pro adds email alerts and CSV export; US-only, no GCC coverage</td>
+            </tr>
+            <tr>
+              <td><a href="https://gulfpitch.com/deadlines.ics" target="_blank" rel="noopener">GulfPitch</a></td>
+              <td>GCC startup funding: 428 programmes across the six Gulf countries (220 taking applications as of 6 Dec 2026), of which 33 are grants &amp; prizes</td>
+              <td><a href="https://gulfpitch.com/deadlines.ics" target="_blank" rel="noopener">deadlines.ics</a> (verified live) plus a per-programme ICS</td>
+              <td>Startup-programme map (accelerators, VCs, grants, government programmes); deadline alerts by email, weekly at most</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="note">Counts are as published on each service's own pages on 6 Dec 2026 and change with each refresh.</p>
+    </section>
+
+    <section id="gulf-gap">
+      <h2>The Gulf gap — re-scoped</h2>
+      <p class="prose">
+        The starting hypothesis was that no public feed covers GCC programmes. That is not true: <a href="https://gulfpitch.com/deadlines.ics" target="_blank" rel="noopener">GulfPitch publishes a free GCC ICS feed</a>, and its programme pages each carry a calendar file. The real gap is narrower and three-part:
+      </p>
+      <div class="grid-left">
+        <article class="card evidence-card">
+          <h4>1. No combined GCC + EU calendar</h4>
+          <p>None of the five feeds surveyed unites Gulf and EU calls in one calendar. A team working across both regions — e.g. a Gulf biotech team pairing an EIC Accelerator application with a national programme — must maintain two feeds from different providers with different scopes and refresh cycles. (Modeled: a typical Gulf–EU team today closes that gap with two calendar subscriptions plus a spreadsheet of rolling programmes.)</p>
+        </article>
+        <article class="card evidence-card">
+          <h4>2. The GCC feed is startup-centric</h4>
+          <p>GulfPitch's 428 programmes are dominated by accelerators (72) and VC funds (138); only 33 are grants &amp; prizes, and just 4 had a published deadline in the 30 days from 6 Dec 2026. Most GCC grants run on rolling or call-based windows with no fixed published date, so they are largely invisible to deadline-reminder feeds. (Counts as published on gulfpitch.com, 6 Dec 2026.)</p>
+        </article>
+        <article class="card evidence-card">
+          <h4>3. No research-grant depth on the GCC side</h4>
+          <p>The EU feeds (Cedulor, SciGrant Radar, The Grant Lattice) document specific EU calls with official topic links; no public feed we surveyed does the same for Gulf research funders — RDIA, QRDI, NTDP/MCIT, KFAS, Madaen, Yaqoot. That dataset is exactly what GrantScout maintains: 141 Gulf and 193 EU programmes with each funder's official https link, as of 6 Dec 2026.</p>
+          <p class="source-link"><a href="https://dulabx-company.github.io/grantscout/" target="_blank" rel="noopener">GrantScout live dataset</a></p>
+        </article>
+      </div>
+    </section>
+
+    <section id="feed-shape">
+      <h2>What a Dulabx per-region ICS feed would contain</h2>
+      <p class="prose">
+        Built from the GrantScout dataset and refreshed on the same nightly schedule, each event would carry: the call title, the funder, the region, the deadline, the funder's official source URL, and the date the entry was last verified. One all-day event per deadline — the same convention The Grant Lattice uses — because Gulf funders rarely publish cutoff times, and inventing them would be worse than omitting them. Rolling and call-based programmes would be verified against the funder's page each refresh and included only with a confirmed date.
+      </p>
+      <p class="prose">
+        The paying use case is the alert: a team that misses a GCC or EU deadline waits the full call cycle, so deadline reminders across both regions are a recurring need rather than a one-off export. (Modelled: the revenue path is a subscription on deadline alerts, not the ICS file itself.)
+      </p>
+      <p class="note">Scope note: this is a research page. The ICS feed itself is a separate product decision, pending the EU-partner-finder work stabilizing.</p>
+    </section>
+
+    <section id="related">
+      <h2>Related research</h2>
+      <div class="grid-left">
+        <article class="card">
+          <h3><a href="https://dulabx-company.github.io/grantscout/" target="_blank" rel="noopener">GrantScout</a></h3>
+          <p>The live dataset this page draws on: 141 Gulf and 193 EU funding programmes, each with the funder's official link, refreshed nightly.</p>
+        </article>
+        <article class="card">
+          <h3><a href="../eu-partner-finder/">EU Partner Finder: The Evidence</a></h3>
+          <p>Companion research page: the documented partner-finding gap for Gulf and EU teams applying to EU collaborative calls.</p>
+        </article>
+        <article class="card">
+          <h3><a href="../gulf-eu-grant-landscape/">Gulf–EU Grant Landscape</a></h3>
+          <p>Funder-by-funder landscape of what teams in the Gulf and the EU can actually apply to.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="method">
+      <h2>Method</h2>
+      <p class="prose">
+        Five public feed services were surveyed on 6 Dec 2026: The Grant Lattice, Cedulor, SciGrant Radar, SBIR Radar, and GulfPitch; the EU calls in the GrantScout dataset come from the <a href="https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/home" target="_blank" rel="noopener">EU Funding &amp; Tenders Portal</a>. Every feed URL above returned HTTP 200 on that date. Counts are quoted from each service's own pages on that date and are not Dulabx measurements; anything Dulabx inferred is labelled <em>modeled</em>.
+      </p>
+    </section>
+
+    <section id="next-steps">
+      <h2>Next step</h2>
+      <p class="cta-wrap">
+        <a class="btn" href="../gulf-eu-grant-landscape/">Read the Gulf–EU grant landscape</a>
+      </p>
+      <p class="cta-wrap">
+        The gap is a data gap: Gulf research funders' published deadlines, verified against the funders' own pages and refreshed nightly, in a format calendars already understand. That is a small, shippable feed built on the GrantScout dataset.
+      </p>
+    </section>
+  </main>
+  <footer>
+    <p>&copy; 2026 Dulabx</p>
+    github.com/Dulabx-company
+  </footer>
+</body>
+</html>
