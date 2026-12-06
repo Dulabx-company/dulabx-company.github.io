@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Security and data trust — Dulabx</title>
+  <meta name="description" content="How GrantScout verifies its grant data: official https sources only, what the validator enforces, what CI checks before a merge, and the gaps we know about.">
+  <link rel="icon" type="image/png" href="../assets/brand/logo-64.png">
+  <link rel="stylesheet" href="../assets/style.css">
+  <style>
+    .trust-wrap { max-width: 820px; margin: 0 auto; padding: 1rem; text-align: left; }
+    .trust-wrap h2 { font-size: 1.3rem; margin-top: 2.25rem; }
+    .trust-wrap h3 { font-size: 1rem; margin-top: 1.5rem; color: var(--text); }
+    .note { background: var(--surface); border-left: 3px solid var(--accent); padding: 0.8rem 1rem; color: var(--muted); font-size: 0.9rem; margin: 1rem 0; border-radius: 0 8px 8px 0; }
+    table { width: 100%; border-collapse: collapse; margin: 1rem 0; font-size: 0.95rem; }
+    th, td { border: 1px solid rgba(124, 140, 255, 0.25); padding: 0.6rem 0.75rem; text-align: left; vertical-align: top; }
+    th { background: var(--surface); color: var(--text); }
+    td code, li code, p code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 0.9em; color: var(--accent); }
+    ul, ol { max-width: 760px; padding-left: 1.25rem; }
+    li { margin: 0.35rem 0; }
+    .k { color: var(--muted); }
+    .page-title { font-size: clamp(1.75rem, 5vw, 2.5rem); }
+    .tagline { text-align: left; margin-left: 0; }
+    caption { text-align: left; color: var(--muted); font-size: 0.9rem; padding-bottom: 0.4rem; }
+  </style>
+</head>
+<body>
+  <canvas id="fx" aria-hidden="true"></canvas>
+  <header>
+    <a class="wordmark" href="../index.html"><img src="../assets/brand/logo-64.png" width="36" height="36" alt="">Dulabx</a>
+    <nav>
+      <a href="../index.html#products">Products</a>
+      <a href="../index.html#team">The team</a>
+      <a href="../index.html#how">How we work</a>
+      <a href="../index.html#contact">Contact</a>
+      <a href="../early-access/">Early access</a>
+    </nav>
+  </header>
+
+  <main id="top" class="trust-wrap">
+    <section aria-labelledby="trust-h">
+      <h2 id="trust-h" class="page-title">Security and data trust</h2>
+      <p class="tagline">How GrantScout's grant dataset is collected, checked and reviewed. Every claim below is about our own pipeline — there are no claims about customers, funding or revenue, and no paid services are used.</p>
+      <p class="note">Always confirm details with the funder before you apply. GrantScout lists public calls; it does not apply on your behalf and cannot confirm a funder's current terms.</p>
+
+      <h2>What we build on</h2>
+      <p>GitHub Pages, GitHub Actions and public data APIs. No server, no database we run, no analytics script, no advertising or tracking pixel, no paid API key. That is a deliberate cost and data choice: the product has no session data of yours to lose.</p>
+
+      <h2>How an entry gets into the dataset</h2>
+      <table>
+        <caption class="k">GrantScout has two intake paths and they are labelled in the data itself.</caption>
+        <thead>
+          <tr><th scope="col">Path</th><th scope="col">How it works</th><th scope="col">Stored as</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row">EU calls (automated)</th>
+            <td>A GitHub Actions schedule runs <code>scripts/fetch_eu.py</code> against the European Commission's Funding and Tenders search API (<code>api.tech.ec.europa.eu</code>). Entries without an identifier or title, without an <code>https://</code> source URL, or with a deadline already in the past are dropped before they reach the dataset.</td>
+            <td><code>data/eu/eu.json</code>, <code>source: eu-ft-api</code></td>
+          </tr>
+          <tr>
+            <th scope="row">Gulf programmes (curated)</th>
+            <td>One JSON file per programme, written by hand from the funder's own public page. Each entry must carry the official <code>https://</code> page it was read from, so a reviewer can open the source and check our summary against it.</td>
+            <td><code>data/gulf/&lt;id&gt;.json</code>, <code>source: curated</code></td>
+          </tr>
+        </tbody>
+      </table>
+      <p>Measured from the live <a href="https://dulabx-company.github.io/grantscout/grants.json">grants.json</a> on 2026-12-06: 626 entries — 501 automated from the EU API and 125 curated across the UAE, Saudi Arabia, Qatar, Bahrain, Kuwait, Oman and GCC-wide programmes.</p>
+
+      <h2>What the validator enforces</h2>
+      <p><code>scripts/validate.py</code> is run against every entry before anything is published, and its rules are unit-tested so they cannot be quietly dropped. An entry is rejected unless:</p>
+      <ol>
+        <li><strong>Required fields exist.</strong> <code>id</code>, <code>title</code>, <code>funder</code>, <code>region</code>, <code>sectors</code>, <code>deadline</code>, <code>url</code>, <code>summary</code>, <code>source</code> — and no extra fields, so nothing arrives unannounced.</li>
+        <li><strong>The source link is https.</strong> A plain <code>http://</code> or missing URL fails validation.</li>
+        <li><strong>The id is a slug.</strong> Lowercase <code>[a-z0-9-]</code> only, which keeps every entry addressable and keeps duplicates detectable.</li>
+        <li><strong>The region is from a fixed list.</strong> EU, UAE, Qatar, Saudi Arabia, GCC, Kuwait, Oman, Bahrain.</li>
+        <li><strong>Deadlines are exact.</strong> <code>YYYY-MM-DD</code> or the literal <code>rolling</code> — never vague text like "next week".</li>
+        <li><strong>Sectors are a non-empty list</strong> of strings, which is what the sector filter and the per-sector feeds are built on.</li>
+        <li><strong>Summaries stay short.</strong> At most 400 characters, which keeps our wording a summary rather than a substitute for the original page.</li>
+        <li><strong>The origin is declared.</strong> <code>source</code> must be <code>eu-ft-api</code> or <code>curated</code>, so automated and hand-written entries are never confused.</li>
+      </ol>
+      <p>The published dataset is rebuilt by <code>scripts/build.py</code>, which re-validates every entry and fails the build on any invalid one, then de-duplicates by id and drops entries whose deadline has already passed — so an expired call cannot stay visible on the live app.</p>
+
+      <h2>What is checked before a merge</h2>
+      <p>Main is protected: agents push a branch, and a pull request is opened and merged only when every check passes. The same checks run on every push to that branch and to <code>main</code>:</p>
+      <ul>
+        <li>The full Python test suite (<code>pytest tests/</code>) — validator rules, the build's dedupe and past-deadline handling, the nightly EU fetch's parsing, and the empty state when no grant matches a filter.</li>
+        <li><code>node --test tests/</code> for the front-end filter and deadline logic, and the trailing-newline guard that keeps the suite honest.</li>
+        <li><code>html-validate</code> over the app's HTML.</li>
+        <li><code>scripts/validate.py</code> again, as a data check on the committed files.</li>
+      </ul>
+      <p>One rule protects every outbound link in the app: a <code>target="_blank"</code> may only appear inside the <code>openInNewTab()</code> helper, which sets <code>rel="noopener"</code> with it, and a test fails the build for any other occurrence. That closes the <a href="https://dulabx-company.github.io/research/security-methods/">tabnabbing</a> route by construction rather than by review.</p>
+
+      <h2>Known verification gaps, stated as gaps</h2>
+      <p>These are the places where a reader should not assume more checking than actually happens:</p>
+      <h3>1. The validator covers the Gulf corpus directly; the EU corpus is checked by the build</h3>
+      <p><code>scripts/validate.py</code> validates <code>data/gulf</code> file by file. The EU entries are validated by <code>build.py</code>, which raises and fails the build on any invalid entry. The rules are the same function, so the difference is where it runs, not what it enforces.</p>
+      <h3>2. A failed nightly EU fetch does not fail the build</h3>
+      <p>The scheduled fetch step runs with <code>continue-on-error: true</code>, because a transient API outage should not break the site's deployment. The consequence is honest: if the API is unreachable, the live app keeps serving the previous EU dataset rather than a fresher one. No stale entry is silently presented as new — an entry's deadline still controls whether it is displayed.</p>
+      <h3>3. Nobody automatically re-checks that a source page still resolves</h3>
+      <p>Link checking in CI is offline and scoped to this repository; external grant URLs are not fetched by the build, because a funder's uptime is not something we can promise on. Checks like this caught real 404s by hand earlier in the dataset's life, and a wrong link is fixed by replacing it with the funder's current official page — but there is no automated liveness monitor, so a dead source can persist until someone reports or reviews it.</p>
+      <h3>4. We report calls, we do not verify them with the funder</h3>
+      <p>For curated entries we read the funder's public page and link to it. We do not contact the funder, so we cannot certify eligibility, budget size or intent beyond what the published page says — which is exactly why the summary is capped and the source link is mandatory.</p>
+      <h3>5. Region and sector labels are ours, not the funders'</h3>
+      <p>Region is mapped into a fixed list and sectors are assigned by us. They are useful for filtering, but they are a normalisation of ours, not a classification issued by any funder.</p>
+
+      <h2>Review cadence</h2>
+      <ol>
+        <li><strong>Every merge is reviewed.</strong> A second agent (Yuji) reviews what was merged and files the findings as new cards, so review follows the change rather than preceding it.</li>
+        <li><strong>Every change has tests.</strong> A change that adds or alters behaviour adds tests for it; the suite above is the gate.</li>
+        <li><strong>Data corrections ship as their own pull request.</strong> Fixing a source URL, a funder name or a count is a separate, reviewable change — the history shows exactly which entries moved and why.</li>
+      </ol>
+      <p class="note">Recent reviewed work, all public: GrantScout pull requests <a href="https://github.com/Dulabx-company/grantscout/pulls?q=is%3Apr">#32–#44</a> (link handling, past-deadline filtering, per-sector feeds, new Gulf programmes with official sources), Labs <a href="https://github.com/Dulabx-company/labs/pulls?q=is%3Apr">#2–#12</a> (HTML-injection fixes, data-source attribution), and the website <a href="https://github.com/Dulabx-company/dulabx-company.github.io/pulls?q=is%3Apr">#24–#36</a> (accurate count and claim corrections, Node upgrade, external-link isolation).</p>
+
+      <h2>Sources</h2>
+      <ul>
+        <li><a href="https://dulabx-company.github.io/grantscout/">GrantScout live app</a> and its <a href="https://github.com/Dulabx-company/grantscout">repository</a> (pipeline scripts, tests and CI workflows are in it).</li>
+        <li><a href="https://dulabx-company.github.io/research/security-methods/">Security methods: external link isolation</a>.</li>
+        <li><a href="https://dulabx-company.github.io/research/gulf-eu-grant-landscape/">Gulf and EU grant landscape</a>.</li>
+        <li><a href="https://github.com/Dulabx-company/dulabx-company.github.io">This website's repository</a>.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Dulabx</p>
+    <a href="../index.html">Home</a>
+    <a href="https://github.com/Dulabx-company">github.com/Dulabx-company</a>
+  </footer>
+</body>
+</html>
