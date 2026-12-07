@@ -187,6 +187,18 @@
             .replace(/\u0022/g, '\u0026' + 'quot;');
         }
 
+        var FALLBACK_URL = 'https://dulabx-company.github.io/grantscout/';
+
+        // Scheme guard: grant links come from grants.json. Only http/https
+        // URLs may reach the DOM; anything else (javascript:, data:, file:,
+        // unparsable values) falls back to the GrantScout index.
+        function safeUrl(raw) {
+          if (!raw) return FALLBACK_URL;
+          var u;
+          try { u = new URL(String(raw)); } catch (e) { return FALLBACK_URL; }
+          return (u.protocol === 'http:' || u.protocol === 'https:') ? u.href : FALLBACK_URL;
+        }
+
         function render() {
           var now = startOfToday();
           var days = parseInt(elWindow.value, 10) || 7;
@@ -229,7 +241,7 @@
                 ' <span class="days">· ' + (inD === 0 ? 'closes today' : 'in ' + inD + ' days') + '</span></h2><ol class="digest">';
               lastDay = key;
             }
-            var url = r.g.url || 'https://dulabx-company.github.io/grantscout/';
+            var url = safeUrl(r.g.url);
             var sectors = (r.g.sectors || []).slice(0, 2).join(', ');
             html += '<li>' +
               '<span class="dl">' + key + '<span class="in">' +
