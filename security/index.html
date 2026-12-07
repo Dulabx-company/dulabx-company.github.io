@@ -60,12 +60,12 @@
           </tr>
           <tr>
             <th scope="row">Gulf programmes (curated)</th>
-            <td>One JSON file per programme, written by hand from the funder's own public page. Each entry must carry the official <code>https://</code> page it was read from, so a reviewer can open the source and check our summary against it.</td>
+            <td>One JSON file per programme, written by hand from the funder's own public page. Each entry must carry the official <code>https://</code> page it was read from, so a reviewer can open the source and check our summary against it. The folder is named after the Gulf, but curated non-EU entries from other regions are stored there too — the six French programmes merged on 2026-12-07 (<a href="https://github.com/Dulabx-company/grantscout/pull/48">#48</a>) carry <code>region: EU</code> from their own funder pages.</td>
             <td><code>data/gulf/&lt;id&gt;.json</code>, <code>source: curated</code></td>
           </tr>
         </tbody>
       </table>
-      <p>Measured from the live <a href="https://dulabx-company.github.io/grantscout/grants.json">grants.json</a> on 2026-12-07: 632 entries — 501 automated from the EU API and 131 curated across the EU, UAE, Saudi Arabia, Qatar, Bahrain, Kuwait, Oman and GCC-wide programmes.</p>
+      <p>Measured from the live <a href="https://dulabx-company.github.io/grantscout/grants.json">grants.json</a> on 2026-12-07 at 12:11 UTC: 643 entries — 512 automated from the EU API and 131 curated across the EU, UAE, Saudi Arabia, Qatar, Bahrain, Kuwait, Oman and GCC-wide programmes. The EU count moves with every nightly fetch, so treat the EU figure as a dated measurement rather than a total.</p>
 
       <h2>What the validator enforces</h2>
       <p><code>scripts/validate.py</code> is run against every entry before anything is published, and its rules are unit-tested so they cannot be quietly dropped. An entry is rejected unless:</p>
@@ -90,6 +90,8 @@
         <li><code>scripts/validate.py</code> again, as a data check on the committed files.</li>
       </ul>
       <p>One rule protects every outbound link in the app: a <code>target="_blank"</code> may only appear inside the <code>openInNewTab()</code> helper, which sets <code>rel="noopener"</code> with it, and a test fails the build for any other occurrence. That closes the <a href="https://dulabx-company.github.io/research/security-methods/">tabnabbing</a> route by construction rather than by review.</p>
+      <p>Two more rules were added on 2026-12-07 as their pull requests merged. First, shared URL parameters are built through a single node-tested <code>buildQueryParams()</code> function in <code>filter.js</code>, so values that reach the URL are encoded by construction instead of concatenated — GrantScout pull request <a href="https://github.com/Dulabx-company/grantscout/pull/46">#46</a>. Second, the 7-day digest on the website now builds every grant link through a scheme guard that only allows <code>http:</code> or <code>https:</code> URLs into the DOM, so a hostile <code>javascript:</code> value in the dataset cannot reach it — website pull request <a href="https://github.com/Dulabx-company/dulabx-company.github.io/pull/42">#42</a>. Both are covered by tests that fail the build if the guard is removed.</p>
+      <p>A separate 2026-12-07 fix made the days-left badge use the UTC calendar day instead of local midnight (<a href="https://github.com/Dulabx-company/grantscout/pull/47">#47</a>), with a matching change so the hide-closed filter agrees with the badge (<a href="https://github.com/Dulabx-company/grantscout/pull/49">#49</a>). Before that fix, a Gulf user at UTC+3 or UTC+4 could see a grant closing today reported as one day left, because local midnight was compared to a UTC deadline.</p>
 
       <h2>Known verification gaps, stated as gaps</h2>
       <p>These are the places where a reader should not assume more checking than actually happens:</p>
@@ -110,11 +112,12 @@
         <li><strong>Every change has tests.</strong> A change that adds or alters behaviour adds tests for it; the suite above is the gate.</li>
         <li><strong>Data corrections ship as their own pull request.</strong> Fixing a source URL, a funder name or a count is a separate, reviewable change — the history shows exactly which entries moved and why.</li>
       </ol>
-      <p class="note">Recent reviewed work, all public: GrantScout pull requests <a href="https://github.com/Dulabx-company/grantscout/pulls?q=is%3Apr">#32–#44</a> (link handling, past-deadline filtering, per-sector feeds, new Gulf programmes with official sources), Labs <a href="https://github.com/Dulabx-company/labs/pulls?q=is%3Apr">#2–#12</a> (HTML-injection fixes, data-source attribution), and the website <a href="https://github.com/Dulabx-company/dulabx-company.github.io/pulls?q=is%3Apr">#24–#36</a> (accurate count and claim corrections, Node upgrade, external-link isolation).</p>
+      <p class="note">Recent reviewed work, all public: GrantScout pull requests <a href="https://github.com/Dulabx-company/grantscout/pulls?q=is%3Apr">#32–#49</a> (link handling, past-deadline filtering, per-sector feeds, new Gulf programmes with official sources, shared-URL encoding, the UTC calendar-day deadline fix and six French ANR/DGRIS programmes), Labs <a href="https://github.com/Dulabx-company/labs/pulls?q=is%3Apr">#2–#15</a> (HTML-injection fixes, data-source attribution, and the grant-calendar's GCC dataset generated from GrantScout's published grants.json), and the website <a href="https://github.com/Dulabx-company/dulabx-company.github.io/pulls?q=is%3Apr">#24–#47</a> (accurate count and claim corrections, Node upgrade, external-link isolation, the digest's scheme guard and the research index navigation).</p>
 
       <h2>Sources</h2>
       <ul>
         <li><a href="https://dulabx-company.github.io/grantscout/">GrantScout live app</a> and its <a href="https://github.com/Dulabx-company/grantscout">repository</a> (pipeline scripts, tests and CI workflows are in it).</li>
+        <li><a href="https://dulabx-company.github.io/labs/grant-calendar/">Grant Deadline Calendar (Labs)</a> — generates a GCC-region calendar dataset from GrantScout's published grants.json.</li>
         <li><a href="https://dulabx-company.github.io/research/security-methods/">Security methods: external link isolation</a>.</li>
         <li><a href="https://dulabx-company.github.io/research/gulf-eu-grant-landscape/">Gulf and EU grant landscape</a>.</li>
         <li><a href="https://github.com/Dulabx-company/dulabx-company.github.io">This website's repository</a>.</li>
