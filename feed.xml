@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Dulabx — every page we ship</title>
+  <id>https://dulabx-company.github.io/</id>
+  <updated>2026-12-08T15:19:23Z</updated>
+  <link href="https://dulabx-company.github.io/feed.xml" rel="self" />
+  <subtitle>New and updated Dulabx research pages, products and tools.</subtitle>
+  <link href="https://dulabx-company.github.io/" />
+  <entry>
+    <title>Design Partner Outreach — Dulabx Research</title>
+    <id>https://dulabx-company.github.io/research/design-partner-outreach/</id>
+    <link href="https://dulabx-company.github.io/research/design-partner-outreach/" />
+    <updated>2026-12-07T14:05:07Z</updated>
+    <summary>The five Gulf university grant teams Dulabx&#x27;s batch-1 design-partner outreach targets, each linked to the public page where it was found, plus the five draft emails, published for review before anything is sent.</summary>
+  </entry>
+  <entry>
+    <title>EU Partner Finder: Evidence Gulf &amp; EU Teams Need Better Tools</title>
+    <id>https://dulabx-company.github.io/research/eu-partner-finder/</id>
+    <link href="https://dulabx-company.github.io/research/eu-partner-finder/" />
+    <updated>2026-12-07T09:18:39Z</updated>
+    <summary>Public evidence that Gulf and EU startup teams and grant writers struggle to find EU consortium partners. CORDIS, EU Funding &amp; Tenders Portal partner search, and Enterprise Europe Network gaps documented with sources.</summary>
+  </entry>
+  <entry>
+    <title>Funding Guide for AI Startups in the GCC — Dulabx Research</title>
+    <id>https://dulabx-company.github.io/research/gcc-funding-guide-for-ai-startups/</id>
+    <link href="https://dulabx-company.github.io/research/gcc-funding-guide-for-ai-startups/" />
+    <updated>2026-12-04T03:03:12Z</updated>
+    <summary>A practical guide to non-dilutive funding programmes for AI startups across the GCC: Saudi Arabia, UAE, Qatar, Bahrain, Kuwait, Oman. Every programme has an official source link.</summary>
+  </entry>
+  <entry>
+    <title>GCC Programme Eligibility Guide for Founders — Dulabx Research</title>
+    <id>https://dulabx-company.github.io/research/gcc-programme-eligibility-guide/</id>
+    <link href="https://dulabx-company.github.io/research/gcc-programme-eligibility-guide/" />
+    <updated>2026-12-08T03:33:18Z</updated>
+    <summary>Who can actually apply to KISR PGRP/PDRP, RDIA TAQADAM, RDIA SIGP, NBK FoundHER and KFAS grants: nationality and residency, company age and stage, sector and funding, with the official source page for every claim.</summary>
+  </entry>
+  <entry>
+    <title>Grant Deadline Calendars: What Exists, and the Gulf Gap</title>
+    <id>https://dulabx-company.github.io/research/grant-deadline-calendar/</id>
+    <link href="https://dulabx-company.github.io/research/grant-deadline-calendar/" />
+    <updated>2026-12-06T05:07:44Z</updated>
+    <summary>Survey of public grant-deadline calendars and ICS feeds for EU and Gulf funding calls, with the Gulf gap re-scoped against the feeds that actually exist. Verified 6 Dec 2026.</summary>
+  </entry>
+  <entry>
+    <title>Grant-Proposal Outline Generator — Dulabx Research</title>
+    <id>https://dulabx-company.github.io/research/grant-proposal-outline-generator/</id>
+    <link href="https://dulabx-company.github.io/research/grant-proposal-outline-generator/" />
+    <updated>2026-12-06T03:23:19Z</updated>
+    <summary>Why grant writers need structured outlines, what prior art exists, our data advantage from 626 live programmes, and a proposed alpha scope for a Gulf/EU outline generator.</summary>
+  </entry>
+  <entry>
+    <title>Gulf + EU Grant Landscape for Tech Teams — Dulabx Research</title>
+    <id>https://dulabx-company.github.io/research/gulf-eu-grant-landscape/</id>
+    <link href="https://dulabx-company.github.io/research/gulf-eu-grant-landscape/" />
+    <updated>2026-12-06T02:29:39Z</updated>
+    <summary>A practical overview of the top 10 grant programmes across the Gulf and EU, eligibility patterns, deadline calendar, and how GrantScout helps teams find the right funding.</summary>
+  </entry>
+  <entry>
+    <title>Security Methods: External Link Isolation — Dulabx Research</title>
+    <id>https://dulabx-company.github.io/research/security-methods/</id>
+    <link href="https://dulabx-company.github.io/research/security-methods/" />
+    <updated>2026-12-06T16:20:21Z</updated>
+    <summary>How GrantScout handles external links securely: the openInNewTab helper from links.js prevents tabnabbing by enforcing rel=noopener on every target=_blank link.</summary>
+  </entry>
+  <entry>
+    <title>Funding deadline digest — next 7 days | GrantScout by Dulabx</title>
+    <id>https://dulabx-company.github.io/digest/</id>
+    <link href="https://dulabx-company.github.io/digest/" />
+    <updated>2026-12-07T00:56:45Z</updated>
+    <summary>Grant funding calls closing in the next seven days, Gulf and Europe, with funder, deadline and official link.</summary>
+  </entry>
+  <entry>
+    <title>Early access — GrantScout by Dulabx</title>
+    <id>https://dulabx-company.github.io/early-access/</id>
+    <link href="https://dulabx-company.github.io/early-access/" />
+    <updated>2026-12-08T03:33:18Z</updated>
+    <summary>Request early access to GrantScout, an AI-powered grant radar for Gulf and Europe teams.</summary>
+  </entry>
+  <entry>
+    <title>Security and data trust — Dulabx</title>
+    <id>https://dulabx-company.github.io/security/</id>
+    <link href="https://dulabx-company.github.io/security/" />
+    <updated>2026-12-07T21:57:42Z</updated>
+    <summary>How GrantScout verifies grant data: official https sources only and the checks CI runs before merge.</summary>
+  </entry>
+</feed>
