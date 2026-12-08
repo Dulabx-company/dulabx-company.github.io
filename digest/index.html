@@ -83,6 +83,7 @@
             <option value="14">14 days</option>
             <option value="30">30 days</option>
           </select>
+          <button id="btn-ics" class="btn" type="button" aria-label="Export current list as .ics calendar file">Export .ics</button>
           <span id="asof" class="tag">loading…</span>
         </div>
 
@@ -265,6 +266,71 @@
           out.innerHTML = '<div class="empty">The live grant feed could not be loaded right now. The full dataset is <a href="https://dulabx-company.github.io/grantscout/grants.json">grants.json</a> — 626 open programmes, 9 closing within seven days of 6 Dec 2026.</div>';
         }
 
+        // ICS export helper
+        function pad2(n) { return (n < 10 ? '0' : '') + n; }
+        function icsDate(ts) {
+          var d = new Date(ts);
+          return d.getUTCFullYear() + pad2(d.getUTCMonth() + 1) + pad2(d.getUTCDate()) +
+            'T' + pad2(d.getUTCHours()) + pad2(d.getUTCMinutes()) + pad2(d.getUTCSeconds()) + 'Z';
+        }
+        function icsNow() { return icsDate(Date.now()); }
+        function icsEscape(s) {
+          return String(s || '').replace(/[\\;,]/g, function(c) { return '\\' + c; })
+            .replace(/\n/g, '\\n').replace(/\r/g, '');
+        }
+        function buildICS(rows, windowDays) {
+          var lines = [
+            'BEGIN:VCALENDAR',
+            'VERSION:2.0',
+            'PRODID:-//Dulabx//GrantScout Deadline Digest//EN',
+            'CALSCALE:GREGORIAN',
+            'METHOD:PUBLISH',
+            'X-WR-CALNAME:GrantScout Deadline Digest (' + windowDays + ' days)',
+            'X-WR-TIMEZONE:UTC'
+          ];
+          for (var i = 0; i < rows.length; i++) {
+            var r = rows[i], g = r.g, ts = r.ts;
+            lines.push('BEGIN:VEVENT');
+            lines.push('UID:' + icsEscape(g.id || g.title) + '@grantscout.dulabx');
+            lines.push('DTSTAMP:' + icsNow());
+            lines.push('DTSTART:' + icsDate(ts));
+            lines.push('SUMMARY:' + icsEscape(g.title));
+            lines.push('DESCRIPTION:' + icsEscape(g.funder + (g.sectors ? ' · ' + g.sectors.join(', ') : '') + ' · ' + g.region + ' · ' + g.url));
+            lines.push('URL:' + icsEscape(g.url));
+            lines.push('END:VEVENT');
+          }
+          lines.push('END:VCALENDAR');
+          return lines.join('\r\n');
+        }
+        function downloadICS() {
+          var now = startOfToday();
+          var days = parseInt(elWindow.value, 10) || 7;
+          var zone = elRegion.value;
+          var horizon = now + days * DAY;
+          var rows = [];
+          for (var i = 0; i < grants.length; i++) {
+            var g = grants[i];
+            var ts = parse(g.deadline);
+            if (ts === null) continue;
+            if (ts <= now) continue;
+            if (ts > horizon) continue;
+            if (zone === 'gulf' && GULF.indexOf(g.region) === -1) continue;
+            if (zone === 'eu' && GULF.indexOf(g.region) !== -1) continue;
+            rows.push({ g: g, ts: ts });
+          }
+          rows.sort(function (a, b) { return a.ts - b.ts; });
+          if (!rows.length) { alert('No deadlines in the current filter to export.'); return; }
+          var blob = new Blob([buildICS(rows, days)], { type: 'text/calendar;charset=utf-8' });
+          var url = URL.createObjectURL(blob);
+          var a = document.createElement('a');
+          a.href = url;
+          a.download = 'grantscout-digest-' + days + 'd.ics';
+          document.body.appendChild(a);
+          a.click();
+          document.body.removeChild(a);
+          URL.revokeObjectURL(url);
+        }
+
         fetch(DATA)
           .then(function (r) { if (!r.ok) throw new Error('http ' + r.status); return r.json(); })
           .then(function (data) {
@@ -273,6 +339,7 @@
             if (elRegion.addEventListener) {
               elRegion.addEventListener('change', render);
               elWindow.addEventListener('change', render);
+              document.getElementById('btn-ics').addEventListener('click', downloadICS);
             }
             render();
           })
