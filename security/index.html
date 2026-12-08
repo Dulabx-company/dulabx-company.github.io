@@ -61,12 +61,12 @@
           </tr>
           <tr>
             <th scope="row">Gulf programmes (curated)</th>
-            <td>One JSON file per programme, written by hand from the funder's own public page. Each entry must carry the official <code>https://</code> page it was read from, so a reviewer can open the source and check our summary against it. The folder is named after the Gulf, but curated non-EU entries from other regions are stored there too — the six French programmes merged on 2026-12-07 (<a href="https://github.com/Dulabx-company/grantscout/pull/48">#48</a>) carry <code>region: EU</code> from their own funder pages.</td>
+            <td>One JSON file per programme, written by hand from the funder's own public page. Each entry must carry the official <code>https://</code> page it was read from, so a reviewer can open the source and check our summary against it. The folder is named after the Gulf, but curated non-EU entries from other regions are stored there too. The six French programmes merged on 2026-12-07 (<a href="https://github.com/Dulabx-company/grantscout/pull/48">#48</a>) are the exception the other way: they live in <code>data/eu/</code> with <code>region: EU</code> from their own funder pages, not in <code>data/gulf/</code>.</td>
             <td><code>data/gulf/&lt;id&gt;.json</code>, <code>source: curated</code></td>
           </tr>
         </tbody>
       </table>
-      <p>Measured from the live <a href="https://dulabx-company.github.io/grantscout/grants.json">grants.json</a> on 2026-12-07 at 12:11 UTC: 643 entries — 512 automated from the EU API and 131 curated across the EU, UAE, Saudi Arabia, Qatar, Bahrain, Kuwait, Oman and GCC-wide programmes. The EU count moves with every nightly fetch, so treat the EU figure as a dated measurement rather than a total.</p>
+      <p>Measured from the live <a href="https://dulabx-company.github.io/grantscout/grants.json">grants.json</a> on 2026-12-08 at 22:16 UTC: 666 entries — 510 automated from the EU API and 156 curated. The EU count moves with every nightly fetch, so treat the EU figure as a dated measurement rather than a total.</p>
 
       <h2>What the validator enforces</h2>
       <p><code>scripts/validate.py</code> is run against every entry before anything is published, and its rules are unit-tested so they cannot be quietly dropped. An entry is rejected unless:</p>
