@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Grant Deadline Calendars: What Exists, and the Gulf Gap</title>
-  <meta name="description" content="Survey of public grant-deadline calendars and ICS feeds for EU and Gulf funding calls, with the Gulf gap re-scoped against the feeds that actually exist. Verified 6 Dec 2026.">
+  <meta name="description" content="Survey of public grant-deadline calendars and ICS feeds for EU and Gulf funding calls, with the Gulf gap re-scoped against the feeds that actually exist. Counters data refreshed from the live GrantScout feed on 9 Dec 2026; feed URLs verified live on 6 Dec 2026.">
   <link rel="stylesheet" href="../../assets/style.css">
   <script src="../../assets/fx.js" defer></script>
   <style>
@@ -125,7 +125,7 @@
         </article>
         <article class="card evidence-card">
           <h4>3. No research-grant depth on the GCC side</h4>
-          <p>The EU feeds (Cedulor, SciGrant Radar, The Grant Lattice) document specific EU calls with official topic links; no public feed we surveyed does the same for Gulf research funders — RDIA, QRDI, NTDP/MCIT, KFAS, Madaen, Yaqoot. That dataset is exactly what GrantScout maintains: 141 Gulf and 193 EU programmes with each funder's official https link, as of 6 Dec 2026.</p>
+          <p>The EU feeds (Cedulor, SciGrant Radar, The Grant Lattice) document specific EU calls with official topic links; no public feed we surveyed does the same for Gulf research funders — RDIA, QRDI, NTDP/MCIT, KFAS, Madaen, Yaqoot. That dataset is exactly what GrantScout maintains: 167 Gulf programmes and 547 EU programmes with each funder's official https link in the live feed, counted from grants.json on 9 Dec 2026.</p>
           <p class="source-link"><a href="https://dulabx-company.github.io/grantscout/" target="_blank" rel="noopener">GrantScout live dataset</a></p>
         </article>
       </div>
@@ -137,9 +137,12 @@
         Built from the GrantScout dataset and refreshed on the same nightly schedule, each event would carry: the call title, the funder, the region, the deadline, the funder's official source URL, and the date the entry was last verified. One all-day event per deadline — the same convention The Grant Lattice uses — because Gulf funders rarely publish cutoff times, and inventing them would be worse than omitting them. Rolling and call-based programmes would be verified against the funder's page each refresh and included only with a confirmed date.
       </p>
       <p class="prose">
+        <strong>Built:</strong> the alpha Labs project <a href="https://dulabx-company.github.io/labs/grant-calendar/">Grant Deadline Calendar</a> now does exactly this from the same live GrantScout feed: it lists open EU and Gulf deadlines with the official funder link and downloads a valid .ics file for one region or all regions, for Google Calendar, Outlook and Apple Calendar. Every event keeps the funder's official URL, so a reader can check the date on the funder's own page.
+      </p>
+      <p class="prose">
         The paying use case is the alert: a team that misses a GCC or EU deadline waits the full call cycle, so deadline reminders across both regions are a recurring need rather than a one-off export. (Modelled: the revenue path is a subscription on deadline alerts, not the ICS file itself.)
       </p>
-      <p class="note">Scope note: this is a research page. The ICS feed itself is a separate product decision, pending the EU-partner-finder work stabilizing.</p>
+      <p class="note">Scope note: counters were refreshed from the live GrantScout feed on 9 Dec 2026 (714 programmes: 167 Gulf, 547 EU); the five-service survey and its feed URLs were verified live on 6 Dec 2026 and rechecked HTTP 200 on 9 Dec 2026. The ICS feed itself is the alpha Labs project above, not this research page.</p>
     </section>
 
     <section id="related">
@@ -147,7 +150,7 @@
       <div class="grid-left">
         <article class="card">
           <h3><a href="https://dulabx-company.github.io/grantscout/" target="_blank" rel="noopener">GrantScout</a></h3>
-          <p>The live dataset this page draws on: 141 Gulf and 193 EU funding programmes, each with the funder's official link, refreshed nightly.</p>
+          <p>The live dataset this page draws on: 714 funding programmes in total (167 Gulf, 547 EU), each with the funder's official link, counted from the live feed on 9 Dec 2026.</p>
         </article>
         <article class="card">
           <h3><a href="../eu-partner-finder/">EU Partner Finder: The Evidence</a></h3>
