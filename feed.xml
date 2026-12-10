@@ -2,10 +2,17 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>Dulabx — every page we ship</title>
   <id>https://dulabx-company.github.io/</id>
-  <updated>2026-12-08T15:19:23Z</updated>
+  <updated>2026-12-10T05:52:00Z</updated>
   <link href="https://dulabx-company.github.io/feed.xml" rel="self" />
   <subtitle>New and updated Dulabx research pages, products and tools.</subtitle>
   <link href="https://dulabx-company.github.io/" />
+  <entry>
+    <title>GCC Startup Programmes Landscape — Dulabx Research</title>
+    <id>https://dulabx-company.github.io/research/gcc-startup-programmes/</id>
+    <link href="https://dulabx-company.github.io/research/gcc-startup-programmes/" />
+    <updated>2026-12-10T05:52:00Z</updated>
+    <summary>GCC startup programmes landscape: Qatar (Startup Qatar Investment Program, Qatar Foundation, ADQPC), UAE (Abu Dhabi DED Tanami, Hub71, Emirates Development Bank), Kuwait (KFAS, PAAET), Bahrain (EDB, Tamkeen) and Oman (SME Development Authority Riyada). Official sources, eligibility and deadlines as published, with a ?country= filter. Verified 10 Dec 2026.</summary>
+  </entry>
   <entry>
     <title>Design Partner Outreach — Dulabx Research</title>
     <id>https://dulabx-company.github.io/research/design-partner-outreach/</id>
