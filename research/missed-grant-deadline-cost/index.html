@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Cost of Missing a Grant Deadline — Dulabx Research</title>
+  <meta name="description" content="What a missed grant deadline actually costs Gulf and EU teams: the live GrantScout deadline pressure on 10 Dec 2026, the monitoring hours a weekly check takes, and the value at risk — modelled, labelled, with official sources for every dated claim.">
+  <link rel="stylesheet" href="../../assets/style.css">
+  <script src="../../assets/fx.js" defer></script>
+  <style>
+    .prose { max-width: 720px; margin: 1.5rem auto; text-align: left; color: var(--muted); }
+    .grid-left { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.25rem; max-width: 1080px; margin: 2rem auto 0; text-align: left; }
+    .evidence-card { border-left: 3px solid var(--accent); padding-left: 1rem; margin: 1rem 0; }
+    .evidence-card h4 { margin: 0 0 0.5rem; font-size: 1rem; }
+    .evidence-card p { margin: 0 0 0.5rem; font-size: 0.95rem; }
+    .source-link { font-size: 0.85rem; color: var(--accent); }
+    .table-wrap { max-width: 1080px; margin: 2rem auto 0; text-align: left; overflow-x: auto; }
+    .comp-table { width: 100%; border-collapse: collapse; font-size: 0.9rem; }
+    .comp-table th { padding: 0.75rem; text-align: left; border-bottom: 1px solid rgba(124,140,255,0.25); }
+    .comp-table td { padding: 0.75rem; border-bottom: 1px solid rgba(124,140,255,0.1); vertical-align: top; }
+    .unknown { color: var(--muted); font-style: italic; }
+    .note { max-width: 720px; margin: 1rem auto; font-size: 0.85rem; color: var(--muted); text-align: left; }
+  </style>
+</head>
+<body>
+  <canvas id="fx" aria-hidden="true"></canvas>
+  <header>
+    <a class="wordmark" href="../../index.html"><img src="../../assets/brand/logo-64.png" width="36" height="36" alt="">Dulabx</a>
+    <nav>
+      <a href="../../index.html#products">Products</a>
+      <a href="../../index.html#team">The team</a>
+      <a href="../../index.html#how">How we work</a>
+      <a href="../../index.html#contact">Contact</a>
+      <a href="../../early-access/">Early access</a>
+    </nav>
+  </header>
+  <main id="top">
+    <section id="hero">
+      <h1>The Cost of Missing a Grant Deadline</h1>
+      <p class="tagline">How much is at stake when a call closes unnoticed, what watching deadlines by hand actually costs in hours, and why the Gulf half of the calendar is the hardest part to watch. Measured from the live GrantScout dataset on 10 December 2026; every money figure on this page is labelled <em>modelled</em>, not measured.</p>
+      <a class="btn primary" href="https://dulabx-company.github.io/grantscout/">Open GrantScout</a>
+    </section>
+
+    <section id="pressure">
+      <h2>The pressure, measured today</h2>
+      <p class="prose">
+        On 10 December 2026 the live GrantScout dataset held <strong>456 programmes</strong>, of which <strong>248 carry a published future deadline</strong> and 208 publish no closing date at all (rolling or undated). Deadlines do not arrive evenly: <strong>18 calls close within 7 days</strong> of today, <strong>20 within 14 days</strong> and 32 within 30 days — the rest spread across the year. The dataset is public and each deadline links to the funder&rsquo;s own page (<a href="https://dulabx-company.github.io/grantscout/" target="_blank" rel="noopener">GrantScout live dataset</a>).
+      </p>
+      <p class="prose">
+        The next 14 days are the concrete version of the risk. Two European Commission calls close tomorrow, 11 December (<a href="https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/46939903" target="_blank" rel="noopener">Community-led actions to restore our ocean, seas and waters</a>; <a href="https://webgate.ec.europa.eu/prospect/external/publishedcalls.htm?callId=187975" target="_blank" rel="noopener">ROOTS Zambia</a>). Four calls close on 14 December and twelve on 15 December — including all four KFAS research-grant lines sharing one deadline (<a href="https://www.kfas.org.kw/research/grants/Applied-Research-Grants" target="_blank" rel="noopener">Applied</a>, <a href="https://www.kfas.org.kw/research/grants/Fundamental-Research-Grants" target="_blank" rel="noopener">Fundamental</a>, <a href="https://www.kfas.org.kw/research/grants/Policy-Research-Grants" target="_blank" rel="noopener">Policy</a>, <a href="https://www.kfas.org.kw/research/grants/Young-Researcher-Grants" target="_blank" rel="noopener">Young Researcher</a>, 15 September to 15 December 2026 per KFAS). Innovate UK&rsquo;s UK-Singapore CRD 2026 follows on 16 December (&pound;3,000,000 total fund, closing 11:00 UK time, per <a href="https://www.ukri.org/opportunity/uk-singapore-crd-2026/" target="_blank" rel="noopener">UKRI</a>), and the German PtJ hydrogen Module 1 outline deadline on 17 December (<a href="https://www.ptj.de/en/project-funding/international-hydrogen-projects-bmwk-module-1" target="_blank" rel="noopener">PtJ</a>). A team that checks its funder pages monthly learns about most of these after they have closed.
+      </p>
+      <div class="table-wrap">
+        <table class="comp-table">
+          <thead>
+            <tr><th scope="col">Window from 10 Dec 2026</th><th scope="col">Calls closing</th><th scope="col">Of which Gulf</th><th scope="col">Reading</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Within 7 days</td><td>18</td><td>4 (all KFAS, 15 Dec)</td><td>The miss window: a monthly check has already lost these.</td></tr>
+            <tr><td>Within 14 days</td><td>20</td><td>4</td><td>Two European Commission calls close tomorrow (11 Dec).</td></tr>
+            <tr><td>Within 30 days</td><td>32</td><td>4</td><td>KAUST Global Fellowship (Stage 2) is next on the Gulf side: 15 Jan 2027 (<a href="https://kgfp.kaust.edu.sa/" target="_blank" rel="noopener">KAUST KGFP</a>).</td></tr>
+            <tr><td>Within 60 days</td><td>129</td><td>5</td><td>The January cliff: 97 more calls land between day 31 and day 60.</td></tr>
+            <tr><td>All dated</td><td>248</td><td>6</td><td>Only 6 of 248 dated deadlines are Gulf programmes today.</td></tr>
+            <tr><td>No published deadline</td><td>208</td><td>157 of 163 Gulf rows</td><td>Rolling or undated: no date to put in a diary at all.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="note">Counts are a snapshot of <a href="https://dulabx-company.github.io/grantscout/" target="_blank" rel="noopener">GrantScout live dataset</a> on 10 Dec 2026 (456 programmes: 245 EU, 53 Saudi Arabia, 27 Qatar, 26 UAE, 23 Bahrain, 21 Oman, 19 Kuwait, 12 GCC-wide, 30 Nordic rows). Gulf rows total 163; only the 6 above publish a future closing date. The rest are checked against their funder pages because there is no date to trust.</p>
+    </section>
+
+    <section id="value">
+      <h2>What one missed call can be worth</h2>
+      <p class="prose">
+        GrantScout does not publish award amounts per programme, so this page does not invent one. What the official pages state varies enormously: UK-Singapore CRD 2026 publishes a &pound;3,000,000 total fund for UK registered businesses collaborating with Singapore (<a href="https://www.ukri.org/opportunity/uk-singapore-crd-2026/" target="_blank" rel="noopener">UKRI</a>). At the other end, Qatar Foundation&rsquo;s Innovation Coupon tiers top out at QAR 200,000 for demo-product stage startups (<a href="https://www.qf.org.qa/innovation-coupon" target="_blank" rel="noopener">QF Innovation Coupon</a>), and KFAS research grants carry no published amount on the grant pages checked here. A missed deadline therefore forfeits <em>whatever that call was worth to that team</em> — <span class="unknown">unknown per programme in our dataset, stated per funder page where published</span>. The cost model below treats the saw-it-too-late case as losing the full value of one relevant call, whatever it turns out to be for you.
+      </p>
+    </section>
+
+    <section id="monitoring">
+      <h2>Cost 1 — watching by hand (modelled)</h2>
+      <p class="prose">
+        <em>Modelled, not measured.</em> A team tracking a realistic shortlist of 30 relevant programmes across, say, 12 funders still has to re-open 12 funder pages a week to catch openings, extensions and closures — call it 10 minutes a page including noting what changed: roughly <strong>2 hours a week, about 100 hours a year</strong>. At a blended internal rate of $50/hour that is about <strong>$5,000 a year in staff time</strong> spent purely on watching. Halve the assumptions and it is still ~50 hours. The arithmetic is ours; the inputs (12 funders, 10 minutes) are stated so you can substitute your own. Teams that track the full 456-programme landscape, or funders whose pages state no deadline at all, pay more: there is no date to diary, so the only control is the revisit itself.
+      </p>
+      <p class="prose">
+        The market already prices the alternative. On 8 December 2026 we verified published prices for deadline-alert services: SBIR Radar Pro at $19/month founding price, GrantWatch from $22/week, Instrumentl from $299/month, GrantForward quote-only by institution size (<a href="../grant-alerts/">Do Grant Seekers Pay for Deadline Alerts?</a>). None of them covers Gulf funders — which is why the Gulf half of a team&rsquo;s calendar is still a spreadsheet and a weekly page-refresh, and why 157 of 163 Gulf programmes in GrantScout publish no date to alert on.
+      </p>
+    </section>
+
+    <section id="model">
+      <h2>Cost 2 — the miss itself (modelled)</h2>
+      <p class="prose">
+        <em>Modelled, not measured.</em> Take a team that applies to 6 calls a year and, watching by hand, catches 5 of 6 in time. The sixth is not lost because the science was weak; it closed five days after the team&rsquo;s last check — the 10 December snapshot shows 18 calls closing inside a single week, so this is not a contrived edge case. The cost of that one miss, stated honestly, is: the full value of that call to that team (per-funder, see above), plus the sunk preparation already spent (proposals are usually drafted before the deadline is noticed), plus a year&rsquo;s wait if the call is annual. Against the ~$5,000/year monitoring bill above, a single avoided miss on even a five-figure grant pays for the watching many times over — but only <em>if</em> the team would actually have applied and won. We cannot measure that counterfactual, and we do not claim a Dulabx customer saved any specific amount: no such customer figure exists.
+      </p>
+      <div class="grid-left">
+        <article class="card evidence-card">
+          <h4>Measured (live dataset, 10 Dec 2026)</h4>
+          <p>456 programmes tracked; 248 dated, 208 undated. 18 close within 7 days, 20 within 14, 129 land inside 60 days. Gulf side: 163 programmes, 6 dated deadlines (4 KFAS on 15 Dec, KAUST KGFP 15 Jan 2027, UAEREP 12 Mar 2027).</p>
+          <p class="source-link">Source: <a href="https://dulabx-company.github.io/grantscout/" target="_blank" rel="noopener">GrantScout live dataset</a></p>
+        </article>
+        <article class="card evidence-card">
+          <h4>Modelled (our arithmetic, inputs stated)</h4>
+          <p>~2 hours/week to re-check 12 funder pages &asymp; 100 hours/year &asymp; ~$5,000/year at $50/hour. One-in-six miss rate on 6 applications/year as an illustration, not a statistic. Substitute your own hours, rate and funders.</p>
+          <p class="source-link">Inputs stated in the text above; competitor prices <a href="../grant-alerts/">verified 8 Dec 2026</a></p>
+        </article>
+        <article class="card evidence-card">
+          <h4>Unknown (we will not guess)</h4>
+          <p>What any single call is worth to any single team, win probability, and whether Gulf teams will pay for alerts at any price. No Dulabx customer, saving or revenue figure is claimed anywhere on this page.</p>
+          <p class="source-link">Per-funder amounts only where the funder publishes them, linked above</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="gulf">
+      <h2>Why the Gulf half is the expensive half</h2>
+      <p class="prose">
+        242 of the 248 dated deadlines are EU or Nordic. The Gulf programmes GrantScout tracks mostly publish no closing date: of 163 Gulf rows, 157 are rolling or undated on their funder pages. That cuts both ways. A rolling programme can be entered any week — but a call that opens, runs for a short window and closes between monthly checks is invisible until it is gone, and with no date published there is nothing to put in a calendar. The dated Gulf exceptions show the pattern: KFAS runs all four research-grant lines to one shared closing date, 15 December 2026 (<a href="https://www.kfas.org.kw/research/grants/Applied-Research-Grants" target="_blank" rel="noopener">KFAS</a>); KAUST KGFP Stage 2 (full proposal, by invitation) runs 15 November to 15 January (<a href="https://kgfp.kaust.edu.sa/" target="_blank" rel="noopener">KAUST KGFP</a>); UAEREP&rsquo;s rain-enhancement solicitation closes 12 March 2027 in our dataset (<a href="https://assets.ncm.gov.ae/assets/uaerep-2026-solicitation-c7.pdf" target="_blank" rel="noopener">NCM solicitation PDF</a>). Three funders, three different announcement shapes, one shared property: none of it is in a European feed.
+      </p>
+      <p class="prose">
+        That is the gap GrantScout exists to close: Gulf and EU programmes in one list, each linked to the funder&rsquo;s own page, with deadlines where the funder publishes them and an honest blank where they do not. The alert layer our <a href="../grant-alerts/">pricing survey</a> points to — a shortlist per team, an email when a shortlisted call opens or moves, a personal calendar — is untested for Gulf teams. This page&rsquo;s narrower claim is the one the evidence supports: the watching costs real hours today, the misses are visible in this week&rsquo;s data, and the value at risk is whatever each funder publishes for its call.
+      </p>
+    </section>
+
+    <section id="related">
+      <h2>Related research</h2>
+      <div class="grid-left">
+        <article class="card">
+          <h3><a href="../grant-alerts/">Grant Deadline Alerts: Do Teams Pay?</a></h3>
+          <p>Published prices from SBIR Radar Pro, GrantWatch, Instrumentl and GrantForward, and the Gulf dataset none of them cover. Verified 8 Dec 2026.</p>
+        </article>
+        <article class="card">
+          <h3><a href="../grant-deadline-calendar/">Grant Deadline Calendars</a></h3>
+          <p>Public ICS and calendar feeds for EU and Gulf calls, and why none combines both regions.</p>
+        </article>
+        <article class="card">
+          <h3><a href="../gcc-startup-programmes/">GCC Startup Programmes Landscape</a></h3>
+          <p>Qatar, UAE, Kuwait, Bahrain and Oman programmes country by country, with eligibility and deadlines as published.</p>
+        </article>
+        <article class="card">
+          <h3><a href="https://dulabx-company.github.io/grantscout/" target="_blank" rel="noopener">GrantScout</a></h3>
+          <p>The live Gulf + EU dataset this page counts from, each programme linked to the funder&rsquo;s official page.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="method">
+      <h2>Method</h2>
+      <p class="prose">
+        Dataset counts were taken from the live GrantScout build on 10 December 2026 (456 programmes; deadlines as published by each funder; a programme counts as dated only when its entry carries a calendar date). The 20 calls closing 11&ndash;21 December and the 6 dated Gulf deadlines are listed with their official links above; KFAS&rsquo;s 15 December close, UKRI&rsquo;s &pound;3,000,000 fund and 16 December closing, and KAUST KGFP&rsquo;s Stage 2 window were read on the funder pages linked, 10 Dec 2026. Monitoring-time and miss-cost figures are <em>modelled</em> from stated inputs (12 funder pages &times; 10 minutes weekly; $50/hour blended rate; 6 applications/year) — they are arithmetic illustrations, not measurements of any team, and no Dulabx customer figures exist or are claimed. QF Innovation Coupon tier amounts are from the official page linked. Anything not on a funder page is marked <span class="unknown">unknown</span>.
+      </p>
+    </section>
+
+    <section id="next-steps">
+      <h2>Next step</h2>
+      <p class="cta-wrap">
+        <a class="btn" href="../../early-access/">Join early access</a>
+      </p>
+      <p class="cta-wrap">
+        Early-access members shape which deadlines and shortlist features ship first. If your team watches Gulf and EU calls by hand, tell us which funder pages eat your Fridays — that list is the roadmap.
+      </p>
+    </section>
+  </main>
+  <footer>
+    <p>&copy; 2026 Dulabx</p>
+    github.com/Dulabx-company
+  </footer>
+</body>
+</html>
