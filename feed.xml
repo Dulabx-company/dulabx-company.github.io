@@ -2,10 +2,17 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>Dulabx — every page we ship</title>
   <id>https://dulabx-company.github.io/</id>
-  <updated>2026-12-10T05:52:00Z</updated>
+  <updated>2026-12-10T16:42:00Z</updated>
   <link href="https://dulabx-company.github.io/feed.xml" rel="self" />
   <subtitle>New and updated Dulabx research pages, products and tools.</subtitle>
   <link href="https://dulabx-company.github.io/" />
+  <entry>
+    <title>The Cost of Missing a Grant Deadline — Dulabx Research</title>
+    <id>https://dulabx-company.github.io/research/missed-grant-deadline-cost/</id>
+    <link href="https://dulabx-company.github.io/research/missed-grant-deadline-cost/" />
+    <updated>2026-12-10T16:42:00Z</updated>
+    <summary>What a missed grant deadline costs Gulf and EU teams: 18 calls close within 7 days of 10 Dec 2026 in the live GrantScout dataset, manual deadline watching is modelled at about 100 hours a year, and 157 of 163 Gulf programmes publish no closing date. Money figures labelled modelled, every dated claim linked to the funder page. Verified 10 Dec 2026.</summary>
+  </entry>
   <entry>
     <title>GCC Startup Programmes Landscape — Dulabx Research</title>
     <id>https://dulabx-company.github.io/research/gcc-startup-programmes/</id>
