@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Partner Shortlists: The Workflow Grant Teams Pay For — Dulabx Research</title>
+  <meta name="description" content="Why grant teams pay for partner shortlists: the search-filter-share workflow, evidence from 20 sourced teams, a 279-organisation CORDIS dataset, and documented EU partner-search pain points. No prices stated. Verified 11 Dec 2026.">
+  <link rel="stylesheet" href="../../assets/style.css">
+  <script src="../../assets/fx.js" defer></script>
+  <style>
+    .prose { max-width: 720px; margin: 1.5rem auto; text-align: left; color: var(--muted); }
+    .evidence-card { border-left: 3px solid var(--accent); padding-left: 1rem; margin: 1rem 0; }
+    .evidence-card h4 { margin: 0 0 0.5rem; font-size: 1rem; }
+    .evidence-card p { margin: 0; font-size: 0.95rem; }
+    .source-link { font-size: 0.85rem; color: var(--accent); }
+    .table-wrap { max-width: 1080px; margin: 2rem auto; text-align: left; overflow-x: auto; }
+    .comp-table { width: 100%; border-collapse: collapse; font-size: 0.9rem; }
+    .comp-table th { padding: 0.75rem; text-align: left; border-bottom: 1px solid rgba(124,140,255,0.25); }
+    .comp-table td { padding: 0.75rem; border-bottom: 1px solid rgba(124,140,255,0.1); vertical-align: top; }
+  </style>
+</head>
+<body>
+  <canvas id="fx" aria-hidden="true"></canvas>
+  <header>
+    <a class="wordmark" href="../../index.html"><img src="../../assets/brand/logo-64.png" width="36" height="36" alt="">Dulabx</a>
+    <nav>
+      <a href="../../index.html#products">Products</a>
+      <a href="../../index.html#team">The team</a>
+      <a href="../../index.html#how">How we work</a>
+      <a href="../../index.html#contact">Contact</a>
+      <a href="../../early-access/">Early access</a>
+    </nav>
+  </header>
+  <main id="top">
+    <section id="hero">
+      <h1>Partner Shortlists: The Workflow Grant Teams Pay For</h1>
+      <p class="tagline">Why grant teams pay for a partner shortlist instead of searching portals themselves — the exact workflow, the 20 sourced teams who match it, the 279-organisation CORDIS dataset behind the live alpha, and what would have to be true for a team to pay for the recurring version. All source links checked 11 Dec 2026. No prices are stated on this page — pricing is an owner-only decision.</p>
+    </section>
+
+    <section id="workflow">
+      <h2>The workflow, step by step</h2>
+      <p class="prose">A shortlist is not a search box. It is the three-step routine a consortium builder repeats for every call, and the only part they cannot get from the free portals in one place:</p>
+      <div>
+        <article class="evidence-card">
+          <h4>1. Start from one call, not a keyword</h4>
+          <p>A team picks a named call or topic, then needs organisations previously funded in that area. The EU Funding &amp; Tenders Portal does offer partner search by call or topic, but results are capped at 10,000 entries per query ("not all possible matches displayed"), with no quality control on profiles and opaque numeric filter codes.</p>
+          <p class="source-link">Sources: <a href="../eu-partner-finder/#tool-gaps">EU Partner Finder evidence — tool-gaps table</a>; <a href="https://webgate.ec.europa.eu/funding-tenders/opportunities/portal/screen/home" target="_blank" rel="noopener">EU Funding &amp; Tenders Portal</a></p>
+        </article>
+        <article class="evidence-card">
+          <h4>2. Filter the long list down to a defensible few</h4>
+          <p>Country, organisation type and SME status narrow a capped, unranked list to candidates a coordinator can actually approach. The live <a href="https://dulabx-company.github.io/labs/eu-partner-finder/">EU Partner Finder alpha</a> does exactly this filtering over its CORDIS dataset: by country, organisation type, SME-only and topic/programme keyword, with each result linking to its official CORDIS project page.</p>
+          <p class="source-link">Source: <a href="https://dulabx-company.github.io/labs/eu-partner-finder/">EU Partner Finder (Labs alpha — live)</a></p>
+        </article>
+        <article class="evidence-card">
+          <h4>3. Take the list away and work it</h4>
+          <p>The alpha writes the active filters to the URL, so a search can be sent to a colleague as a link, and a "Copy partner names" action exports the filtered names for outreach. That hand-off — a shareable, evidence-backed list instead of a fresh portal session — is the step teams would pay to have done for them, repeatedly, per call.</p>
+          <p class="source-link">Source: <a href="https://dulabx-company.github.io/labs/eu-partner-finder/">EU Partner Finder (Labs alpha — shareable URL filters and copy action)</a>; workflow as documented in its <a href="https://github.com/Dulabx-company/labs/blob/main/eu-partner-finder/README.md">README</a></p>
+        </article>
+      </div>
+      <p class="prose">Status, stated plainly: there is no separate "eu-partner-shortlist" product in Labs today. The workflow above is the one the existing EU Partner Finder alpha (slug <code>eu-partner-finder</code>, status alpha in <code>projects.json</code>) serves. A recurring shortlist service built on it is in planning — it is not released, and no price is published for it.</p>
+    </section>
+
+    <section id="dataset">
+      <h2>The dataset behind the alpha: 279 organisations</h2>
+      <p class="prose">The live alpha's partner data was regenerated from the official CORDIS Horizon Europe bulk download: 279 organisations, one row each, from a snapshot dated 2026-11-10 and downloaded 2026-12-10, covering all 47 EU and associated countries. Every row carries the organisation's CORDIS ID, country, activity type and SME flag, and links to its official CORDIS project page.</p>
+      <p class="prose">That is the honest scale of the alpha — a demonstration dataset, not the full CORDIS universe. The gap between 279 rows and the full partner universe is precisely the paid-for work: slicing the complete CORDIS and portal data by type, year and month so no match is hidden behind a 10,000-result cap, as the evidence page documents for programmatic API slicing.</p>
+      <p class="prose">Sources: <a href="https://cordis.europa.eu/data/cordis-HORIZONprojects-csv.zip" target="_blank" rel="noopener">CORDIS Horizon Europe bulk download (cordis.europa.eu/data)</a>; count and snapshot as recorded on the <a href="../security-methods/">Security Methods page</a> (Labs pull request 45) and in the dataset header of the live <a href="https://dulabx-company.github.io/labs/eu-partner-finder/">EU Partner Finder</a>; caps and slicing gap from <a href="../eu-partner-finder/#tool-gaps">EU Partner Finder evidence — tool-gaps table</a>. Verified 11 Dec 2026.</p>
+    </section>
+
+    <section id="teams">
+      <h2>Who matches this workflow: the 20 sourced teams</h2>
+      <p class="prose">The <a href="../eu-partner-finder-outreach/">EU Partner Finder Outreach</a> page lists the first 20 real teams and organisations, each found on a public page and checked 11 Dec 2026: twelve Gulf-side teams (rows 1–12 — Kuwait University's research offices, Qatar University research support, Khalifa University, KAUST, Sultan Qaboos University, RDIA, Hub71, SDAIA, Qatar Foundation) and eight EU-side teams (rows 13–20 — DLR, TNO, EIT, Vinnova, CDTI, Enterprise Europe Network, UKRI's Horizon Europe NCP, and the EIC). Each row names the public page it was found on.</p>
+      <p class="prose">Why they match the shortlist workflow, in one line per side: a Gulf team is not automatically eligible for Horizon Europe funding and brings its own funding to a consortium, so it buys a shortlist of relevant, previously funded EU organisations to approach; an EU-side team either runs partner matching for others or needs partners to coordinate a call. Vinnova states the service in its own words — "We are here to help you find other actors in your innovation projects" — which is the same job a shortlist does.</p>
+      <p class="prose">Sources: <a href="../eu-partner-finder-outreach/#teams">EU Partner Finder Outreach — the 20-team table (each row linked to its public source page)</a>; <a href="https://research-and-innovation.ec.europa.eu/strategy/strategy-research-and-innovation/europe-world/international-cooperation/regional-dialogues-and-international-organisations/gulf-countries_en" target="_blank" rel="noopener">EC International cooperation — Gulf countries page</a> (Gulf entities bring their own funding); <a href="https://www.vinnova.se/en/" target="_blank" rel="noopener">Vinnova</a>.</p>
+    </section>
+
+    <section id="pain">
+      <h2>The documented pain the shortlist removes</h2>
+      <p class="prose">Four sourced lines, reused from the evidence pages — each one is a step of the workflow above failing today:</p>
+      <div>
+        <article class="evidence-card">
+          <h4>Consortium search is a "needle in a haystack"</h4>
+          <p>The DLR/UKRI/FFG National Contact Point deck: "Searching the formal consortium building mechanisms is a bit like looking for a needle in a haystack – they all look like needles so finding the ones for you can be difficult."</p>
+          <p class="source-link">Source: <a href="https://iuk-business-connect.org.uk/wp-content/uploads/2022/07/04-NCP-Support.pdf" rel="nofollow noopener" target="_blank">Innovate UK / NCP "How to get ready for Horizon Europe and find the right partners?" deck</a></p>
+        </article>
+        <article class="evidence-card">
+          <h4>CORDIS contact is capped and barely answered</h4>
+          <p>"You will be limited to sending only about 10 messages a day and I have heard that there is only about a 10% response rate." Established Horizon Europe participants rarely monitor the portal at all.</p>
+          <p class="source-link">Source: Horizon Europe NCP Cluster 5 guide (horizoneuropencpportal.eu — quote as printed on the NCP site; see <a href="../eu-partner-finder/#pain-points">evidence page</a>)</p>
+        </article>
+        <article class="evidence-card">
+          <h4>Half of EU SMEs report the difficulty</h4>
+          <p>A 2023 SME survey found "difficulties finding suitable partners or consortiums to join (50%)" as a top barrier to joining EU-funded projects.</p>
+          <p class="source-link">Source: <a href="https://theseus.fi/bitstream/handle/10024/865047/Hanninen_Laura.pdf" rel="nofollow noopener" target="_blank">SME view: Participating in EU funded R&amp;I projects (theseus.fi)</a></p>
+        </article>
+        <article class="evidence-card">
+          <h4>Networking beats the tools — so teams pay for systematised networking</h4>
+          <p>UKRI notes there are other ways to identify consortium partners, "though they are generally less effective than networking," and its application timeline puts "Form a consortium" first, at 3–6 months. A newcomer that cannot form a consortium in that window cannot submit at all.</p>
+          <p class="source-link">Sources: <a href="https://www.horizoneurope.ukri.org/find-and-apply-for-opportunities/find-partners-and-build-a-winning-consortium/" target="_blank" rel="noopener">UKRI "Find partners and build a winning consortium"</a>; <a href="https://www.horizoneurope.ukri.org/new-to-horizon-europe/horizon-europe-application-journey/" target="_blank" rel="noopener">UKRI Horizon Europe application journey</a></p>
+        </article>
+      </div>
+    </section>
+
+    <section id="paid-for">
+      <h2>What would make a team pay for the recurring version</h2>
+      <p class="prose">No price is stated here. What follows is the paid-for signal, separated into what the public evidence shows and what is our inference from it — the two are labelled differently on purpose.</p>
+      <div class="table-wrap">
+        <table class="comp-table">
+          <thead>
+            <tr><th scope="col">Signal</th><th scope="col">What the public evidence shows</th><th scope="col">What it means for the recurring shortlist</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Free tools are capped</td><td>Portal results capped at 10,000 entries per query; CORDIS contact limited to ~10 messages/day at ~10% response. <em>(Evidence page, tool-gaps table.)</em></td><td>A shortlist sliced from the full dataset — not the capped view — is the first paid-for output. <em>Inference.</em></td></tr>
+            <tr><td>Partner finding is on the critical path</td><td>UKRI puts "Form a consortium" first in a 3–6 month timeline; some opportunities require a consortium before applying. <em>(UKRI application journey.)</em></td><td>Missing the window means no submission — the shortlist buys time, not information. <em>Inference.</em></td></tr>
+            <tr><td>Half of SMEs feel it</td><td>50% of SMEs in a 2023 survey reported difficulty finding suitable partners or consortiums. <em>(Theseus.fi survey.)</em></td><td>The buyer is a repeat applicant (SMEs and research offices), not a one-off searcher — a recurring list beats a one-time export. <em>Inference.</em></td></tr>
+            <tr><td>Gulf teams must self-fund in</td><td>Gulf entities are not automatically eligible for EU funding and bring their own funding; Saudi Arabia was the most active Gulf country in Horizon 2020 yet participation stays low. <em>(EC Gulf page.)</em></td><td>For rows 1–12 of the 20 teams, a shortlist of previously funded EU organisations is the asset that earns a coordinator's attention. <em>Inference.</em></td></tr>
+            <tr><td>The free route exists but is thin</td><td>National Contact Points give free guidance, yet INCONET-GCC2 found Gulf NCP performance "lower compared with other countries and regions of similar profile," after interviewing 100 participants who found CORDIS partner search "often not seen as sufficient." <em>(INCONET-GCC2 final report.)</em></td><td>Where free capacity is documented as insufficient, a paid shortlist with CORDIS track records attached is the gap-filler. <em>Inference.</em></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="prose">The recurring version, when it ships, would therefore need four things the alpha does not yet do: (1) the full CORDIS/portal dataset sliced by call, not a 279-row demonstration snapshot; (2) per-call refresh, so a shortlist reflects the current call rather than last year's snapshot; (3) quality signals beyond profiles (prior wins in the same destination, coordinator experience); and (4) alerts when a new partner-search announcement matches a team's topic. Until those exist and a real team agrees to pay for them, this page claims demand signals, not customers.</p>
+    </section>
+
+    <section id="next">
+      <h2>Try the alpha, or ask for the shortlist</h2>
+      <p class="prose"><a class="btn primary" href="https://dulabx-company.github.io/labs/eu-partner-finder/">Try the EU Partner Finder alpha</a> — filter the 279-organisation dataset by country, type, SME status and topic, then copy or share the list. The full evidence record is on the <a href="../eu-partner-finder/">EU Partner Finder: The Evidence</a> page and the <a href="../eu-partner-finder-outreach/">20-team outreach page</a>.</p>
+      <p class="prose"><a class="btn" href="../../early-access/">Request early access</a> — no prices, no commitments, no customer claims; the early-access page states what happens next.</p>
+    </section>
+  </main>
+  <footer>
+    <p>&copy; 2026 Dulabx</p>
+    <a href="https://github.com/Dulabx-company">github.com/Dulabx-company</a>
+  </footer>
+</body>
+</html>
