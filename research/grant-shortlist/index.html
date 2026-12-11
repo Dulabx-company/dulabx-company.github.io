@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Why Grant Teams Pay for a Saved Shortlist</title>
+  <meta name="description" content="Evidence from the live GrantScout dataset and public grant-tracking services on the recurring workflow a saved grant shortlist serves: weekly watchlist review, deadline calendar and team-shared export. Verified 11 Dec 2026.">
+  <link rel="stylesheet" href="../../assets/style.css">
+  <script src="../../assets/fx.js" defer></script>
+  <style>
+    .prose { max-width: 720px; margin: 1.5rem auto; text-align: left; color: var(--muted); }
+    .grid-left { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.25rem; max-width: 1080px; margin: 2rem auto 0; text-align: left; }
+    .evidence-card { border-left: 3px solid var(--accent); padding-left: 1rem; margin: 1rem 0; }
+    .evidence-card h4 { margin: 0 0 0.5rem; font-size: 1rem; }
+    .evidence-card p { margin: 0 0 0.5rem; font-size: 0.95rem; }
+    .source-link { font-size: 0.85rem; color: var(--accent); }
+    .table-wrap { max-width: 1080px; margin: 2rem auto 0; text-align: left; overflow-x: auto; }
+    .comp-table { width: 100%; border-collapse: collapse; font-size: 0.9rem; }
+    .comp-table th { padding: 0.75rem; text-align: left; border-bottom: 1px solid rgba(124,140,255,0.25); }
+    .comp-table td { padding: 0.75rem; border-bottom: 1px solid rgba(124,140,255,0.1); vertical-align: top; }
+    .cta-wrap { max-width: 720px; margin: 1.5rem auto; text-align: left; color: var(--muted); }
+    .note { max-width: 720px; margin: 1rem auto; font-size: 0.85rem; color: var(--muted); text-align: left; }
+  </style>
+</head>
+<body>
+  <canvas id="fx" aria-hidden="true"></canvas>
+  <header>
+    <a class="wordmark" href="../../index.html"><img src="../../assets/brand/logo-64.png" width="36" height="36" alt="">Dulabx</a>
+    <nav>
+      <a href="../../index.html#products">Products</a>
+      <a href="../../index.html#team">The team</a>
+      <a href="../../index.html#how">How we work</a>
+      <a href="../../index.html#contact">Contact</a>
+      <a href="../../early-access/">Early access</a>
+    </nav>
+  </header>
+  <main id="top">
+    <section id="hero">
+      <h1>Why grant teams pay for a saved shortlist</h1>
+      <p class="tagline">The recurring workflow behind the Grant Shortlist alpha: save the calls a team will actually chase, review them weekly, and let deadlines reach the calendar before they pass. Evidence from the live GrantScout dataset and the public services teams already pay for. Verified 11 Dec 2026.</p>
+      <a class="btn primary" href="https://dulabx-company.github.io/grantscout/">Open GrantScout</a>
+    </section>
+
+    <section id="dataset">
+      <h2>The dataset a shortlist has to tame</h2>
+      <p class="prose">
+        On 11 Dec 2026 the live GrantScout dataset held <strong>494 programmes</strong> across 14 regions: 250 labelled EU, 65 Saudi Arabia, 29 Qatar, 26 Bahrain, 25 UAE, and 99 more spread across Oman, Kuwait, Denmark, Finland, Sweden, Norway, Switzerland, the Netherlands and the GCC-wide listings. Every entry carries the funder's official https link. That breadth is the point of the dataset — and the reason nobody reads it whole. A team does not want 494 programmes; it wants the dozen it could realistically apply to, kept current week after week.
+      </p>
+      <div class="table-wrap">
+        <table class="comp-table">
+          <thead>
+            <tr><th scope="col">Shape of the live dataset (11 Dec 2026)</th><th scope="col">Count</th><th scope="col">What it means for a shortlist</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Programmes in the public dataset</td>
+              <td>494</td>
+              <td>Too many to re-scan by hand each week; the shortlist is the filtered, team-owned slice.</td>
+            </tr>
+            <tr>
+              <td>Rolling programmes (no fixed deadline)</td>
+              <td>242</td>
+              <td>Half the dataset has no date to put in a calendar. A shortlist still tracks them — they need a status (chasing, parked, ruled out), not a reminder.</td>
+            </tr>
+            <tr>
+              <td>Dated calls</td>
+              <td>249</td>
+              <td>These carry the deadline risk: closing within days is invisible unless something watches the dates for you.</td>
+            </tr>
+            <tr>
+              <td>Closing in December 2026</td>
+              <td>26</td>
+              <td>Example of the weekly churn a review has to catch: four KFAS research grants in Kuwait close on 15 Dec 2026, four days after this count.</td>
+            </tr>
+            <tr>
+              <td>Closing in January 2027</td>
+              <td>74</td>
+              <td>The next review cycle is already loaded — a shortlist saved in December is worked in January.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="note">Counts taken from the live public dataset (<a href="https://dulabx-company.github.io/grantscout/" target="_blank" rel="noopener">dulabx-company.github.io/grantscout</a>) on 11 Dec 2026; they move as GrantScout adds programmes nightly. Worked example from the same dataset: <a href="https://www.kfas.org.kw/research/grants/Applied-Research-Grants" target="_blank" rel="noopener">KFAS Applied Research Grants</a> (Kuwait Foundation for the Advancement of Sciences), deadline 15 Dec 2026 — one of four KFAS calls closing that day.</p>
+    </section>
+
+    <section id="workflow">
+      <h2>The workflow a saved shortlist serves</h2>
+      <p class="prose">
+        Saving a programme is not the product. The product is what happens every week after: the team re-opens its list, sees what closed and what is newly nearby, and pushes the survivors into a shared calendar or spreadsheet. Three named jobs, each already visible in public tools:
+      </p>
+      <div class="grid-left">
+        <article class="card evidence-card">
+          <h4>1. Weekly watchlist review</h4>
+          <p>SBIR Radar sends a weekly digest of new topics and everything closing in 14 days; The Grant Lattice offers a free weekly digest of open calls. The cadence is weekly because calls open and close weekly — a shortlist that is reviewed on that cadence stays a working pipeline instead of a stale bookmark folder. (See our <a href="../grant-deadline-calendar/" rel="noopener">deadline-calendar survey</a>.)</p>
+          <p class="source-link">Sources: <a href="https://sbirradar.com/digest/" target="_blank" rel="noopener">sbirradar.com/digest</a> · <a href="https://thegrantlattice.com/faq.html" target="_blank" rel="noopener">thegrantlattice.com FAQ</a></p>
+        </article>
+        <article class="card evidence-card">
+          <h4>2. Deadline ICS from the shortlist, not the whole dataset</h4>
+          <p>Four public services ship an ICS feed today (The Grant Lattice, Cedulor, SciGrant Radar, SBIR Radar), plus GulfPitch for GCC startup programmes — all verified live on 6 Dec 2026 in our survey. Dulabx's grant-calendar alpha generates the same file per region from GrantScout. A <em>shortlist</em> ICS is stricter: only the calls this team chose, so the calendar shows its pipeline, not every open deadline in Europe and the Gulf.</p>
+          <p class="source-link">See: <a href="../grant-deadline-calendar/" rel="noopener">Grant Deadline Calendars</a> · <a href="https://dulabx-company.github.io/labs/grant-calendar/" target="_blank" rel="noopener">Labs grant-calendar alpha</a></p>
+        </article>
+        <article class="card evidence-card">
+          <h4>3. Team-shared CSV</h4>
+          <p>SBIR Radar's Pro tier adds CSV export alongside email alerts and a personal filtered ICS — the paid features cluster around taking a filtered list out of the tool and into the team's own tracking. A shared CSV is the same job for a grant team dividing calls between writers: each row keeps the funder's official link, so the next person starts from the source, not a summary of a summary.</p>
+          <p class="source-link">Source: <a href="https://sbirradar.com/alerts/" target="_blank" rel="noopener">sbirradar.com/alerts</a></p>
+        </article>
+      </div>
+    </section>
+
+    <section id="pay">
+      <h2>What would make a team pay</h2>
+      <p class="prose">
+        Public pricing already answers part of this. SBIR Radar puts its personal filtered ICS, email alerts and CSV export behind Pro — i.e. teams pay for the <em>filtered, recurring</em> version of a list they could otherwise assemble by hand. Modelled from that evidence, a Gulf + EU team pays when the shortlist removes three costs it cannot remove itself:
+      </p>
+      <div class="grid-left">
+        <article class="card evidence-card">
+          <h4>Missing a deadline costs a call cycle</h4>
+          <p>A missed KFAS, EIC or national-programme deadline is not a day late; the next window may be a year away. The December cluster in the live dataset — 26 calls closing in one month, four of them on a single day in Kuwait — is the concrete version of that risk a weekly review exists to catch.</p>
+        </article>
+        <article class="card evidence-card">
+          <h4>Re-scanning 494 programmes weekly is the unpaid job</h4>
+          <p>242 of the 494 live programmes are rolling, with no deadline to alert on. Only a saved list with statuses survives that shape: the team marks what it is chasing and re-checks the funder's own page when the cycle turns, instead of re-filtering the full dataset every Monday.</p>
+        </article>
+        <article class="card evidence-card">
+          <h4>One list across Gulf and EU funders</h4>
+          <p>No public feed surveyed on 6 Dec 2026 combines GCC and EU calls in a single calendar. A team pairing, say, a Kuwait research grant with a Horizon Europe application currently maintains two regional views; one saved shortlist spanning both is the gap the alpha is built into.</p>
+          <p class="source-link">See: <a href="../grant-deadline-calendar/" rel="noopener">the Gulf gap, re-scoped</a></p>
+        </article>
+      </div>
+      <p class="prose">
+        What teams will <em>not</em> pay for, on this evidence: the raw programme list (free in GrantScout and elsewhere), a deadline file for every call in a region (free ICS feeds already exist), or a saved list nobody reviews. The paid unit is the maintained shortlist — saved, statused, calendar-fed and exportable — refreshed against the funders' own pages.
+      </p>
+    </section>
+
+    <section id="alpha">
+      <h2>Where the alpha fits</h2>
+      <p class="prose">
+        This page is the research half of a pair: Killua's grant-shortlist alpha in Dulabx Labs is the build half, serving exactly the workflow above — save programmes from GrantScout into a team shortlist, review it weekly, export the team's deadlines as ICS and the list as CSV. Until that alpha ships, the pieces teams can use today are the <a href="https://dulabx-company.github.io/grantscout/" target="_blank" rel="noopener">live GrantScout dataset</a> and the region-scoped <a href="https://dulabx-company.github.io/labs/grant-calendar/" target="_blank" rel="noopener">grant-calendar alpha</a>. If your team keeps a grant watchlist by hand today, <a href="../../early-access/">early access</a> is where we are looking for the first design partners to test the shortlist workflow.
+      </p>
+    </section>
+
+    <section id="related">
+      <h2>Related research</h2>
+      <div class="grid-left">
+        <article class="card">
+          <h3><a href="../grant-deadline-calendar/">Grant Deadline Calendars</a></h3>
+          <p>The public ICS and digest services, side by side — and the GCC + EU gap a saved shortlist fills.</p>
+        </article>
+        <article class="card">
+          <h3><a href="../gulf-eu-grant-landscape/">Gulf–EU Grant Landscape</a></h3>
+          <p>Funder-by-funder landscape of what teams in the Gulf and the EU can actually apply to.</p>
+        </article>
+        <article class="card">
+          <h3><a href="../eu-partner-finder/">EU Partner Finder: The Evidence</a></h3>
+          <p>The companion gap: finding consortium partners for collaborative calls, documented from public sources.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="method">
+      <h2>Method</h2>
+      <p class="prose">
+        Dataset counts were taken from the live GrantScout public dataset on 11 Dec 2026 and are Dulabx measurements of our own file, quoted with their date because they change nightly. Service claims (weekly digests, Pro-gated filtered ICS and CSV export, ICS availability) are quoted from each service's own pages, verified 6 Dec 2026 in the companion <a href="../grant-deadline-calendar/" rel="noopener">deadline-calendar survey</a>. Anything Dulabx inferred about willingness to pay is labelled <em>modelled</em>; no customer, price or revenue figure is claimed on this page.
+      </p>
+    </section>
+  </main>
+  <footer>
+    <p>&copy; 2026 Dulabx</p>
+    <a href="https://github.com/Dulabx-company">github.com/Dulabx-company</a>
+  </footer>
+</body>
+</html>
