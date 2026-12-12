@@ -182,6 +182,9 @@ footer p { margin: 0; }
 
 .card h3 { margin-top: 0; }
 
+.card-links { font-size: 0.85rem; margin-top: 0.75rem; }
+.card-links a { white-space: nowrap; }
+
 .checks,
 .steps {
   max-width: 640px;
