@@ -36,6 +36,7 @@
       .body .t a:hover { color: var(--accent); }
       .body .m { font-size: 0.85rem; color: var(--muted); margin-top: 0.2rem; }
       .tag { font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); border: 1px solid rgba(124,140,255,0.3); border-radius: 99px; padding: 0.1rem 0.5rem; }
+      #ics-msg { display: none; font-size: 0.85rem; color: var(--accent); }
       .empty { padding: 1.25rem; border: 1px dashed rgba(124,140,255,0.3); border-radius: 10px; color: var(--muted); }
       .source { font-size: 0.8rem; color: var(--muted); max-width: 760px; margin: 2.5rem auto 0; }
       .source code { font-size: 0.95em; }
@@ -84,7 +85,7 @@
             <option value="30">30 days</option>
           </select>
           <button id="btn-ics" class="btn" type="button" aria-label="Export current list as .ics calendar file">Export .ics</button>
-          <span id="ics-msg" role="status" style="display:none; font-size:0.85rem; color:var(--accent);">No deadlines in the current filter to export.</span>
+          <span id="ics-msg" role="status">No deadlines in the current filter to export.</span>
           <span id="asof" class="tag">loading…</span>
         </div>
 
