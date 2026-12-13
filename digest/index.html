@@ -36,6 +36,7 @@
       .body .t a:hover { color: var(--accent); }
       .body .m { font-size: 0.85rem; color: var(--muted); margin-top: 0.2rem; }
       .tag { font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); border: 1px solid rgba(124,140,255,0.3); border-radius: 99px; padding: 0.1rem 0.5rem; }
+      #ics-msg { display: none; font-size: 0.85rem; color: var(--accent); }
       .empty { padding: 1.25rem; border: 1px dashed rgba(124,140,255,0.3); border-radius: 10px; color: var(--muted); }
       .source { font-size: 0.8rem; color: var(--muted); max-width: 760px; margin: 2.5rem auto 0; }
       .source code { font-size: 0.95em; }
@@ -84,6 +85,7 @@
             <option value="30">30 days</option>
           </select>
           <button id="btn-ics" class="btn" type="button" aria-label="Export current list as .ics calendar file">Export .ics</button>
+          <span id="ics-msg" role="status">No deadlines in the current filter to export.</span>
           <span id="asof" class="tag">loading…</span>
         </div>
 
@@ -278,6 +280,40 @@
           return String(s || '').replace(/[\\;,]/g, function(c) { return '\\' + c; })
             .replace(/\n/g, '\\n').replace(/\r/g, '');
         }
+        // RFC 5545 3.1: no line may exceed 75 octets (excluding the CRLF).
+        // Fold longer lines with CRLF + one leading space; the space counts
+        // toward the 75, so continuation chunks carry at most 74 octets of
+        // text. Cut on UTF-8 octet boundaries only — never inside a
+        // character — so multibyte text (e.g. '·') stays intact.
+        function foldICSLine(line) {
+          function octetLen(s) {
+            var n = 0;
+            for (var i = 0; i < s.length;) {
+              var cp = s.codePointAt(i);
+              n += cp < 0x80 ? 1 : cp < 0x800 ? 2 : cp < 0x10000 ? 3 : 4;
+              i += cp < 0x10000 ? 1 : 2;
+            }
+            return n;
+          }
+          var out = '';
+          var rest = String(line);
+          var limit = 75;
+          while (octetLen(rest) > limit) {
+            var take = 0;
+            var octets = 0;
+            while (take < rest.length) {
+              var cp = rest.codePointAt(take);
+              var width = cp < 0x80 ? 1 : cp < 0x800 ? 2 : cp < 0x10000 ? 3 : 4;
+              if (octets + width > limit) break;
+              octets += width;
+              take += cp < 0x10000 ? 1 : 2;
+            }
+            out += rest.slice(0, take) + '\r\n ';
+            rest = rest.slice(take);
+            limit = 74;
+          }
+          return out + rest;
+        }
         function buildICS(rows, windowDays) {
           var lines = [
             'BEGIN:VCALENDAR',
@@ -300,7 +336,7 @@
             lines.push('END:VEVENT');
           }
           lines.push('END:VCALENDAR');
-          return lines.join('\r\n');
+          return lines.map(foldICSLine).join('\r\n');
         }
         function downloadICS() {
           var now = startOfToday();
@@ -319,7 +355,17 @@
             rows.push({ g: g, ts: ts });
           }
           rows.sort(function (a, b) { return a.ts - b.ts; });
-          if (!rows.length) { alert('No deadlines in the current filter to export.'); return; }
+          if (!rows.length) {
+            var msg = document.getElementById('ics-msg');
+            if (msg) {
+              msg.style.display = 'inline';
+              clearTimeout(msg._hideTimer);
+              msg._hideTimer = setTimeout(function () { msg.style.display = 'none'; }, 4000);
+            } else {
+              alert('No deadlines in the current filter to export.');
+            }
+            return;
+          }
           var blob = new Blob([buildICS(rows, days)], { type: 'text/calendar;charset=utf-8' });
           var url = URL.createObjectURL(blob);
           var a = document.createElement('a');
