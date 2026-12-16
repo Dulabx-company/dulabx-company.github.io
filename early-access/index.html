@@ -18,6 +18,10 @@
     .draft-note-top { color: var(--muted); font-style: italic; margin: 1.5rem auto 0; max-width: 720px; font-size: 0.95rem; }
     .cta-section { margin-top: 3rem; }
     .cta-section p { max-width: 560px; margin: 0 auto 1.5rem; color: var(--muted); }
+    .products-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1.25rem; margin: 2rem 0; text-align: left; }
+    .product-card { background: var(--surface); border: 1px solid rgba(124, 140, 255, 0.25); border-radius: var(--radius); padding: 1.5rem; }
+    .product-card h3 { margin-top: 0; color: var(--accent); }
+    .product-card .btn { margin-top: 0.75rem; }
   </style>
 </head>
 <body>
@@ -43,23 +47,27 @@
       <div class="offer-grid">
         <article class="offer-card">
           <h3>Live grant feed</h3>
-          <p id="grant-count">884 open grants across the Gulf and the EU (209 Gulf, 588 EU-region, 72 explicit Nordic and Swiss regions, plus 15 Netherlands entries), each sourced from the funder's official page. Counted from the live feed on 12 Dec 2026.</p>
+          <p id="grant-count">1,182 open grants across the Gulf and the EU (209 Gulf, 973 EU), each sourced from the funder's official page. Counted from the live feed on 16 Dec 2026.</p>
         </article>
         <article class="offer-card">
-          <h3>Region &amp; sector filters</h3>
-          <p>Filter by region (Gulf, EU, or both), sector, and deadline urgency. Sorted by how soon each call closes.</p>
+          <h3>Grant alerts (ICS)</h3>
+          <p>34 region calendar feeds (one .ics per region) you can subscribe to, generated nightly from the dataset. <a href="https://dulabx-company.github.io/grantscout/calendar-feeds.json" target="_blank" rel="noopener">All feeds</a> — EU, GCC and 32 individual regions.</p>
         </article>
         <article class="offer-card">
-          <h3>Daily refresh</h3>
-          <p>EU calls update nightly via automated GitHub Actions (<a href="https://github.com/Dulabx-company/grantscout/blob/main/.github/workflows/deploy.yml#L6-L7" target="_blank" rel="noopener">cron schedule</a>). Gulf entries are curated from official programme pages — every entry links back to the funder's https source.</p>
+          <h3>Grant Deadline Wall Calendar</h3>
+          <p>A printable 30-day grid of upcoming deadlines from the live dataset, filtered by region, weeks starting Monday. <a href="https://dulabx-company.github.io/labs/grant-deadline-wall-calendar/" target="_blank" rel="noopener">Open the wall calendar</a> (alpha).</p>
         </article>
         <article class="offer-card">
-          <h3>Open data</h3>
-          <p>All grant entries are machine-readable JSON, published openly at <a href="https://dulabx-company.github.io/grantscout/grants.json">grants.json</a>.</p>
+          <h3>Post-Award Obligations Tracker</h3>
+          <p>Turn your grant agreement into a dated checklist: reports, payment milestones, audits, procurement and hiring duties, each with a due date from your award date. <a href="https://dulabx-company.github.io/labs/post-award-obligations/" target="_blank" rel="noopener">Open the tracker</a> (alpha).</p>
         </article>
         <article class="offer-card">
           <h3>7-day deadline digest</h3>
           <p>The calls closing in the next seven days, with funder, deadline and official link, at <a href="../digest/">the deadline digest</a>.</p>
+        </article>
+        <article class="offer-card">
+          <h3>Open data</h3>
+          <p>All grant entries are machine-readable JSON, published openly at <a href="https://dulabx-company.github.io/grantscout/grants.json">grants.json</a>; Atom feed at <a href="../feed.xml">feed.xml</a>.</p>
         </article>
       </div>
     </section>
@@ -79,6 +87,28 @@
         <article class="offer-card">
           <h3>NGOs &amp; SMEs</h3>
           <p>EIC Accelerator, Eurostars, mbrif, ADIO and other instruments surfaced automatically with deadlines front and centre.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="products-you-get">
+      <h2>What teams get in early access</h2>
+      <p class="tagline">Three live tools built on the GrantScout dataset, plus the early-access queue.</p>
+      <div class="products-grid">
+        <article class="product-card">
+          <h3>Grant alerts (ICS)</h3>
+          <p>Subscribe to per-region ICS calendar feeds (EU, GCC, 32 individual regions) — your calendar shows every dated deadline automatically.</p>
+          <a class="btn" href="https://dulabx-company.github.io/grantscout/calendar-feeds.json" target="_blank" rel="noopener">View all feeds</a>
+        </article>
+        <article class="product-card">
+          <h3>Wall calendar</h3>
+          <p>Printable 30-day grid of upcoming grant deadlines, filtered by region, weeks starting Monday.</p>
+          <a class="btn" href="https://dulabx-company.github.io/labs/grant-deadline-wall-calendar/" target="_blank" rel="noopener">Open wall calendar</a>
+        </article>
+        <article class="product-card">
+          <h3>Post-award tracker</h3>
+          <p>Enter your award date and get a dated checklist of reports, payments, audits and hiring duties from the funder's own terms.</p>
+          <a class="btn" href="https://dulabx-company.github.io/labs/post-award-obligations/" target="_blank" rel="noopener">Open tracker</a>
         </article>
       </div>
     </section>
@@ -117,7 +147,7 @@
       <h2>Request early access</h2>
       <p>We're rolling out GrantScout to a small group of design partners first. If you work with teams that apply for public funding in the Gulf or Europe, get in touch and we'll add you to the list.</p>
       <a class="btn primary" href="https://github.com/Dulabx-company/dulabx-company.github.io/issues/new?title=Early%20access%20request&amp;labels=early-access">Request early access</a>
-      <p class="draft-note-top"><span>Every request gets a reply within a day: what early access unlocks, and one question on what you would pay for (alerts, custom shortlist, proposal help). As of 13 Dec 2026, a GitHub API check of the Dulabx-company repos found no pending early-access requests.</span></p>
+      <p class="draft-note-top"><span>Every request gets a reply within a day: what early access unlocks, and one question on what you would pay for (alerts, custom shortlist, proposal help). As of 16 Dec 2026, a GitHub API check of the Dulabx-company repos found no pending early-access requests.</span></p>
       <p class="contact-sub"><a href="https://github.com/Dulabx-company">Follow us on GitHub</a></p>
     </section>
   </main>
