@@ -14,10 +14,14 @@
   <link rel="alternate" type="application/atom+xml" title="Dulabx — every page we ship" href="feed.xml">
   <link rel="alternate" type="application/atom+xml" title="GrantScout — open grants" href="https://dulabx-company.github.io/grantscout/feed.xml">
   <link rel="stylesheet" href="assets/style.css">
+  <style>
+    .skip-link{position:fixed;top:-4rem;left:50%;transform:translateX(-50%);background:var(--accent);color:var(--bg);padding:.5rem 1rem;border-radius:var(--radius);z-index:100;text-decoration:none;font:600 .9rem inherit}.skip-link:focus{top:1rem}
+  </style>
   <script src="assets/fx.js" defer></script>
   <script src="assets/products.js" defer></script>
 </head>
 <body>
+  <a href="#top" class="skip-link">Skip to main content</a>
   <canvas id="fx" aria-hidden="true"></canvas>
   <header>
     <a class="wordmark" href="#top"><img src="assets/brand/logo-64.png" srcset="assets/brand/logo-64.png 1x, assets/brand/logo-192.png 3x" width="36" height="36" alt="">Dulabx</a>
