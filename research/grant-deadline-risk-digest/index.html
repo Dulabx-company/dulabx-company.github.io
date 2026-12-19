@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>What Gulf/EU Teams Pay for in Grant-Deadline Risk</title>
+  <meta name="description" content="Evidence that teams tracking grant deadlines pay for a weekly risk digest: competitor pricing, funder alert systems, and community pain points. All sources public, verified 18 Dec 2026.">
+  <link rel="stylesheet" href="../../assets/style.css">
+  <script src="../../assets/fx.js" defer></script>
+  <style>
+    .prose { max-width: 720px; margin: 1.5rem auto; text-align: left; color: var(--muted); }
+    .prose-sm { max-width: 720px; margin: 1.5rem auto; text-align: left; color: var(--muted); font-size: 0.9rem; }
+    .grid-left { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.25rem; max-width: 1080px; margin: 2rem auto 0; text-align: left; }
+    .evidence-card { border-left: 3px solid var(--accent); padding-left: 1rem; margin: 1rem 0; }
+    .evidence-card h4 { margin: 0 0 0.5rem; font-size: 1rem; }
+    .evidence-card p { margin: 0 0 0.5rem; font-size: 0.95rem; }
+    .source-link { font-size: 0.85rem; color: var(--accent); }
+    .table-wrap { max-width: 1080px; margin: 2rem auto 0; text-align: left; overflow-x: auto; }
+    .comp-table { width: 100%; border-collapse: collapse; font-size: 0.9rem; }
+    .comp-table th { padding: 0.75rem; text-align: left; border-bottom: 1px solid rgba(124,140,255,0.25); }
+    .comp-table td { padding: 0.75rem; border-bottom: 1px solid rgba(124,140,255,0.1); vertical-align: top; }
+    .cta-wrap { max-width: 720px; margin: 1.5rem auto; text-align: left; color: var(--muted); }
+    .note { max-width: 720px; margin: 1rem auto; font-size: 0.85rem; color: var(--muted); text-align: left; }
+    .delta-box { max-width: 1080px; margin: 2rem auto; padding: 1.5rem; border: 1px solid rgba(124,140,255,0.25); border-radius: 8px; text-align: left; }
+    .delta-box h3 { margin-top: 0; }
+    .delta-box ul { margin: 0.5rem 0 0 1.5rem; }
+    .delta-box li { margin: 0.5rem 0; }
+  </style>
+</head>
+<body>
+  <canvas id="fx" aria-hidden="true"></canvas>
+  <header>
+    <a class="wordmark" href="../../index.html"><img src="../../assets/brand/logo-64.png" width="36" height="36" alt="">Dulabx</a>
+    <nav>
+      <a href="../../index.html#products">Products</a>
+      <a href="../../index.html#team">The team</a>
+      <a href="../../index.html#how">How we work</a>
+      <a href="../../index.html#contact">Contact</a>
+      <a href="../../early-access/">Early access</a>
+    </nav>
+  </header>
+  <main id="top">
+    <section id="hero">
+      <h1>What Gulf and EU Teams Pay for in Grant-Deadline Risk</h1>
+      <p class="tagline">Evidence that teams tracking grant deadlines pay for a weekly digest telling them which open calls expire in the next 14 days and what changed since last week — and our data already measures that. All sources public, verified 18 Dec 2026.</p>
+      <a class="btn primary" href="https://dulabx-company.github.io/grantscout/">Open GrantScout</a>
+    </section>
+
+    <section id="problem">
+      <h2>The problem to prove or kill</h2>
+      <p class="prose">
+        <strong>Hypothesis:</strong> Teams that track grant deadlines pay for a digest that tells them, once a week, which open calls expire in the next 14 days and what changed since last week — and our data already measures that.
+      </p>
+      <p class="prose">
+        This page tests that hypothesis with public evidence only: competitor pricing pages showing teams pay for weekly/biweekly deadline digests, funder alert systems showing the official infrastructure teams already rely on, and community threads where grant writers and research-office admins describe the deadline-tracking work they do manually today.
+      </p>
+    </section>
+
+    <section id="competitor-evidence">
+      <h2>Competitor pricing — teams pay for deadline digests today</h2>
+      <p class="prose">
+        Five European grant-tracking services publish pricing that explicitly lists weekly or biweekly deadline digests as a paid feature. All prices and features verified live on 18 Dec 2026.
+      </p>
+      <div class="table-wrap">
+        <table class="comp-table">
+          <thead>
+            <tr>
+              <th scope="col">Service</th>
+              <th scope="col">Free tier digest</th>
+              <th scope="col">Paid tier (price)</th>
+              <th scope="col">What the paid digest adds</th>
+              <th scope="col">Source (verified 18 Dec 2026)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><a href="https://grantsby.eu/" target="_blank" rel="noopener">Grantsby</a></td>
+              <td>Email digest: top 10 matches plus urgent grants</td>
+              <td>Pro — €10/mo</td>
+              <td>Weekly &amp; biweekly digests of <strong>every match</strong>; email deadline reminders (60, 30, 14, 7, 1 day ahead); calendar subscription for grant deadlines</td>
+              <td><a href="https://grantsby.eu/pricing" target="_blank" rel="noopener">grantsby.eu/pricing</a></td>
+            </tr>
+            <tr>
+              <td><a href="https://raiselens.com/" target="_blank" rel="noopener">Raise Lens</a></td>
+              <td>One saved search, new matches in weekly email</td>
+              <td>Pro — £50/mo (£500/yr)</td>
+              <td>Daily alerts for unlimited saved searches; deadline calendar sync and CSV export; named signals and briefings 30 days before free tier</td>
+              <td><a href="https://raiselens.com/pricing" target="_blank" rel="noopener">raiselens.com/pricing</a></td>
+            </tr>
+            <tr>
+              <td><a href="https://grantforge.eu/" target="_blank" rel="noopener">GrantForge</a></td>
+              <td>1 call watch, monthly digest</td>
+              <td>Scout — €29/mo (€290/yr)</td>
+              <td>Unlimited watches, <strong>weekly digests</strong>; call analysis and fit assessment (scope, outcomes, eligibility, time left)</td>
+              <td><a href="https://grantforge.eu/pricing" target="_blank" rel="noopener">grantforge.eu/pricing</a></td>
+            </tr>
+            <tr>
+              <td><a href="https://grantlark.com/" target="_blank" rel="noopener">Grantlark</a></td>
+              <td>Daily email digest</td>
+              <td>Starter — €24/mo (€290/yr)</td>
+              <td>Written reason on every match; exclusions applied before programmes reach you; instant alerts for top matches</td>
+              <td><a href="https://grantlark.com/en/pricing" target="_blank" rel="noopener">grantlark.com/en/pricing</a></td>
+            </tr>
+            <tr>
+              <td><a href="https://www.eufundportal.com/" target="_blank" rel="noopener">EU Fund Portal</a></td>
+              <td>Browse limited rows, no alerts</td>
+              <td>One plan — €69/mo</td>
+              <td>Daily email alerts (07:00 UTC new-call digest, 07:45 UTC saved-search digests, 08:00 UTC 7-day deadline reminders); Slack webhooks; 105 feeds, 32+ jurisdictions, 24h refresh</td>
+              <td><a href="https://www.eufundportal.com/pricing" target="_blank" rel="noopener">eufundportal.com/pricing</a></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="note">
+        All pricing pages returned HTTP 200 on 18 Dec 2026. Features quoted from each service's own pricing page on that date. Currency and billing intervals as published.
+      </p>
+    </section>
+
+    <section id="funder-evidence">
+      <h2>Funder alert systems — official infrastructure teams already rely on</h2>
+      <p class="prose">
+        EU and GCC funders run their own alert systems. Teams use these because they are authoritative — but they are fragmented across portals, and none combines Gulf and EU calls in a single weekly risk view.
+      </p>
+      <div class="grid-left">
+        <article class="card evidence-card">
+          <h4>EU Funding &amp; Tenders Portal — saved searches with notifications</h4>
+          <p>Registered users save searches (programme, keywords, status, deadline window) and enable notifications. Frequency options: as soon as possible, daily, or weekly. Covers all directly managed EU calls (Horizon Europe, EIC, Digital Europe, LIFE, etc.). Does not cover national EU programmes or GCC funders.</p>
+          <p class="source-link"><a href="https://webgate.ec.europa.eu/funding-tenders-opportunities/spaces/IT/pages/127205385/Content+centre" target="_blank" rel="noopener">webgate.ec.europa.eu — Content centre documentation</a></p>
+        </article>
+        <article class="card evidence-card">
+          <h4>TED (Tenders Electronic Daily) — search alerts</h4>
+          <p>Free EU Login account enables saved searches with daily, weekly, fortnightly, or monthly email alerts. Up to 25 search alerts. Covers EU public procurement and grant notices published in TED.</p>
+          <p class="source-link"><a href="https://ted.europa.eu/en/help/about-search-results" target="_blank" rel="noopener">ted.europa.eu — About search results</a></p>
+        </article>
+        <article class="card evidence-card">
+          <h4>UKRI Horizon Europe — curated NCP newsletters</h4>
+          <p>UKRI runs GovDelivery for general Horizon Europe news/events and curated NCP newsletters tailored to research areas. Separate from the EU Portal — UK-specific guidance layer.</p>
+          <p class="source-link"><a href="https://www.horizoneurope.ukri.org/news-and-events/sign-up-for-newsletters/" target="_blank" rel="noopener">horizoneurope.ukri.org — Sign up for newsletters</a></p>
+        </article>
+        <article class="card evidence-card">
+          <h4>ERC — news alerts</h4>
+          <p>ERC operates a newsletter signup at <code>erc.europa.eu/keep-updated-erc</code> for call announcements and news. Referenced in multiple ERC work programme PDFs and presentations.</p>
+          <p class="source-link"><a href="https://erc.europa.eu/legal-notice" target="_blank" rel="noopener">erc.europa.eu/legal-notice — News subscription</a></p>
+        </article>
+        <article class="card evidence-card">
+          <h4>GulfPitch — GCC deadline alerts</h4>
+          <p>"Deadline alerts: new deadlines and new programmes on GulfPitch, by email. One email a week at most." Also publishes a free <code>.ics</code> calendar feed (<a href="https://gulfpitch.com/deadlines.ics" target="_blank" rel="noopener">gulfpitch.com/deadlines.ics</a>) covering 428 GCC programmes (220 taking applications as of 18 Dec 2026). Startup-centric: 72 accelerators, 138 VC funds, only 33 grants &amp; prizes.</p>
+          <p class="source-link"><a href="https://gulfpitch.com/programs/" target="_blank" rel="noopener">gulfpitch.com/programs</a></p>
+        </article>
+        <article class="card evidence-card">
+          <h4>Opportrail — weekly digest + same-day alerts</h4>
+          <p>UAE &amp; GCC first. "Everyone gets a weekly email of new matches and deadlines; Pro also gets a same-day email for strong new matches and reminders before saved deadlines." Covers 44 countries.</p>
+          <p class="source-link"><a href="https://opportrail.com/" target="_blank" rel="noopener">opportrail.com</a></p>
+        </article>
+        <article class="card evidence-card">
+          <h4>StartupHub.today — opportunity radar</h4>
+          <p>"Opportunities by email" — weekly digest of UAE, Qatar, Saudi, Kuwait programmes with equity-free grants, pitch competitions, and government funds.</p>
+          <p class="source-link"><a href="https://startuphub.today/en/opportunity-radar" target="_blank" rel="noopener">startuphub.today/en/opportunity-radar</a></p>
+        </article>
+      </div>
+    </section>
+
+    <section id="community-evidence">
+      <h2>Community threads — grant writers and research offices describe the work</h2>
+      <p class="prose">
+        Public forums show the manual workflow teams run today: spreadsheets, browser tabs, research-office weekly emails, and the pain of missed deadlines.
+      </p>
+      <div class="grid-left">
+        <article class="card evidence-card">
+          <h4>r/AskAcademia — "How do you keep track of which grants are actually open right now?"</h4>
+          <p>Researcher's partner "has 15 tabs open across funder sites trying to work out which calls she's eligible for, and half the deadlines she finds have already passed." Top answers: research office sends weekly email; manual spreadsheet of 2-year deadline calendar; personal Google Docs database grouped by closing dates; Pivot-RP database access.</p>
+          <p class="source-link"><a href="https://www.reddit.com/r/AskAcademia/comments/1ttxras/how_do_you_keep_track_of_which_grants_are/" target="_blank" rel="noopener">reddit.com/r/AskAcademia — 18 Dec 2026 snapshot</a></p>
+        </article>
+        <article class="card evidence-card">
+          <h4>r/postdoc — same question, same patterns</h4>
+          <p>Answers: university provides Pivot-RP with weekly updates; spreadsheets with sprint boards and physical calendars; contact research office for ECR email lists; text documents listing opportunities by type and typical timing.</p>
+          <p class="source-link"><a href="https://www.reddit.com/r/postdoc/comments/1tu0419/how_do_you_keep_track_of_which_grants_are/" target="_blank" rel="noopener">reddit.com/r/postdoc — 18 Dec 2026 snapshot</a></p>
+        </article>
+        <article class="card evidence-card">
+          <h4>r/ResearchAdmin — "Keep track of all the deadlines"</h4>
+          <p>Research administrators juggle "countless deadlines — proposal submissions, internal routing, sponsor due dates, reports." Tools: Outlook flags → MS To-Do; MS Planner boards per PI with recurring reminders; dedicated Outlook calendar for proposal deadlines; Excel trackers per job; duedateradar.com (built for this).</p>
+          <p class="source-link"><a href="https://www.reddit.com/r/ResearchAdmin/comments/1o99xic/keep_track_of_all_the_deadlines/" target="_blank" rel="noopener">reddit.com/r/ResearchAdmin — 18 Dec 2026 snapshot</a></p>
+        </article>
+        <article class="card evidence-card">
+          <h4>r/nonprofit — multi-year grant deadline tracking</h4>
+          <p>Data stored in CRM, spreadsheet, and grant coordinator's Outlook calendar. "Most effective method: CRM alongside a shared spreadsheet, monthly report comparison." Grant coordinator must be aware of dates; Development Director ultimately responsible.</p>
+          <p class="source-link"><a href="https://www.reddit.com/r/nonprofit/comments/1k294hi/how_do_you_keep_track_of_deadlines_for_multiyear/" target="_blank" rel="noopener">reddit.com/r/nonprofit — 18 Dec 2026 snapshot</a></p>
+        </article>
+        <article class="card evidence-card">
+          <h4>GrantCue blog — "the real problem isn't just the final deadline, it's all the invisible mini-deadlines"</h4>
+          <p>Quotes Reddit r/grantwriting: "I'm drowning in spreadsheets tracking deadlines across 8 clients." Weekly digest is where the spreadsheet meets people — one person, one day, sends the "Upcoming" tab to each owner and backup.</p>
+          <p class="source-link"><a href="https://www.grantcue.com/blog/is-grant-management-a-stressful-job" target="_blank" rel="noopener">grantcue.com/blog — 18 Dec 2026 snapshot</a></p>
+        </article>
+        <article class="card evidence-card">
+          <h4>Yellow Grant — weekly EU deadlines digest</h4>
+          <p>"One email a week with the EU calls closing soon, picked by the programmes you choose. Every open EU funding call and its deadline, checked against the EU Funding &amp; Tenders Portal 3 times a day." Direct evidence of demand for a weekly closing-soon digest.</p>
+          <p class="source-link"><a href="https://deadlines.grant-grants.com/digest/" target="_blank" rel="noopener">deadlines.grant-grants.com/digest</a></p>
+        </article>
+      </div>
+    </section>
+
+    <section id="deadline-density">
+      <h2>Deadline density — why weekly matters</h2>
+      <p class="prose">
+        The cadence of closing calls makes weekly the natural frequency. Raise Lens analysed 17,650 sustainability tenders (last 6 months): <strong>26% close within 2 weeks</strong> (1 in 4), median window 25 days. EU Fund Portal refreshes 105 feeds daily starting 05:00 UTC. GrantScout's live dataset (1,223 entries as of 18 Dec 2026) spans EU, Saudi Arabia, Qatar, UAE, Bahrain, Oman, Kuwait, GCC, Nordics, DACH, Benelux, Southern and Eastern Europe — each with the funder's official https link.
+      </p>
+      <p class="prose-sm"><strong>Measured from public pages:</strong> Raise Lens deadline distribution (raiselens.com/pricing); EU Fund Portal feed count (eufundportal.com/pricing); GrantScout live grants.json count (dulabx-company.github.io/grantscout/grants.json).</p>
+    </section>
+
+    <section id="delta">
+      <h2>The concrete delta a weekly risk digest would deliver</h2>
+      <div class="delta-box">
+        <h3>Versus what exists today</h3>
+        <ul>
+          <li><strong>vs. manual spreadsheet + 15 browser tabs:</strong> One email, once a week, listing every open call expiring in the next 14 days across Gulf + EU, with what changed since last week (new calls, moved deadlines, closed calls). No tabs.</li>
+          <li><strong>vs. EU Portal saved searches (weekly):</strong> EU Portal covers only directly managed EU calls. Misses all national EU programmes (Bpifrance, FFG, Vinnova, Innovationsfonden, Business Finland, CDTI, ANR, NCBR, etc.) and all GCC funders. Our dataset covers both.</li>
+          <li><strong>vs. TED alerts:</strong> TED is procurement-heavy; grant calls are a subset. No GCC coverage.</li>
+          <li><strong>vs. GulfPitch weekly:</strong> GulfPitch is startup-centric (accelerators/VCs dominate); only 33 grants &amp; prizes of 428 programmes. Misses research funders (RDIA, QRDI, NTDP/MCIT, KFAS, Madaen, Yaqoot) and all EU calls.</li>
+          <li><strong>vs. competitor paid digests (Grantsby, Raise Lens, GrantForge, Grantlark, EU Fund Portal):</strong> All are EU-centric or startup-centric. None combines Gulf research funders + EU research funders in one weekly risk view. Prices range €10–69/mo — proving willingness to pay.</li>
+          <li><strong>vs. research-office weekly email:</strong> Research offices curate for their institution only. A Gulf–EU team (e.g., Saudi biotech pairing EIC Accelerator with a national programme) gets two separate emails from two different offices, if they have access to both.</li>
+        </ul>
+        <p class="prose">
+          <strong>Modelled revenue path:</strong> Subscription on the weekly risk digest (deadline alerts), not the data itself. GrantScout's dataset (1,223 entries, nightly refresh, official links) is the engine; the digest is the product teams pay €10–69/mo for today, but for Gulf+EU combined.
+        </p>
+      </div>
+    </section>
+
+    <section id="method">
+      <h2>Method</h2>
+      <p class="prose">
+        All evidence gathered from public pages on 18 Dec 2026. Competitor pricing pages: grantsby.eu/pricing, raiselens.com/pricing, grantforge.eu/pricing, grantlark.com/en/pricing, eufundportal.com/pricing — all HTTP 200. Funder alert documentation: EU Funding &amp; Tenders Portal Content centre, TED help, UKRI Horizon Europe newsletters, ERC legal notice, GulfPitch programmes page, Opportrail homepage, StartupHub.today opportunity radar — all HTTP 200. Community threads: Reddit r/AskAcademia, r/postdoc, r/ResearchAdmin, r/nonprofit, GrantCue blog, Yellow Grant digest page — all publicly accessible. GrantScout live count from dulabx-company.github.io/grantscout/grants.json. Any figure not directly measured from a named public page is labelled <em>modelled</em>.
+      </p>
+    </section>
+
+    <section id="next-steps">
+      <h2>Next step</h2>
+      <p class="cta-wrap">
+        <a class="btn" href="https://dulabx-company.github.io/grantscout/">Open GrantScout → see the live dataset this digest would run on</a>
+      </p>
+      <p class="cta-wrap">
+        <a class="btn" href="../grant-deadline-calendar/">Read the Grant Deadline Calendars survey → the calendar-feed gap this digest also closes</a>
+      </p>
+    </section>
+  </main>
+  <footer>
+    <p>&copy; 2026 Dulabx</p>
+    github.com/Dulabx-company
+  </footer>
+</body>
+</html>
