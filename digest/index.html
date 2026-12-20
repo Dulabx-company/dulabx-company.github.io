@@ -6,6 +6,7 @@
     <title>Funding deadline digest — next 7 days | GrantScout by Dulabx</title>
     <meta name="description" content="The grant funding calls closing in the next seven days across the Gulf and Europe, with funder, deadline and official link. Live data from GrantScout, refreshed nightly.">
     <link rel="icon" type="image/png" href="../assets/brand/logo-64.png">
+    <link rel="alternate" type="application/atom+xml" title="Funding deadline digest — next 7 days" href="feed.xml">
     <link rel="stylesheet" href="../assets/style.css">
     <script src="../assets/fx.js" defer></script>
     <style>
@@ -35,6 +36,7 @@
       .body .t a:hover { color: var(--accent); }
       .body .m { font-size: 0.85rem; color: var(--muted); margin-top: 0.2rem; }
       .tag { font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); border: 1px solid rgba(124,140,255,0.3); border-radius: 99px; padding: 0.1rem 0.5rem; }
+      #ics-msg { display: none; font-size: 0.85rem; color: var(--accent); }
       .empty { padding: 1.25rem; border: 1px dashed rgba(124,140,255,0.3); border-radius: 10px; color: var(--muted); }
       .source { font-size: 0.8rem; color: var(--muted); max-width: 760px; margin: 2.5rem auto 0; }
       .source code { font-size: 0.95em; }
@@ -82,6 +84,8 @@
             <option value="14">14 days</option>
             <option value="30">30 days</option>
           </select>
+          <button id="btn-ics" class="btn" type="button" aria-label="Export current list as .ics calendar file">Export .ics</button>
+          <span id="ics-msg" role="status">No deadlines in the current filter to export.</span>
           <span id="asof" class="tag">loading…</span>
         </div>
 
@@ -135,8 +139,8 @@
 
         <p class="source">
           Source: <code>grants.json</code> in <a href="https://github.com/Dulabx-company/grantscout" target="_blank" rel="noopener">Dulabx-company/grantscout</a> —
-          626 open programmes (510 EU entries from the <a href="https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/home" target="_blank" rel="noopener">EU Funding &amp; Tenders Portal</a>,
-          116 Gulf entries curated from funder pages). Deadlines are those the funder publishes; a missing or expired date is left out of the digest rather than estimated.
+          884 open programmes (588 EU-region entries from the <a href="https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/home" target="_blank" rel="noopener">EU Funding &amp; Tenders Portal</a>,
+          209 Gulf entries curated from funder pages: Saudi Arabia 65, UAE 25, Qatar 29, Oman 28, Kuwait 24, GCC 12, Bahrain 26, plus 72 explicit Nordic and Swiss entries including Norway 13, Finland 19, Denmark 14 and Sweden 13), counted from the live feed on 12 Dec 2026. Deadlines are those the funder publishes; a missing or expired date is left out of the digest rather than estimated.
         </p>
       </div>
     </main>
@@ -258,10 +262,119 @@
         }
 
         function showFallback() {
-          document.getElementById('stat-total').textContent = '626';
-          document.getElementById('stat-week').textContent = '9';
-          document.getElementById('stat-gulf').textContent = '116';
-          out.innerHTML = '<div class="empty">The live grant feed could not be loaded right now. The full dataset is <a href="https://dulabx-company.github.io/grantscout/grants.json">grants.json</a> — 626 open programmes, 9 closing within seven days of 6 Dec 2026.</div>';
+          document.getElementById('stat-total').textContent = '884';
+          document.getElementById('stat-week').textContent = '20';
+          document.getElementById('stat-gulf').textContent = '209';
+          out.innerHTML = '<div class="empty">The live grant feed could not be loaded right now. The full dataset is <a href="https://dulabx-company.github.io/grantscout/grants.json">grants.json</a> — 884 open programmes, 20 closing within seven days of 12 Dec 2026.</div>';
+        }
+
+        // ICS export helper
+        function pad2(n) { return (n < 10 ? '0' : '') + n; }
+        function icsDate(ts) {
+          var d = new Date(ts);
+          return d.getUTCFullYear() + pad2(d.getUTCMonth() + 1) + pad2(d.getUTCDate()) +
+            'T' + pad2(d.getUTCHours()) + pad2(d.getUTCMinutes()) + pad2(d.getUTCSeconds()) + 'Z';
+        }
+        function icsNow() { return icsDate(Date.now()); }
+        function icsEscape(s) {
+          return String(s || '').replace(/[\\;,]/g, function(c) { return '\\' + c; })
+            .replace(/\n/g, '\\n').replace(/\r/g, '');
+        }
+        // RFC 5545 3.1: no line may exceed 75 octets (excluding the CRLF).
+        // Fold longer lines with CRLF + one leading space; the space counts
+        // toward the 75, so continuation chunks carry at most 74 octets of
+        // text. Cut on UTF-8 octet boundaries only — never inside a
+        // character — so multibyte text (e.g. '·') stays intact.
+        function foldICSLine(line) {
+          function octetLen(s) {
+            var n = 0;
+            for (var i = 0; i < s.length;) {
+              var cp = s.codePointAt(i);
+              n += cp < 0x80 ? 1 : cp < 0x800 ? 2 : cp < 0x10000 ? 3 : 4;
+              i += cp < 0x10000 ? 1 : 2;
+            }
+            return n;
+          }
+          var out = '';
+          var rest = String(line);
+          var limit = 75;
+          while (octetLen(rest) > limit) {
+            var take = 0;
+            var octets = 0;
+            while (take < rest.length) {
+              var cp = rest.codePointAt(take);
+              var width = cp < 0x80 ? 1 : cp < 0x800 ? 2 : cp < 0x10000 ? 3 : 4;
+              if (octets + width > limit) break;
+              octets += width;
+              take += cp < 0x10000 ? 1 : 2;
+            }
+            out += rest.slice(0, take) + '\r\n ';
+            rest = rest.slice(take);
+            limit = 74;
+          }
+          return out + rest;
+        }
+        function buildICS(rows, windowDays) {
+          var lines = [
+            'BEGIN:VCALENDAR',
+            'VERSION:2.0',
+            'PRODID:-//Dulabx//GrantScout Deadline Digest//EN',
+            'CALSCALE:GREGORIAN',
+            'METHOD:PUBLISH',
+            'X-WR-CALNAME:GrantScout Deadline Digest (' + windowDays + ' days)',
+            'X-WR-TIMEZONE:UTC'
+          ];
+          for (var i = 0; i < rows.length; i++) {
+            var r = rows[i], g = r.g, ts = r.ts;
+            lines.push('BEGIN:VEVENT');
+            lines.push('UID:' + icsEscape(g.id || g.title) + '@grantscout.dulabx');
+            lines.push('DTSTAMP:' + icsNow());
+            lines.push('DTSTART:' + icsDate(ts));
+            lines.push('SUMMARY:' + icsEscape(g.title));
+            lines.push('DESCRIPTION:' + icsEscape(g.funder + (g.sectors ? ' · ' + g.sectors.join(', ') : '') + ' · ' + g.region + ' · ' + g.url));
+            lines.push('URL:' + icsEscape(g.url));
+            lines.push('END:VEVENT');
+          }
+          lines.push('END:VCALENDAR');
+          return lines.map(foldICSLine).join('\r\n');
+        }
+        function downloadICS() {
+          var now = startOfToday();
+          var days = parseInt(elWindow.value, 10) || 7;
+          var zone = elRegion.value;
+          var horizon = now + days * DAY;
+          var rows = [];
+          for (var i = 0; i < grants.length; i++) {
+            var g = grants[i];
+            var ts = parse(g.deadline);
+            if (ts === null) continue;
+            if (ts <= now) continue;
+            if (ts > horizon) continue;
+            if (zone === 'gulf' && GULF.indexOf(g.region) === -1) continue;
+            if (zone === 'eu' && GULF.indexOf(g.region) !== -1) continue;
+            rows.push({ g: g, ts: ts });
+          }
+          rows.sort(function (a, b) { return a.ts - b.ts; });
+          if (!rows.length) {
+            var msg = document.getElementById('ics-msg');
+            if (msg) {
+              msg.style.display = 'inline';
+              clearTimeout(msg._hideTimer);
+              msg._hideTimer = setTimeout(function () { msg.style.display = 'none'; }, 4000);
+            } else {
+              alert('No deadlines in the current filter to export.');
+            }
+            return;
+          }
+          var blob = new Blob([buildICS(rows, days)], { type: 'text/calendar;charset=utf-8' });
+          var url = URL.createObjectURL(blob);
+          var a = document.createElement('a');
+          a.href = url;
+          a.download = 'grantscout-digest-' + days + 'd.ics';
+          document.body.appendChild(a);
+          a.click();
+          document.body.removeChild(a);
+          URL.revokeObjectURL(url);
         }
 
         fetch(DATA)
@@ -272,6 +385,7 @@
             if (elRegion.addEventListener) {
               elRegion.addEventListener('change', render);
               elWindow.addEventListener('change', render);
+              document.getElementById('btn-ics').addEventListener('click', downloadICS);
             }
             render();
           })
