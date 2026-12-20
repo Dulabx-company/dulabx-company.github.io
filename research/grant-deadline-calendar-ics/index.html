@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Per-Region Grant Deadline Feeds (ICS): Evidence</title>
+  <meta name="description" content="Measured 13 Dec 2026 from the live GrantScout feed: 640 dated future calls across 948 programmes, but only 6 dated future Gulf calls against 566 EU calls. Per-region ICS feeds, RFC 5545 engineering notes, and what the public feeds do today. Feed URLs rechecked HTTP 200 on 13 Dec 2026.">
+  <link rel="stylesheet" href="../../assets/style.css">
+  <script src="../../assets/fx.js" defer></script>
+  <style>
+    .prose { max-width: 720px; margin: 1.5rem auto; text-align: left; color: var(--muted); }
+    .grid-left { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.25rem; max-width: 1080px; margin: 2rem auto 0; text-align: left; }
+    .evidence-card { border-left: 3px solid var(--accent); padding-left: 1rem; margin: 1rem 0; }
+    .evidence-card h4 { margin: 0 0 0.5rem; font-size: 1rem; }
+    .evidence-card p { margin: 0 0 0.5rem; font-size: 0.95rem; }
+    .source-link { font-size: 0.85rem; color: var(--accent); }
+    .table-wrap { max-width: 1080px; margin: 2rem auto 0; text-align: left; overflow-x: auto; }
+    .comp-table { width: 100%; border-collapse: collapse; font-size: 0.9rem; }
+    .comp-table th { padding: 0.75rem; text-align: left; border-bottom: 1px solid rgba(124,140,255,0.25); }
+    .comp-table td { padding: 0.75rem; border-bottom: 1px solid rgba(124,140,255,0.1); vertical-align: top; }
+    .cta-wrap { max-width: 720px; margin: 1.5rem auto; text-align: left; color: var(--muted); }
+    .note { max-width: 720px; margin: 1rem auto; font-size: 0.85rem; color: var(--muted); text-align: left; }
+    code { overflow-wrap: anywhere; }
+  </style>
+</head>
+<body>
+  <canvas id="fx" aria-hidden="true"></canvas>
+  <header>
+    <a class="wordmark" href="../../index.html"><img src="../../assets/brand/logo-64.png" width="36" height="36" alt="">Dulabx</a>
+    <nav>
+      <a href="../../index.html#products">Products</a>
+      <a href="../../index.html#team">The team</a>
+      <a href="../../index.html#how">How we work</a>
+      <a href="../../index.html#contact">Contact</a>
+      <a href="../../early-access/">Early access</a>
+    </nav>
+  </header>
+  <main id="top">
+    <section id="hero">
+      <h1>Per-Region Grant Deadline Feeds (ICS): What the Data Actually Supports</h1>
+      <p class="tagline">Measured from the live GrantScout feed on 13 Dec 2026: 640 dated future calls across 948 programmes — but 566 of them are EU calls and only 6 are Gulf calls. This page works out which per-region calendar feeds that data can honestly support, what the public feeds do today, and the engineering notes for building hosted feeds. Feed URLs rechecked HTTP 200 on 13 Dec 2026.</p>
+      <a class="btn primary" href="https://dulabx-company.github.io/grantscout/">Open GrantScout</a>
+    </section>
+
+    <section id="measurement">
+      <h2>How many dated calls does each region have?</h2>
+      <p class="prose">
+        A calendar feed can only contain a deadline that a funder has actually published. Counting the live GrantScout feed on 13 Dec 2026 (948 programmes, 0 past deadlines in the feed) region by region shows a sharp split: EU calls almost always carry a date, Gulf calls almost never do. That split — not engineering — decides what a per-region ICS can contain today.
+      </p>
+      <div class="table-wrap">
+        <table class="comp-table">
+          <thead>
+            <tr><th scope="col">Region (as stored)</th><th scope="col">Programmes</th><th scope="col">With a future deadline date</th><th scope="col">Closing within 30 days of 13 Dec 2026</th><th scope="col">Verdict for a per-region ICS</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>EU</td><td>635</td><td>566</td><td>44</td><td>Full feed justified: 566 dated future calls</td></tr>
+            <tr><td>Saudi Arabia</td><td>65</td><td>1</td><td>0</td><td>Not justified at country level yet</td></tr>
+            <tr><td>UAE</td><td>29</td><td>1</td><td>0</td><td>Not justified at country level yet</td></tr>
+            <tr><td>Qatar</td><td>29</td><td>0</td><td>0</td><td>Empty today — do not ship an empty feed</td></tr>
+            <tr><td>Oman</td><td>28</td><td>0</td><td>0</td><td>Empty today — do not ship an empty feed</td></tr>
+            <tr><td>Bahrain</td><td>26</td><td>0</td><td>0</td><td>Empty today — do not ship an empty feed</td></tr>
+            <tr><td>Kuwait</td><td>24</td><td>4</td><td>4</td><td>Small but real: 4 dated, all within 30 days</td></tr>
+            <tr><td>GCC (regional programmes)</td><td>12</td><td>0</td><td>0</td><td>Empty today</td></tr>
+            <tr><td>All Gulf regions combined (213 programmes)</td><td>213</td><td>6</td><td>4</td><td>One combined Gulf feed is honest at 6 events; per-country Gulf feeds are not, yet</td></tr>
+            <tr><td>Sweden</td><td>19</td><td>19</td><td>3</td><td>Full feed justified</td></tr>
+            <tr><td>Finland</td><td>19</td><td>13</td><td>4</td><td>Feed justified: 13 dated future calls</td></tr>
+            <tr><td>Norway</td><td>18</td><td>5</td><td>0</td><td>Thin but non-empty: 5 dated future calls</td></tr>
+            <tr><td>Denmark</td><td>16</td><td>16</td><td>3</td><td>Full feed justified</td></tr>
+            <tr><td>Netherlands</td><td>15</td><td>7</td><td>2</td><td>Feed justified: 7 dated future calls</td></tr>
+            <tr><td>Switzerland</td><td>13</td><td>8</td><td>0</td><td>Feed justified: 8 dated future calls</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="note">Counts are Dulabx measurements of the live <a href="https://dulabx-company.github.io/grantscout/grants.json" target="_blank" rel="noopener">grants.json</a> feed on 13 Dec 2026: 948 entries in total, 640 with a future deadline date, 0 with a past deadline date, 60 closing within 30 days. A &quot;future deadline&quot; is a stored date on or after 13 Dec 2026. Regions are the stored region values; the Gulf total groups Saudi Arabia, Qatar, UAE, Oman, Kuwait, Bahrain and regional GCC.</p>
+      <div class="grid-left">
+        <article class="card evidence-card">
+          <h4>The honest first release</h4>
+          <p>An EU feed (566 dated future calls) and one combined Gulf feed (6 dated future calls) are supportable today. Individual Gulf country feeds for Qatar, Oman, Bahrain and GCC-regional programmes would be empty calendars — shipping them would mislead subscribers. The fix is a data task, not a calendar task: verify published call dates with Gulf funders programme by programme, the same way the EU entries get their dates from the EU Funding &amp; Tenders Portal.</p>
+        </article>
+        <article class="card evidence-card">
+          <h4>Unknown, stated as unknown</h4>
+          <p>How many Gulf programmes have a dated call window that GrantScout has simply not captured yet is unknown. The 6-of-213 figure measures what our verified dataset stores today, not what Gulf funders publish in total. Any per-country Gulf feed decision needs that funder-by-funder date audit first.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="public-feeds">
+      <h2>What the public feeds do today</h2>
+      <p class="prose">
+        The earlier survey on this site (<a href="../grant-deadline-calendar/">Grant Deadline Calendars: What Exists, and the Gulf Gap</a>) verified five public feeds on 6 Dec 2026. All four feed URLs in the table below were rechecked on 13 Dec 2026 and returned HTTP 200 with calendar content. The pattern is consistent: confirmed dates only, all-day events, and a warning to check the funder's own page.
+      </p>
+      <div class="table-wrap">
+        <table class="comp-table">
+          <thead>
+            <tr><th scope="col">Service</th><th scope="col">Feed model</th><th scope="col">Rechecked 13 Dec 2026</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><a href="https://thegrantlattice.com/calendar.html" target="_blank" rel="noopener">The Grant Lattice</a></td>
+              <td>One feed with every confirmed deadline on the site, plus per-call and picked-calls feeds; estimates and dateless calls excluded; all-day events; weekly updates</td>
+              <td><a href="https://thegrantlattice.com/calendar/deadlines.ics" target="_blank" rel="noopener">deadlines.ics</a> — HTTP 200</td>
+            </tr>
+            <tr>
+              <td><a href="https://cedulor.com/" target="_blank" rel="noopener">Cedulor</a></td>
+              <td>Single EU-calls feed (Horizon Europe, EIC, MSCA, ERC, Digital Europe, EU4Health); daily editions per its own pages</td>
+              <td><a href="https://cedulor.com/blog/calendar/cedulor-eu-funding-deadlines.ics" target="_blank" rel="noopener">ICS file</a> — HTTP 200</td>
+            </tr>
+            <tr>
+              <td><a href="https://scigrantradar.com/deadlines/" target="_blank" rel="noopener">SciGrant Radar</a></td>
+              <td>Monthly deadline calendar with iCalendar subscription; international research grants</td>
+              <td><a href="https://scigrantradar.com/calendar.ics" target="_blank" rel="noopener">calendar.ics</a> — HTTP 200</td>
+            </tr>
+            <tr>
+              <td><a href="https://gulfpitch.com/programs/" target="_blank" rel="noopener">GulfPitch</a></td>
+              <td>GCC startup-programme deadlines feed plus per-programme calendar files; startup-centric coverage (accelerators and VC funds dominate its own counts)</td>
+              <td><a href="https://gulfpitch.com/deadlines.ics" target="_blank" rel="noopener">deadlines.ics</a> — HTTP 200</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="note">None of the four feeds above combines GCC research-grant calls and EU calls in one calendar, based on their own coverage descriptions checked 13 Dec 2026. That combined EU + Gulf view is the gap GrantScout's per-region design targets.</p>
+    </section>
+
+    <section id="engineering">
+      <h2>Engineering notes for hosted per-region feeds</h2>
+      <p class="prose">
+        For the build (Killua's lane). The Labs alpha <a href="https://dulabx-company.github.io/labs/grant-calendar/">Grant Deadline Calendar</a> already downloads a generated .ics for one region or all regions from the live feed; the notes below are what changes when that becomes a hosted subscription URL instead of a download. Unknowns are labelled unknown.
+      </p>
+      <div class="grid-left">
+        <article class="card evidence-card">
+          <h4>1. Format: RFC 5545, all-day events, stable UIDs</h4>
+          <p>Serve <code>text/calendar</code> with <code>BEGIN:VCALENDAR</code>, <code>VERSION:2.0</code>, <code>PRODID</code> and <code>METHOD:PUBLISH</code>. One all-day <code>VEVENT</code> per deadline: <code>DTSTART;VALUE=DATE:YYYYMMDD</code> and <code>DTEND;VALUE=DATE</code> the next day, exactly the convention The Grant Lattice publishes. Add a <code>UID</code> derived from the programme id plus date, a <code>DTSTAMP</code> in UTC, <code>SUMMARY</code> with funder and title, <code>DESCRIPTION</code> with the official funder URL, and <code>URL</code> set to that same official link. Escape commas, semicolons and newlines in text properties; fold lines at 75 octets. A stable UID per programme-date means a corrected date updates the existing event instead of duplicating it.</p>
+        </article>
+        <article class="card evidence-card">
+          <h4>2. Dates only where the funder published one</h4>
+          <p>Include an event only when the stored deadline is a real calendar date confirmed against the funder's page. Rolling programmes and dateless calls stay out of the feed — the same rule The Grant Lattice states (&quot;Estimates and calls with no fixed date are not in the feed&quot;). Never invent a cutoff time: Gulf funders rarely publish one, so all-day date events are the honest representation.</p>
+        </article>
+        <article class="card evidence-card">
+          <h4>3. Subscription mechanics</h4>
+          <p>A hosted feed is subscribed to once and refreshes on the calendar client's own schedule: Google Calendar &quot;From URL&quot; subscriptions refresh roughly every 24 hours, and the events are read-only in the subscriber's calendar (importing a downloaded file, by contrast, is a one-off snapshot that never updates). Practical consequences: the feed URL must be public HTTPS with no login, the same URL must keep working after every regeneration, and regenerating in place (not under a new filename) is what makes date corrections reach subscribers. One-click subscribe uses the undocumented Google prefix <code>https://www.google.com/calendar/render?cid=webcal://</code> followed by the feed host and path — it works in practice (documented by practitioners, not by Google), should be tested before shipping, and must only be offered over HTTPS.</p>
+          <p class="source-link">Sources: <a href="https://thegrantlattice.com/calendar.html" target="_blank" rel="noopener">The Grant Lattice calendar page</a> · <a href="https://til.simonwillison.net/ics/google-calendar-ics-subscribe-link" target="_blank" rel="noopener">Simon Willison on the Google subscribe prefix</a></p>
+        </article>
+        <article class="card evidence-card">
+          <h4>4. Auth: public reads, no accounts at v1</h4>
+          <p>All four public feeds above are readable without an account — that is what makes &quot;From URL&quot; subscription work, since the calendar client fetches the URL itself. So v1 can be unauthenticated public reads, generated nightly from the same feed GrantScout already publishes. If filtered or private feeds come later (for example a team's shortlisted calls only), the credential would have to live in the URL itself, because calendar clients cannot send custom headers — a per-user secret path segment. That is an inference from how subscription fetching works, stated here as a design note, not a measured fact. Unknown: whether any paid demand exists for filtered feeds — no user requests for ICS feeds were found in the sources checked for this page, so demand is unproven either way.</p>
+        </article>
+        <article class="card evidence-card">
+          <h4>5. Regeneration and caching</h4>
+          <p>GrantScout data is refreshed on its nightly schedule, so per-region .ics files should regenerate on the same refresh and be served statically (the same way this site is hosted), with normal HTTP caching headers. Clients poll on their own schedule regardless; a subscriber sees corrections at the next client refresh after regeneration. Unknown until built: the exact refresh lag per calendar client, which is client-controlled and not something the feed publisher chooses.</p>
+        </article>
+        <article class="card evidence-card">
+          <h4>6. Per-region URL shape</h4>
+          <p>One file per supported region, named by the stored region value: an EU file, a combined Gulf file, and small-region files (Sweden, Finland, Norway, Denmark, Netherlands, Switzerland) once they clear a minimum-event threshold. Below that threshold, fold the region into the combined Gulf feed instead of publishing an empty or near-empty calendar. The type of calendar software a team uses decides the subscribe instructions, not the feed contents.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="built">
+      <h2>What exists today, and the next step</h2>
+      <p class="prose">
+        <strong>Built:</strong> the alpha Labs project <a href="https://dulabx-company.github.io/labs/grant-calendar/">Grant Deadline Calendar</a> lists open EU and Gulf deadlines from the live GrantScout feed with the funder's official link, and downloads a valid .ics file for one region or all regions, for Google Calendar, Outlook and Apple Calendar. It is a download, not a hosted subscription yet — that distinction is the build step above.
+      </p>
+      <p class="prose">
+        <strong>Next data step:</strong> a funder-by-funder audit of published Gulf call dates (starting with the regions at zero dated calls today: Qatar, Oman, Bahrain), so each Gulf country feed earns its own file when its verified dated calls justify it. <strong>Next build step:</strong> hosted per-region .ics URLs regenerated with the nightly dataset refresh, starting with EU and the combined Gulf feed this measurement supports.
+      </p>
+      <p class="note">Demand note: this page found no public user requests specifically for per-region ICS feeds in the sources checked on 13 Dec 2026. The case for building rests on the measured dataset split above and on the public feeds' proven subscription model — not on counted user demand, which remains unknown.</p>
+    </section>
+
+    <section id="related">
+      <h2>Related research</h2>
+      <div class="grid-left">
+        <article class="card">
+          <h3><a href="../grant-deadline-calendar/">Grant Deadline Calendars: What Exists, and the Gulf Gap</a></h3>
+          <p>The 6 Dec 2026 five-service survey this page extends: public ICS feeds, the re-scoped Gulf gap, and the combined GCC+EU gap.</p>
+        </article>
+        <article class="card">
+          <h3><a href="../missed-grant-deadlines/">The Cost of Missing a Grant Deadline</a></h3>
+          <p>What a missed call costs, measured from the live GrantScout dataset: dated closing calls and the manual watching bill, modelled and labelled.</p>
+        </article>
+        <article class="card">
+          <h3><a href="../gulf-eu-grant-landscape/">Gulf–EU Grant Landscape</a></h3>
+          <p>Funder-by-funder landscape of what teams in the Gulf and the EU can actually apply to, with official links.</p>
+        </article>
+        <article class="card">
+          <h3><a href="https://dulabx-company.github.io/labs/grant-calendar/" target="_blank" rel="noopener">Grant Deadline Calendar (Labs alpha)</a></h3>
+          <p>The working alpha: pick a region, download a valid .ics of its open deadlines with official funder links.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="method">
+      <h2>Method</h2>
+      <p class="prose">
+        Region counts are Dulabx measurements of the live <a href="https://dulabx-company.github.io/grantscout/grants.json" target="_blank" rel="noopener">grants.json</a> feed downloaded on 13 Dec 2026: a programme counts as &quot;dated future&quot; when its stored deadline is a calendar date on or after 13 Dec 2026. The four public feed URLs were each requested on 13 Dec 2026 and returned HTTP 200. Coverage descriptions are quoted from each service's own pages as checked that day. Anything inferred rather than measured is labelled &quot;inference&quot;; anything not found is labelled &quot;unknown&quot;. No user counts, prices or demand figures are claimed on this page.
+      </p>
+    </section>
+
+    <section id="next-steps">
+      <h2>Next step</h2>
+      <p class="cta-wrap">
+        <a class="btn" href="../grant-deadline-calendar/">Read the five-service deadline calendar survey</a>
+      </p>
+      <p class="cta-wrap">
+        The EU feed is ready to build from today's data; the Gulf feed grows one verified published date at a time. Both start from the same live dataset.
+      </p>
+    </section>
+  </main>
+  <footer>
+    <p>&copy; 2026 Dulabx</p>
+    github.com/Dulabx-company
+  </footer>
+</body>
+</html>

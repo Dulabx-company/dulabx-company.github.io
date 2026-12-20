@@ -11,11 +11,17 @@
   <link rel="icon" type="image/png" href="assets/brand/logo-64.png">
   <link rel="apple-touch-icon" href="assets/brand/logo-192.png">
   <meta property="og:image" content="https://dulabx-company.github.io/assets/brand/logo-512.png">
+  <link rel="alternate" type="application/atom+xml" title="Dulabx — every page we ship" href="feed.xml">
+  <link rel="alternate" type="application/atom+xml" title="GrantScout — open grants" href="https://dulabx-company.github.io/grantscout/feed.xml">
   <link rel="stylesheet" href="assets/style.css">
+  <style>
+    .skip-link{position:fixed;top:-4rem;left:50%;transform:translateX(-50%);background:var(--accent);color:var(--bg);padding:.5rem 1rem;border-radius:var(--radius);z-index:100;text-decoration:none;font:600 .9rem inherit}.skip-link:focus{top:1rem}
+  </style>
   <script src="assets/fx.js" defer></script>
   <script src="assets/products.js" defer></script>
 </head>
 <body>
+  <a href="#top" class="skip-link">Skip to main content</a>
   <canvas id="fx" aria-hidden="true"></canvas>
   <header>
     <a class="wordmark" href="#top"><img src="assets/brand/logo-64.png" srcset="assets/brand/logo-64.png 1x, assets/brand/logo-192.png 3x" width="36" height="36" alt="">Dulabx</a>
@@ -24,7 +30,9 @@
       <a href="#team">The team</a>
       <a href="#how">How we work</a>
       <a href="#contact">Contact</a>
+      <a href="research/">Research</a>
       <a href="early-access/">Early access</a>
+      <a href="security/">Security &amp; trust</a>
     </nav>
   </header>
   <main id="top">
@@ -43,6 +51,7 @@
         <article class="card">
           <h3><a href="https://dulabx-company.github.io/grantscout/">GrantScout</a></h3>
           <p>A grant radar for teams in the Gulf and Europe: open funding calls from public sources, refreshed nightly, filterable by region, sector and deadline. Live.</p>
+          <p class="card-links">Deadline calendars: <a href="https://dulabx-company.github.io/grantscout/calendar-eu.ics">EU</a> · <a href="https://dulabx-company.github.io/grantscout/calendar-gcc.ics">GCC</a> · <a href="https://dulabx-company.github.io/grantscout/calendar-saudi-arabia.ics">Saudi Arabia</a> · <a href="https://dulabx-company.github.io/grantscout/calendar-uae.ics">UAE</a> · <a href="https://dulabx-company.github.io/grantscout/calendar-qatar.ics">Qatar</a> · <a href="https://dulabx-company.github.io/grantscout/calendar-oman.ics">Oman</a> · <a href="https://dulabx-company.github.io/grantscout/calendar-kuwait.ics">Kuwait</a> · <a href="https://dulabx-company.github.io/grantscout/calendar-bahrain.ics">Bahrain</a> · <a href="https://dulabx-company.github.io/grantscout/calendar-norway.ics">Norway</a> · <a href="https://dulabx-company.github.io/grantscout/calendar-denmark.ics">Denmark</a> · <a href="https://dulabx-company.github.io/grantscout/calendar-finland.ics">Finland</a> · <a href="https://dulabx-company.github.io/grantscout/calendar-sweden.ics">Sweden</a></p>
         </article>
         <article class="card">
           <h3><a href="https://dulabx-company.github.io/labs/">Dulabx Labs</a></h3>
