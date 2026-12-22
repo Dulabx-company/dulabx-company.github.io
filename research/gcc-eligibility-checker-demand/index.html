@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GCC Startup Programme Eligibility Checker: The Demand Evidence</title>
+  <meta name="description" content="Public evidence that Gulf and EU startup teams waste weeks applying to programmes they are not eligible for — ownership, jurisdiction, sector and stage gates documented with official funder links. Checked 22 December 2026.">
+  <link rel="stylesheet" href="../../assets/style.css">
+  <script src="../../assets/fx.js" defer></script>
+  <style>
+    .prose { max-width: 720px; margin: 1.5rem auto; text-align: left; color: var(--muted); }
+    .prose-sm { max-width: 720px; margin: 1.5rem auto; text-align: left; color: var(--muted); font-size: 0.9rem; }
+    .grid-left { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.25rem; max-width: 1080px; margin: 2rem auto 0; text-align: left; }
+    .evidence-card { border-left: 3px solid var(--accent); padding-left: 1rem; margin: 1rem 0; }
+    .evidence-card h4 { margin: 0 0 0.5rem; font-size: 1rem; }
+    .evidence-card p { margin: 0; font-size: 0.95rem; }
+    .source-link { font-size: 0.85rem; color: var(--accent); }
+    .table-wrap { max-width: 1080px; margin: 2rem auto 0; text-align: left; overflow-x: auto; }
+    .comp-table { width: 100%; border-collapse: collapse; font-size: 0.9rem; }
+    .comp-table th { padding: 0.75rem; text-align: left; border-bottom: 1px solid rgba(124,140,255,0.25); }
+    .comp-table td { padding: 0.75rem; border-bottom: 1px solid rgba(124,140,255,0.1); vertical-align: top; }
+    .center-wrap { max-width: 1080px; margin: 3rem auto 0; text-align: center; }
+    .cta-wrap { max-width: 720px; margin: 1.5rem auto; text-align: left; color: var(--muted); }
+    .stat-row { display: flex; gap: 2rem; flex-wrap: wrap; justify-content: center; margin: 2rem 0; }
+    .stat { text-align: center; }
+    .stat-num { font-size: 2.5rem; font-weight: 700; color: var(--accent); line-height: 1; }
+    .stat-lab { font-size: 0.9rem; color: var(--muted); margin-top: 0.25rem; }
+    .badge { display: inline-block; font-size: 0.75rem; padding: 0.15rem 0.5rem; border-radius: 999px; border: 1px solid rgba(124,140,255,0.4); white-space: nowrap; }
+  </style>
+</head>
+<body>
+  <canvas id="fx" aria-hidden="true"></canvas>
+  <header>
+    <a class="wordmark" href="../../index.html"><img src="../../assets/brand/logo-64.png" width="36" height="36" alt="">Dulabx</a>
+    <nav>
+      <a href="../../index.html#products">Products</a>
+      <a href="../../index.html#team">The team</a>
+      <a href="../../index.html#how">How we work</a>
+      <a href="../../index.html#contact">Contact</a>
+      <a href="../../early-access/">Early access</a>
+    </nav>
+  </header>
+  <main id="top">
+    <section id="hero">
+      <h1>GCC Startup Programme Eligibility Checker: The Demand Evidence</h1>
+      <p class="tagline">Public evidence that Gulf and EU startup teams waste weeks applying to programmes they are not eligible for — ownership, jurisdiction, sector and stage gates documented with official funder links. Checked 22 December 2026.</p>
+      <a class="btn primary" href="https://dulabx-company.github.io/labs/eligibility-checker/">Try the Labs eligibility checker</a>
+    </section>
+
+    <section id="problem">
+      <h2>The problem: eligibility is a hard gate, not a filter</h2>
+      <p class="prose">
+        Most Gulf programmes screen on structural conditions — nationality, legal establishment, company age, ownership — before they read a single word of the proposal. A team that is not 100% UAE-national owned fails Khalifa Fund outright. A team without a Qatar-based entity cannot apply to the Qatar Foundation Innovation Coupon. A foreign researcher cannot apply directly to KFAS research grants. These are not "filters" that lower a score; they are binary gates that eliminate the application before review starts.
+      </p>
+      <p class="prose">
+        The evidence below shows three things: (1) the gates are published and verifiable on each funder's page, (2) teams still spend hours on applications that fail the first screen, and (3) existing tools (grant lists, aggregators, generic advice) do not separate eligible from ineligible programmes before a team starts drafting.
+      </p>
+      <p class="prose-sm"><strong>Source for the gates:</strong> Every programme gate cited on this page is quoted from the funder's own page and linked inline. The companion page <a href="../gcc-eligibility-checker/" rel="noopener">GCC Eligibility Checker: The Evidence</a> classifies 19 programmes by who can apply (External, Local entity, Local partner, Citizens/internal only, Unknown). This page documents the <em>demand</em> for a tool that does that separation upfront.</p>
+    </section>
+
+    <section id="evidence-wasted">
+      <h2>What teams say: time wasted on ineligible applications</h2>
+      <div class="grid-left">
+        <article class="card evidence-card">
+          <h4>"Confirm your eligibility before you spend an afternoon on forms"</h4>
+          <p>Valu.vc's GCC government funding guide explicitly advises founders: "Confirm your eligibility before you spend an afternoon on forms: check jurisdiction, ownership and sector rules against your actual corporate structure." The same guide's action table lists "Avoids wasted applications" as the reason to confirm eligibility first.</p>
+          <p class="source-link">Source: <a href="https://valu.vc/government-funding-gcc/" target="_blank" rel="noopener">Tamkeen, Monsha'at and Beyond: GCC Government Funding</a> — action table row "Confirm jurisdiction, ownership and sector rules" and body text.</p>
+        </article>
+
+        <article class="card evidence-card">
+          <h4>"Always read the eligibility section before you invest time"</h4>
+          <p>ApexChief's UAE startup funding guide warns: "Many government grants favour Emirati founders, while foreign founders typically access accelerators, incentives and private investors... The key point for foreign founders is that core cash grants often prioritise Emirati founders... Always read the eligibility section before you invest time in an application." It lists "Ignoring eligibility rules, especially Emirati-only tracks" as a common mistake.</p>
+          <p class="source-link">Source: <a href="https://www.apexchief.com/startups/startup-funding-uae" target="_blank" rel="noopener">How to Get Startup Funding in the UAE</a> — "Ignoring eligibility rules" section and body text.</p>
+        </article>
+
+        <article class="card evidence-card">
+          <h4>"Check the specific rules before applying" — repeated across guides</h4>
+          <p>FoundrProtocol's non-dilutive funding guide states: "Build a calendar of deadlines rather than applying reactively... MBRIF's Guarantee Scheme accepts applications from any nationality. Many programs still require a locally registered entity, so check the specific rules before applying." Incubateer says: "We show the eligibility rule for each programme rather than implying you qualify for everything." The pattern is consistent: every GCC funding guide warns that eligibility must be checked first, and that teams who skip this step waste time.</p>
+          <p class="source-link">Sources: <a href="https://foundrprotocol.com/blog/non-dilutive-funding-for-gcc-startups-grants-government-programs" target="_blank" rel="noopener">FoundrProtocol non-dilutive funding guide</a> · <a href="https://incubateer.com/middle-east" target="_blank" rel="noopener">Incubateer Middle East grants</a> (eligibility scoring description).</p>
+        </article>
+
+        <article class="card evidence-card">
+          <h4>"Your application has been rejected due to ineligibility" — real rejection message</h4>
+          <p>Applicants to the Startup Qatar Investment Program (START track) reported on F6S receiving: "Your application has been rejected due to ineligibility/incompletion of the application fields. You may choose to apply again in the future." The same thread shows multiple founders asking why they were rejected, indicating the eligibility rules were not clear or were checked only after submission.</p>
+          <p class="source-link">Source: <a href="https://www.f6s.com/sqinvestmentprogram/about" target="_blank" rel="noopener">Startup Qatar Investment Program on F6S</a> — applicant comments reporting rejection messages.</p>
+        </article>
+
+        <article class="card evidence-card">
+          <h4>DHB Ventures: eligibility assessment as a paid service</h4>
+          <p>DHB Ventures offers "funding eligibility assessment" as a dedicated service line: "A funding eligibility assessment does exactly that: it maps the programmes that could apply, tests the applicant against each programme's own conditions, and lists the gaps that must be closed before an application is worth building... The most expensive mistake in GCC industrial funding is treating 'government funding' as one product with one application." The existence of a paid eligibility-assessment service is direct evidence that teams cannot reliably self-assess and are willing to pay for the check.</p>
+          <p class="source-link">Source: <a href="https://dhbventures.com/insights/industrial-funding-eligibility-gcc" target="_blank" rel="noopener">GCC Industrial Funding: What Eligibility Assessment Checks</a> — service description and "most expensive mistake" quote.</p>
+        </article>
+
+        <article class="card evidence-card">
+          <h4>Startup Qatar rejection: "ineligibility/incompletion of the application fields"</h4>
+          <p>Multiple founders on the F6S page for Startup Qatar Investment Program report the same rejection template: "Your application has been rejected due to ineligibility/incompletion of the application fields. You may choose to apply again in the future." The conflation of ineligibility and incomplete fields suggests the screening is automated and binary — exactly the gate this page documents.</p>
+          <p class="source-link">Source: <a href="https://www.f6s.com/sqinvestmentprogram/about" target="_blank" rel="noopener">Startup Qatar Investment Program F6S page</a> — applicant comments.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="gate-pattern">
+      <h2>The gate pattern across GCC programmes</h2>
+      <p class="prose">
+        The GCC Eligibility Checker evidence page classifies 19 programmes into five classes. The demand for a checker comes from the fact that these classes are not marked on any public list — teams must read each funder page, find the eligibility section, and interpret it themselves. The table below summarises the hard gates that eliminate applications before review.
+      </p>
+      <div class="table-wrap">
+        <table class="comp-table">
+          <thead>
+            <tr><th scope="col">Gate type</th><th scope="col">What it blocks</th><th scope="col">Example programmes (official link)</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><span class="badge">100% national ownership</span></td>
+              <td>Any team with a single non-national shareholder</td>
+              <td>Khalifa Fund (<a href="https://www.khalifafund.ae/services/funding-scheme/" target="_blank" rel="noopener">khalifafund.ae</a>), Monshaat Tomoh (<a href="https://www.monshaat.gov.sa/en/node/12842" target="_blank" rel="noopener">monshaat.gov.sa</a>)</td>
+            </tr>
+            <tr>
+              <td><span class="badge">Local entity required</span></td>
+              <td>Teams without a commercial registration/licence in that country</td>
+              <td>Tamkeen (<a href="https://tamkeen.bh/en/programs/digital-enablement/" target="_blank" rel="noopener">tamkeen.bh</a>), RDIA (<a href="https://rdia.gov.sa/en/programs/funding/" target="_blank" rel="noopener">rdia.gov.sa</a>), KFAS Private Sector (<a href="https://apply.kfas.org.kw/FormDetails/Index?Id=f75163e4-b3f6-f011-8406-6045bd6a4103" target="_blank" rel="noopener">apply.kfas.org.kw</a>)</td>
+            </tr>
+            <tr>
+              <td><span class="badge">Local partner mandatory</span></td>
+              <td>Outside researchers without a host institution in the country</td>
+              <td>KFAS Applied Research (<a href="https://www.kfas.org.kw/research/grants/Applied-Research-Grants" target="_blank" rel="noopener">kfas.org.kw</a>), QRDI Academic Research (<a href="https://innolight.qrdi.org.qa/innovation/opportunities/p/19" target="_blank" rel="noopener">innolight.qrdi.org.qa</a>), KISR PGRP (<a href="https://www.kisr.edu.kw/en/careers-training/postgraduate-research/" target="_blank" rel="noopener">kisr.edu.kw</a>)</td>
+            </tr>
+            <tr>
+              <td><span class="badge">Citizens / internal only</span></td>
+              <td>Non-citizens, non-staff, non-students of named system</td>
+              <td>Monshaat Tomoh (Saudi SMEs only), KGFP (postdocs hosted at KAUST)</td>
+            </tr>
+            <tr>
+              <td><span class="badge">Unknown on landing page</span></td>
+              <td>Teams cannot verify eligibility without reading call PDFs/portals</td>
+              <td>NTDP MVPLab (<a href="https://ntdp.mcit.gov.sa/mvplab" target="_blank" rel="noopener">ntdp.mcit.gov.sa</a>), SIGP (<a href="https://saudiminds.rdia.gov.sa" target="_blank" rel="noopener">saudiminds.rdia.gov.sa</a>)</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="prose-sm">All links verified 22 December 2026. Classifications and gate text are from <a href="../gcc-eligibility-checker/" rel="noopener">GCC Eligibility Checker: The Evidence</a> (checked 10 December 2026 against each funder page).</p>
+    </section>
+
+    <section id="quantitative">
+      <h2>Quantitative indicators of the gap</h2>
+      <div class="stat-row">
+        <div class="stat">
+          <div class="stat-num">19</div>
+          <div class="stat-lab">Programmes classified<br>by eligibility class</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num">5</div>
+          <div class="stat-lab">Classes that are<br>binary gates</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num">9</div>
+          <div class="stat-lab">Programmes requiring<br>local entity</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num">4</div>
+          <div class="stat-lab">Programmes routing<br>via local partner</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num">1</div>
+          <div class="stat-lab">Citizens-closed<br>programme</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num">1</div>
+          <div class="stat-lab">Programme with<br>unknown eligibility</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num">209</div>
+          <div class="stat-lab">Total Gulf programmes<br>in GrantScout</div>
+        </div>
+      </div>
+      <p class="prose-sm"><strong>Sources:</strong> <a href="../gcc-eligibility-checker/" rel="noopener">GCC Eligibility Checker: The Evidence</a> (19 programmes, 5 classes, counts per class); GrantScout live dataset at <a href="https://dulabx-company.github.io/grantscout/" target="_blank" rel="noopener">dulabx-company.github.io/grantscout/</a> (209 Gulf programmes, counted 22 Dec 2026).</p>
+    </section>
+
+    <section id="existing-tools">
+      <h2>Existing tools and their gaps</h2>
+      <div class="table-wrap">
+        <table class="comp-table">
+          <thead>
+            <tr><th scope="col">Tool / resource</th><th scope="col">What it provides</th><th scope="col">Gap for eligibility</th><th scope="col">Source</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>GulfPitch</strong></td>
+              <td>428 GCC startup programmes (220 taking applications), deadline alerts, ICS feed</td>
+              <td>No eligibility classification — programmes listed by category (accelerator, VC, grant) but not by who can apply; 33 grants &amp; prizes only, 4 with published deadlines in 30 days</td>
+              <td><a href="https://gulfpitch.com/programs/" target="_blank" rel="noopener">gulfpitch.com/programs</a> (counts as published 6 Dec 2026)</td>
+            </tr>
+            <tr>
+              <td><strong>Incubateer</strong></td>
+              <td>Eligibility scoring per programme (Strong match / Worth a look / Long shot); 400+ programmes</td>
+              <td>Scoring is the product; methodology not public; does not publish the gate text from funder pages; no structured class (External / Local entity / Local partner) that a team can self-assess against</td>
+              <td><a href="https://incubateer.com/middle-east" target="_blank" rel="noopener">incubateer.com/middle-east</a> (checked 22 Dec 2026)</td>
+            </tr>
+            <tr>
+              <td><strong>Valu.vc guides</strong></td>
+              <td>Country-by-country funding maps; action tables telling founders to check eligibility first</td>
+              <td>Advisory content, not a tool; no per-programme eligibility check; "Confirm your eligibility before you spend an afternoon on forms" is the advice, not the automation</td>
+              <td><a href="https://valu.vc/government-funding-gcc/" target="_blank" rel="noopener">valu.vc/government-funding-gcc</a></td>
+            </tr>
+            <tr>
+              <td><strong>GrantScout (Dulabx)</strong></td>
+              <td>209 Gulf programmes, 588 EU-region, 884 total; each with official funder https link</td>
+              <td>Lists programmes with links; eligibility text is on the funder page, not extracted into a checkable field. The Labs eligibility checker (alpha) is the first tool to score against GrantScout data.</td>
+              <td><a href="https://dulabx-company.github.io/grantscout/" target="_blank" rel="noopener">dulabx-company.github.io/grantscout/</a></td>
+            </tr>
+            <tr>
+              <td><strong>DHB Ventures eligibility assessment</strong></td>
+              <td>Paid service: maps programmes, tests applicant against conditions, lists gaps</td>
+              <td>Service, not self-serve tool; no public API or checker; proves demand (teams pay for this) but does not scale to every team</td>
+              <td><a href="https://dhbventures.com/insights/industrial-funding-eligibility-gcc" target="_blank" rel="noopener">dhbventures.com/insights/industrial-funding-eligibility-gcc</a></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="what-teams-need">
+      <h2>What a usable eligibility checker must solve</h2>
+      <div class="grid-left">
+        <article class="card">
+          <h3>Check before draft, not after rejection</h3>
+          <p>Teams need to know <em>before</em> they spend hours on an application whether the gate they will hit is ownership, jurisdiction, partner or citizenship. The current workflow: find programme → read funder page → draft application → submit → get rejected for ineligibility. The required workflow: select country, sector, stage → see only programmes whose published gates you pass → draft only those.</p>
+        </article>
+        <article class="card">
+          <h3>Verbatim gate text, not summaries</h3>
+          <p>Summaries lose conditions. "Open to startups" on a landing page may hide "100% UAE-national ownership" in the eligibility checklist. The checker must show the exact sentence from the funder page that is the gate, with the link to that page, so the team can verify it themselves.</p>
+        </article>
+        <article class="card">
+          <h3>Structural gates first, sector/stage second</h3>
+          <p>The hard gates are structural (nationality, legal entity, ownership, age of company). Sector and stage filters are secondary — if you fail the structural gate, sector fit is irrelevant. The checker must order filters: country footprint → structural eligibility → sector → stage → deadline.</p>
+        </article>
+        <article class="card">
+          <h3>Unknown stays unknown</h3>
+          <p>Where a funder page does not state a condition (e.g., NTDP MVPLab nationality rule, SIGP ownership/age), the checker must say "unknown" rather than assuming open. This is the pattern in the GCC Eligibility Checker evidence page and must carry into the tool.</p>
+        </article>
+        <article class="card">
+          <h3>Shareable, auditable result</h3>
+          <p>A team should be able to share the checker output (country, sector, stage → eligible programmes with gate text and links) with a co-founder, lawyer or advisor. The Labs eligibility checker does this via URL hash (#country=Qatar&amp;sector=fintech&amp;stage=seed) — no server state, fully client-side.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="next-steps">
+      <h2>Next step</h2>
+      <p class="cta-wrap">
+        <a class="btn" href="https://dulabx-company.github.io/labs/eligibility-checker/" target="_blank" rel="noopener">Try the tool: GCC Startup Eligibility Checker (alpha)</a>
+      </p>
+      <p class="cta-wrap">
+        <a class="btn" href="../gcc-eligibility-checker/">Read the evidence: GCC Eligibility Checker — The Evidence</a>
+      </p>
+      <p class="cta-wrap">
+        <a class="btn" href="../../early-access/">Request early access to paid shortlists</a>
+      </p>
+      <p class="prose">
+        The evidence is public and verifiable: every GCC funding guide tells founders to check eligibility first; paid eligibility-assessment services exist because teams cannot self-assess reliably; rejection messages cite "ineligibility" as the reason; and 19 sourced programmes fall into five binary eligibility classes that no public list marks. A self-serve checker that applies the funder's own gate text to a team's country, sector and stage — before they draft — is the tool this demand points to.
+      </p>
+    </section>
+
+    <section id="method">
+      <h2>Method</h2>
+      <p class="prose">
+        This page draws on: (1) the <a href="../gcc-eligibility-checker/" rel="noopener">GCC Eligibility Checker: The Evidence</a> page (19 programmes, 5 classes, checked 10 Dec 2026 against each funder page); (2) public GCC funding guides (Valu.vc, ApexChief, FoundrProtocol, Incubateer) checked 22 Dec 2026 for their eligibility advice and warnings; (3) applicant-reported rejection messages on F6S for Startup Qatar Investment Program (checked 22 Dec 2026); (4) DHB Ventures' published description of its paid eligibility-assessment service (checked 22 Dec 2026); (5) GrantScout live dataset counts (209 Gulf programmes, checked 22 Dec 2026). All links returned HTTP 200 on check date. Anything Dulabx infers beyond the quotes is labelled; no Dulabx user, customer or revenue numbers are stated because none exist for these tools.
+      </p>
+    </section>
+  </main>
+  <footer>
+    <p>&copy; 2026 Dulabx</p>
+    <a href="https://github.com/Dulabx-company">github.com/Dulabx-company</a>
+  </footer>
+</body>
+</html>
