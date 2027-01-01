@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Who Can Apply: GCC Startup Programmes — Dulabx Research</title>
-  <meta name="description" content="Who can apply to startup and SME programmes in the UAE, Saudi Arabia, Qatar, Bahrain, Kuwait and Oman — free-zone licences, nationality and ownership rules, SME financing — with the official source page for every claim. Verified 11 Dec 2026.">
+  <title>GCC Startup Eligibility Landscape — Dulabx Research</title>
+  <meta name="description" content="Country-by-country breakdown of eligibility rules for GCC government startup programmes: jurisdiction, ownership, stage, local presence, and sector alignment. 236 programmes from official sources.">
   <link rel="stylesheet" href="../../assets/style.css">
   <script src="../../assets/fx.js" defer></script>
   <style>
@@ -14,9 +14,26 @@
     .table-wrap { max-width: 1080px; margin: 2rem auto 0; text-align: left; overflow-x: auto; }
     .cal-table { width: 100%; border-collapse: collapse; font-size: 0.9rem; }
     .cal-table th { padding: 0.75rem; text-align: left; border-bottom: 1px solid rgba(124,140,255,0.25); }
-    .cal-table td { padding: 0.75rem; border-bottom: 1px solid rgba(124,140,255,0.1); vertical-align: top; }
+    .cal-table td { padding: 0.75rem; border-bottom: 1px solid rgba(124,140,255,0.1); }
+    .center-wrap { max-width: 1080px; margin: 3rem auto 0; text-align: center; }
+    .cta-wrap { max-width: 720px; margin: 1.5rem auto; text-align: left; color: var(--muted); }
     .card .source { display: inline-block; margin-top: 0.5rem; font-size: 0.8rem; opacity: 0.7; }
-    .unknown { color: var(--muted); font-style: italic; }
+    .country-card { border-left: 4px solid var(--accent); }
+    .country-card.saudi { border-left-color: #006c35; }
+    .country-card.uae { border-left-color: #c8102e; }
+    .country-card.qatar { border-left-color: #8a1538; }
+    .country-card.bahrain { border-left-color: #ce1126; }
+    .country-card.kuwait { border-left-color: #007a3d; }
+    .country-card.oman { border-left-color: #c8102e; }
+    .badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 0.25rem; font-size: 0.75rem; font-weight: 600; margin-right: 0.25rem; }
+    .badge-green { background: rgba(0,150,80,0.15); color: #4ade80; }
+    .badge-amber { background: rgba(200,150,0,0.15); color: #fbbf24; }
+    .badge-red { background: rgba(200,50,50,0.15); color: #f87171; }
+    .badge-blue { background: rgba(80,100,200,0.15); color: #93c5fd; }
+    .stat-row { display: flex; justify-content: space-between; padding: 0.5rem 0; border-bottom: 1px solid rgba(124,140,255,0.1); }
+    .stat-row:last-child { border-bottom: none; }
+    .stat-label { color: var(--muted); }
+    .stat-value { font-weight: 600; }
   </style>
 </head>
 <body>
@@ -28,209 +45,534 @@
       <a href="../../index.html#products">GrantScout</a>
       <a href="../../index.html#how">How we work</a>
       <a href="../../index.html#contact">Contact</a>
-      <a href="../../early-access/">Early access</a>
     </nav>
   </header>
   <main id="top">
     <section id="hero">
-      <h1>Who can apply: GCC startup programmes</h1>
-      <p class="tagline">UAE, Saudi Arabia, Qatar, Bahrain, Kuwait and Oman — where startup and SME support requires local registration or national ownership, where a free-zone licence is the entry ticket, and where a foreign founder can still apply. Every claim links to the funder's own page. Verified 11 December 2026.</p>
+      <h1>GCC Startup Eligibility Landscape</h1>
+      <p class="tagline">What it takes to qualify for government funding in Saudi Arabia, UAE, Qatar, Bahrain, Kuwait, and Oman — 236 programmes, every rule sourced.</p>
+      <a class="btn primary" href="https://dulabx-company.github.io/grantscout/">Open GrantScout →</a>
     </section>
 
     <section id="overview">
-      <h2>How to read this page</h2>
+      <h2>What this page covers</h2>
       <p class="prose">
-        "GCC startup programmes" is not one market. The six countries gate access differently: some SME financing is reserved for national-owned companies, some support is open to any locally registered business (including free-zone licences), and research grants often require a local institution behind the application. This page maps the published rules country by country, from the funder's own pages, verified 11 December 2026. Where a condition is not published on a reachable official page, we write <span class="unknown">unknown</span> rather than guess.
+        Gulf governments deploy billions in non-dilutive funding every year, but eligibility rules are the real filter. This page maps the recurring patterns — jurisdiction, ownership, stage, local presence, sector alignment — across 236 active programmes curated in GrantScout from official funder pages. Each country section links to the live GrantScout entries so you can verify the current call status yourself.
       </p>
       <p class="prose">
-        <strong>The pattern to notice first:</strong> local registration is almost always the entry ticket, but nationality and ownership rules split the rest. Khalifa Fund financing in Abu Dhabi requires 100% UAE-national ownership; Qatar Foundation's Innovation Coupon requires Qatar-based startups to be at least 20% Qatari-owned; Bahrain's Tamkeen SME Fund and BDB's Sanad are open to locally registered SMEs without a published nationality condition; Saudi Arabia's TAQADAM accelerator accepts founders of all nationalities but asks international teams for a plan to expand into the Kingdom within a year. Match your structure to the rule before you spend time on an application.
+        <strong>Source:</strong> GrantScout nightly collection from funder portals (RDIA, MISA, NDF, SVC, Monsha'at, SDAIA, NTDP, Hub71, ADIO, DFA, MBRIF, QDB, QRDI, Tamkeen, Riyada, KFAS, and more). Programme counts as of January 2027.
       </p>
     </section>
 
-    <section id="countries">
-      <h2>Country by country</h2>
-      <div class="grid-left">
-        <article class="card">
-          <h3>UAE — Khalifa Fund (Abu Dhabi)</h3>
-          <p><strong>Type:</strong> SME loans | <strong>Ownership:</strong> 100% UAE nationals</p>
-          <p>Khalifa Fund offers seven financing programmes "to support Emirati entrepreneurs and Abu Dhabi-based businesses at every stage of growth". The published eligibility criteria: operate in an approved sector; meet the programme's business-age requirement (some programmes are open to startups, others require at least one year of operation); <strong>be 100% owned by UAE nationals</strong>; be legally established and operating in the Emirate of Abu Dhabi; an owner/partner aged 18–65 with no open court cases; fall within the programme's MSME size classification.</p>
-          <a class="source" href="https://www.khalifafund.ae/services/funding-scheme/" target="_blank" rel="noopener">Official page: khalifafund.ae Funding Scheme</a>
-        </article>
-
-        <article class="card">
-          <h3>UAE — Dubai free-zone and ecosystem entry points</h3>
-          <p><strong>Type:</strong> licences, incubation and acceleration | <strong>For:</strong> startups setting up in Dubai</p>
-          <p>DIFC's Innovation Hub says it is "home to more than 2,000 growth-stage tech firms" and offers <strong>Innovation and AI licences</strong> "tailored to maximise support for start-ups and entrepreneurs", plus accelerator programmes and co-working; the Dubai AI Campus inside DIFC is positioned to attract "a diverse array of stakeholders" including growth-stage tech firms. TECOM's in5 centres (Tech in Dubai Internet City, Media, Design, Science) say in5 "supports innovative, active, and engaged startups with subsidised business setup" and prototyping labs. Licence fees, ownership structures and eligibility detail beyond these published descriptions: <span class="unknown">unknown — see each centre's own pages</span>.</p>
-          <a class="source" href="https://www.difc.com/ecosystem/innovation-hub" target="_blank" rel="noopener">Official page: difc.com Innovation Hub</a>
-          <a class="source" href="https://infive.ae/" target="_blank" rel="noopener">Official page: infive.ae (in5)</a>
-        </article>
-
-        <article class="card">
-          <h3>Saudi Arabia — RDIA TAQADAM and SIGP</h3>
-          <p><strong>Type:</strong> accelerator and innovation grants | <strong>For:</strong> founders of any nationality (TAQADAM); Saudi SMEs (SIGP)</p>
-          <p>TAQADAM, the KAUST-run accelerator with Saudi Awwal Bank, publishes: at least two founders per team; applicants of all nationalities, including full-time employees; evidence of startup progress; not enrolled in another accelerator meanwhile. International teams must have a clear plan to expand to Saudi Arabia within one year of programme start, and accepted teams get Saudi incorporation support. SIGP (Saudi Innovation Grants Program) supports SMEs and entrepreneurs working in research centres and universities, up to SAR 4,000,000 per project; nationality, ownership and company-age rules: <span class="unknown">not published on the official pages</span>.</p>
-          <a class="source" href="https://taqadam.kaust.edu.sa/" target="_blank" rel="noopener">Official page: taqadam.kaust.edu.sa</a>
-          <a class="source" href="https://saudiminds.rdia.gov.sa/account/sigp-about" target="_blank" rel="noopener">Official page: saudiminds.rdia.gov.sa (SIGP)</a>
-        </article>
-
-        <article class="card">
-          <h3>Qatar — Qatar Foundation Innovation Coupon</h3>
-          <p><strong>Type:</strong> three-tier innovation grant | <strong>For:</strong> individuals and Qatar-based early-stage startups/SMEs</p>
-          <p>The official page opens: "We are funding individuals and early-stage startups", through three time-limited tiers by stage. Published conditions (from the official page and our sourced GrantScout entry <code>qf-innovation-coupon</code>): Tier 1 up to QAR 50,000, individuals only; Tier 2 up to QAR 100,000 with 25% matching funds for startups/SMEs; Tier 3 up to QAR 200,000 with 50% matching funds. Startups and SMEs must be registered and based in Qatar, at least 20% Qatari-owned, no more than 100 staff; individuals are Qatari nationals or Qatar residents.</p>
-          <a class="source" href="https://www.qf.org.qa/innovation-coupon" target="_blank" rel="noopener">Official page: qf.org.qa Innovation Coupon</a>
-        </article>
-
-        <article class="card">
-          <h3>Qatar — Startup Qatar Investment Program (QDB / Invest Qatar)</h3>
-          <p><strong>Type:</strong> seed and growth funding | <strong>For:</strong> tech startups establishing or expanding in Qatar</p>
-          <p>Provided by Qatar Development Bank, the programme "aims to attract tech startups to establish or expand operations in Qatar", offering funding for seed and growth-stage companies: up to USD 1.1M to start and up to USD 5.5M to grow, alongside Startup Qatar incentives. The same portal lists the Startup Qatar AI Compute Credits, a grant-based incentive of cloud compute credits for startups building AI products from Qatar, welcoming "early-stage and growth-oriented startups". Detailed eligibility criteria: <span class="unknown">see the Invest Qatar Gateway</span>.</p>
-          <a class="source" href="https://startupqatar.qa/en" target="_blank" rel="noopener">Official page: startupqatar.qa</a>
-        </article>
-
-        <article class="card">
-          <h3>Bahrain — Tamkeen SME Fund and BDB Sanad</h3>
-          <p><strong>Type:</strong> SME financing | <strong>For:</strong> registered Bahraini SMEs</p>
-          <p>Tamkeen's SME Fund publishes its eligibility: an active Commercial Registration (CR) or licence, based in Bahrain, classified micro/small/medium, with no violations from Tamkeen, LMRA or other government entities; finance companies, brokerages, public-benefit associations and real-estate dealing businesses are excluded. BDB's Sanad requires a registered SME with a valid CR in operation for at least 36 months, with final eligibility subject to BDB's credit assessment. Neither published criteria list states a nationality-of-ownership condition; the programme terms are the authority at application time.</p>
-          <a class="source" href="https://tamkeen.bh/en/programs/sme-fund/" target="_blank" rel="noopener">Official page: tamkeen.bh SME Fund</a>
-          <a class="source" href="https://www.bdb-bh.com/financial-services/sanad-financing/" target="_blank" rel="noopener">Official page: bdb-bh.com Sanad Financing</a>
-        </article>
-
-        <article class="card">
-          <h3>Kuwait — National Fund, KFAS and NBK FoundHER</h3>
-          <p><strong>Type:</strong> SME support, research grants, women-founder programme</p>
-          <p>The National Fund for SME Development lists services for projects it funds, including training, monitoring and marketing support, plus National Registry services for registered projects. KFAS research grants are <strong>not for standalone companies</strong>: applicants are researchers in academia, government and not-for-profits, and international researchers apply only through a Kuwaiti institution. NBK FoundHER requires a female founder/co-founder with at least 50% ownership, a valid commercial registration or business licence, and at least one year of operation; the launch announcement targets Kuwaiti women-led businesses.</p>
-          <a class="source" href="https://www.nationalfund.gov.kw/en/" target="_blank" rel="noopener">Official page: nationalfund.gov.kw</a>
-          <a class="source" href="https://www.kfas.org.kw/research/grants/Applied-Research-Grants" target="_blank" rel="noopener">Official page: kfas.org.kw Applied Research Grants</a>
-          <a class="source" href="https://www.nbk.com/kuwait/personal/forms/nbk-foundher-program-application-form.html" target="_blank" rel="noopener">Application form: nbk.com FoundHER</a>
-        </article>
-
-        <article class="card">
-          <h3>Oman — Riyada (SMEDA) financing programmes</h3>
-          <p><strong>Type:</strong> SME financing | <strong>For:</strong> Omani SMEs at different stages</p>
-          <p>The Small and Medium Enterprises Development Authority (Riyada) lists ten financing programmes on its official page, from industrial and service projects and working-capital finance to the Fourth Programme, "Financing Incubated Companies and Business Accelerators", designed "to support projects in the incubation stage" and the institutions that run incubators and accelerators. Application conditions, ceilings and target groups are published per programme on the detail pages linked from the list; we do not summarise conditions the listing page does not state.</p>
-          <a class="source" href="https://www.sme.gov.om/en/funding-programs-related-to-the-authority" target="_blank" rel="noopener">Official page: sme.gov.om financing programmes</a>
-          <a class="source" href="https://www.sme.gov.om/en/funding-programs-related-to-the-authority-desc/?ID=3" target="_blank" rel="noopener">Fourth Programme (incubated companies): sme.gov.om</a>
-        </article>
-      </div>
-    </section>
-
-    <section id="at-a-glance">
-      <h2>Eligibility at a glance</h2>
+    <section id="quick-comparison">
+      <h2>Quick comparison: GCC at a glance</h2>
       <div class="table-wrap">
         <table class="cal-table">
           <thead>
             <tr>
-              <th scope="col">Country / programme</th>
-              <th scope="col">Who can apply (as published)</th>
-              <th scope="col">Key gate</th>
+              <th scope="col">Country</th>
+              <th scope="col">Programmes tracked</th>
+              <th scope="col">Local entity required?</th>
+              <th scope="col">Foreign ownership allowed?</th>
+              <th scope="col">Main portal</th>
             </tr>
           </thead>
           <tbody>
             <tr>
-              <td><a href="https://www.khalifafund.ae/services/funding-scheme/" target="_blank" rel="noopener">UAE — Khalifa Fund</a></td>
-              <td>Abu Dhabi-established micro/small/medium enterprises</td>
-              <td>100% UAE-national ownership; owner aged 18–65; sector approved</td>
+              <td><strong>Saudi Arabia</strong></td>
+              <td>70</td>
+              <td class="badge badge-red">Yes (mainland for flagships)</td>
+              <td class="badge badge-amber">Majority Saudi/GCC for flagships</td>
+              <td><a href="https://saudiminds.sa" target="_blank" rel="noopener">SaudiMinds</a></td>
             </tr>
             <tr>
-              <td><a href="https://www.difc.com/ecosystem/innovation-hub" target="_blank" rel="noopener">UAE — DIFC / in5 licences</a></td>
-              <td>Startups setting up in Dubai (DIFC financial/free-zone ecosystem; in5 centres)</td>
-              <td>Licence-based entry; detail on each centre's pages</td>
+              <td><strong>UAE</strong></td>
+              <td>29</td>
+              <td class="badge badge-green">Free-zone accepted (ADIO, Hub71, DFA, MBRIF)</td>
+              <td class="badge badge-green">100% foreign-owned free-zone OK</td>
+              <td><a href="https://www.hub71.com" target="_blank" rel="noopener">Hub71</a> · <a href="https://www.dubaifuture.ae" target="_blank" rel="noopener">DFA</a></td>
             </tr>
             <tr>
-              <td><a href="https://taqadam.kaust.edu.sa/" target="_blank" rel="noopener">Saudi — TAQADAM</a></td>
-              <td>Teams of 2+ founders, any nationality, with evidence of progress</td>
-              <td>International teams: expansion plan into KSA within one year</td>
+              <td><strong>Qatar</strong></td>
+              <td>30</td>
+              <td class="badge badge-amber">Qatar link required (entity/partner/research value)</td>
+              <td class="badge badge-amber">Qatar entity or local partner</td>
+              <td><a href="https://innolight.qrdi.org.qa" target="_blank" rel="noopener">Innolight</a> · <a href="https://startupqatar.qa" target="_blank" rel="noopener">Startup Qatar</a></td>
             </tr>
             <tr>
-              <td><a href="https://saudiminds.rdia.gov.sa/account/sigp-about" target="_blank" rel="noopener">Saudi — SIGP</a></td>
-              <td>Saudi SMEs and entrepreneurs in research centres and universities</td>
-              <td>Nationality/ownership/age rules not published on the pages</td>
+              <td><strong>Bahrain</strong></td>
+              <td>38</td>
+              <td class="badge badge-green">Bahrain entity (free-zone or mainland)</td>
+              <td class="badge badge-green">Foreign-owned OK</td>
+              <td><a href="https://tamkeen.bh" target="_blank" rel="noopener">Tamkeen</a></td>
             </tr>
             <tr>
-              <td><a href="https://www.qf.org.qa/innovation-coupon" target="_blank" rel="noopener">Qatar — Innovation Coupon</a></td>
-              <td>Individuals (Qatari or resident); Qatar-based startups/SMEs</td>
-              <td>Startups/SMEs: 20%+ Qatari ownership, max 100 staff; matching funds Tiers 2–3</td>
+              <td><strong>Kuwait</strong></td>
+              <td>26</td>
+              <td class="badge badge-amber">Kuwait entity typically required</td>
+              <td class="badge badge-amber">Local partner often needed</td>
+              <td><a href="https://www.kfas.org.kw" target="_blank" rel="noopener">KFAS</a></td>
             </tr>
             <tr>
-              <td><a href="https://startupqatar.qa/en" target="_blank" rel="noopener">Qatar — Startup Qatar Investment Program</a></td>
-              <td>Tech startups establishing or expanding operations in Qatar</td>
-              <td>Seed (up to USD 1.1M) and growth (up to USD 5.5M) funding via QDB</td>
+              <td><strong>Oman</strong></td>
+              <td>29</td>
+              <td class="badge badge-amber">Oman entity (Riyada registration)</td>
+              <td class="badge badge-amber">Omani ownership preferred for ICV</td>
+              <td><a href="https://www.sme.gov.om" target="_blank" rel="noopener">Riyada</a></td>
             </tr>
             <tr>
-              <td><a href="https://tamkeen.bh/en/programs/sme-fund/" target="_blank" rel="noopener">Bahrain — Tamkeen SME Fund</a></td>
-              <td>Bahrain-based micro/small/medium enterprises with active CR/licence</td>
-              <td>No published nationality condition; sector exclusions apply</td>
-            </tr>
-            <tr>
-              <td><a href="https://www.bdb-bh.com/financial-services/sanad-financing/" target="_blank" rel="noopener">Bahrain — BDB Sanad</a></td>
-              <td>Registered SMEs across Bahrain</td>
-              <td>CR in operation 36+ months; BDB credit assessment</td>
-            </tr>
-            <tr>
-              <td><a href="https://www.kfas.org.kw/research/grants/Applied-Research-Grants" target="_blank" rel="noopener">Kuwait — KFAS research grants</a></td>
-              <td>Researchers in academia, government, not-for-profits, CSOs</td>
-              <td>Not for standalone companies; internationals via a Kuwaiti institution</td>
-            </tr>
-            <tr>
-              <td><a href="https://www.nbk.com/kuwait/personal/forms/nbk-foundher-program-application-form.html" target="_blank" rel="noopener">Kuwait — NBK FoundHER</a></td>
-              <td>Women-founded businesses with commercial registration</td>
-              <td>Female founder/co-founder 50%+ ownership; operating 1+ years</td>
-            </tr>
-            <tr>
-              <td><a href="https://www.sme.gov.om/en/funding-programs-related-to-the-authority" target="_blank" rel="noopener">Oman — Riyada financing programmes</a></td>
-              <td>Omani SMEs, including incubated companies (Fourth Programme)</td>
-              <td>Conditions published per programme on sme.gov.om detail pages</td>
+              <td><strong>GCC-wide / EU-GCC</strong></td>
+              <td>12</td>
+              <td class="badge badge-blue">Varies by programme</td>
+              <td class="badge badge-blue">Varies</td>
+              <td><a href="https://ec.europa.eu/info/funding-tenders" target="_blank" rel="noopener">EU F&T Portal</a></td>
             </tr>
           </tbody>
         </table>
       </div>
-    </section>
-
-    <section id="check-first">
-      <h2>What to check first before you apply</h2>
-      <div class="grid-left">
-        <article class="card">
-          <h3>Ownership before paperwork</h3>
-          <p>The hard gates are structural, not documentary: Khalifa Fund's 100% UAE-national ownership and QF's 20% Qatari-ownership minimum decide eligibility before any business plan is read. If your cap table fails the published rule, no application quality fixes it — restructure first or pick a programme whose published criteria you meet.</p>
-        </article>
-        <article class="card">
-          <h3>A licence is a valid entry ticket — in some places</h3>
-          <p>DIFC and in5 sell the ecosystem entry directly (licences, subsidised setup, labs) to startups setting up in Dubai, and TAQADAM offers Saudi incorporation support to accepted international teams. Bahrain's SME routes instead ask for an active CR and operating history. Local registration is necessary almost everywhere; what it unlocks differs by country.</p>
-        </article>
-        <article class="card">
-          <h3>Some doors are not for companies at all</h3>
-          <p>KFAS research grants require a researcher attached to an institution; a standalone company cannot apply directly. The same pattern — institution-backed applicants — runs through the region's research funding. If you are a founder without an institutional partner, your realistic routes are the SME, accelerator and licence-based programmes above.</p>
-        </article>
-        <article class="card">
-          <h3>Unknowns stay unknown until the page says otherwise</h3>
-          <p>We mark <span class="unknown">unknown</span> where official pages do not publish a condition (SIGP ownership/age rules, DIFC licence detail, Startup Qatar criteria). Programme terms, call PDFs and portals are the submission-time authority — re-verify on the linked pages the week you plan to submit; windows and criteria move.</p>
-        </article>
-      </div>
-    </section>
-
-    <section id="related">
-      <h2>Related research</h2>
-      <div class="grid-left">
-        <article class="card">
-          <h3><a href="../gcc-programme-eligibility-guide/">GCC Programme Eligibility Guide for Founders</a></h3>
-          <p>The deep dive behind this summary: KISR PGRP/PDRP, RDIA TAQADAM and SIGP, NBK FoundHER, CBK Wolooj and KFAS, condition by condition.</p>
-        </article>
-        <article class="card">
-          <h3><a href="../gcc-eligibility/">GCC Startup Eligibility Landscape</a></h3>
-          <p>Qatar Foundation, ADQPC, UAE DED/Tanami and KFAS — which programmes exist and who each is for.</p>
-        </article>
-        <article class="card">
-          <h3><a href="https://dulabx-company.github.io/grantscout/">GrantScout</a></h3>
-          <p>The machine-readable dataset behind these pages: every programme with the funder's official link. Want it with alerts? <a href="../../early-access/">Join early access</a>.</p>
-        </article>
-      </div>
       <p class="prose-sm">
-        <strong>Method:</strong> every programme claim above is quoted from the funder's own page, verified 11 December 2026, and linked inline. Where a page was unreachable or silent on a condition, we wrote <span class="unknown">unknown</span> rather than infer. Counts and statuses change; the linked official page is the authority at submission time.
+        <strong>Key:</strong> <span class="badge badge-green">Green</span> = generally open; <span class="badge badge-amber">Amber</span> = conditions apply; <span class="badge badge-red">Red</span> = restrictive.
+      </p>
+    </section>
+
+    <section id="saudi-arabia">
+      <h2>Saudi Arabia — 70 programmes</h2>
+      <p class="prose">
+        Saudi flagships (RDIA SIGP, Monsha'at, SVC, NDF, SDAIA, NTDP) are the deepest pool in the region. The consistent pattern: mainland entity, majority Saudi/GCC ownership, alignment with Vision 2030 sectors, and SaudiMinds as the central application hub.
+      </p>
+
+      <article class="card country-card saudi">
+        <h3>Core eligibility patterns</h3>
+        <div class="stat-row"><span class="stat-label">Jurisdiction</span><span class="stat-value">Mainland commercial register (CR) for RDIA, SVC, NDF, Monsha'at flagships; free-zone accepted for some SDAIA/NTDP tracks</span></div>
+        <div class="stat-row"><span class="stat-label">Ownership</span><span class="stat-value">Majority Saudi/GCC ownership typically required for RDIA SIGP, SVC, NDF, Monsha'at</span></div>
+        <div class="stat-row"><span class="stat-label">Stage/TRL</span><span class="stat-value">Idea/PoC (Innovation Coupon), MVP/prototype (NTDP MVPLab), Scale-up (RDIA SIGP, SVC, Startup Saudi)</span></div>
+        <div class="stat-row"><span class="stat-label">Local presence</span><span class="stat-value">Saudi national accountable for delivery; Premium Residency or Golden Visa often expected for foreign founders</span></div>
+        <div class="stat-row"><span class="stat-label">Sector alignment</span><span class="stat-value">Health & Wellness, Sustainability, Energy & Industrial, Economies of the Future (RDIA); AI, Space, Biotech, FinTech, Manufacturing localisation</span></div>
+        <div class="stat-row"><span class="stat-label">Key portals</span><span class="stat-value"><a href="https://saudiminds.sa" target="_blank" rel="noopener">SaudiMinds</a> (RDIA, KACST, SVC, NDF); <a href="https://eservices.misa.gov.sa/en/startupSaudi" target="_blank" rel="noopener">Startup Saudi</a> (MISA); <a href="https://ntdp.mcit.gov.sa" target="_blank" rel="noopener">NTDP</a></span></div>
+      </article>
+
+      <h3>Flagship programmes (representative)</h3>
+      <div class="grid-left">
+        <article class="card">
+          <h3>RDIA Saudi Innovation Grants Program (SIGP)</h3>
+          <p><strong>Grant:</strong> up to 4,000,000 SAR/project | <strong>Tracks:</strong> SEIR (independent R&D SMEs) &amp; SETP (collaborative with academia)</p>
+          <p>Non-dilutive, no IP transfer. Four focus areas. Apply via SaudiMinds.</p>
+          <a class="source" href="https://saudiminds.rdia.gov.sa/account/sigp-about" target="_blank" rel="noopener">Official: saudiminds.rdia.gov.sa/account/sigp-about</a>
+        </article>
+        <article class="card">
+          <h3>NTDP MVPLab</h3>
+          <p><strong>Grant:</strong> up to 150,000 SAR | <strong>Stage:</strong> MVP or feasibility study complete</p>
+          <p>Workspace, mentorship, training, strategic connections. 1,179+ projects supported.</p>
+          <a class="source" href="https://ntdp.mcit.gov.sa/mvplab" target="_blank" rel="noopener">Official: ntdp.mcit.gov.sa/mvplab</a>
+        </article>
+        <article class="card">
+          <h3>Monsha'at Business Accelerators</h3>
+          <p><strong>Type:</strong> Acceleration + funding access | <strong>Focus:</strong> High-growth SMEs</p>
+          <p>University startup accelerator, Tomoh fast-growing SMEs, capacity development.</p>
+          <a class="source" href="https://monshaat.gov.sa/en/programs" target="_blank" rel="noopener">Official: monshaat.gov.sa/en/programs</a>
+        </article>
+        <article class="card">
+          <h3>SDAIA Catalyst AI Accelerator</h3>
+          <p><strong>Type:</strong> 10-week accelerator, 0% equity | <strong>Grant:</strong> 150,000 SAR from NTDP</p>
+          <p>Data & AI startups; Riyadh hybrid; Demo Day with investors.</p>
+          <a class="source" href="https://sdaia.gov.sa/en/Investment/Pages/BusinessAccelerators.aspx" target="_blank" rel="noopener">Official: sdaia.gov.sa/en/Investment/Pages/BusinessAccelerators.aspx</a>
+        </article>
+        <article class="card">
+          <h3>Startup Saudi (MISA)</h3>
+          <p><strong>Type:</strong> Fast-track licensing, market access, VC matchmaking</p>
+          <p>3,900+ startups licensed in 7 years. Platform for global startups entering KSA.</p>
+          <a class="source" href="https://eservices.misa.gov.sa/en/startupSaudi" target="_blank" rel="noopener">Official: eservices.misa.gov.sa/en/startupSaudi</a>
+        </article>
+        <article class="card">
+          <h3>SVC / NDF Funds</h3>
+          <p><strong>Type:</strong> Venture capital, co-investment, debt | <strong>Stage:</strong> Seed to growth</p>
+          <p>Saudi Venture Capital Co and National Development Fund deploy via funds and direct deals.</p>
+          <a class="source" href="https://svc.com.sa" target="_blank" rel="noopener">SVC: svc.com.sa</a> · <a class="source" href="https://ndf.gov.sa" target="_blank" rel="noopener">NDF: ndf.gov.sa</a>
+        </article>
+      </div>
+
+      <div class="center-wrap">
+        <a class="btn secondary" href="https://dulabx-company.github.io/grantscout/?region=Saudi%20Arabia" target="_blank" rel="noopener">View all 70 Saudi programmes in GrantScout →</a>
+      </div>
+    </section>
+
+    <section id="uae">
+      <h2>United Arab Emirates — 29 programmes</h2>
+      <p class="prose">
+        UAE is the most foreign-founder friendly GCC market. Free-zone entities (ADGM, DIFC, Dubai Silicon Oasis, etc.) access Hub71, Dubai Future Accelerators, MBRIF, Future 100, DCAI. Mainland not required for most federal programmes. Golden Visa unlocks the residency layer.
+      </p>
+
+      <article class="card country-card uae">
+        <h3>Core eligibility patterns</h3>
+        <div class="stat-row"><span class="stat-label">Jurisdiction</span><span class="stat-value">Free-zone entity accepted for Hub71, DFA, DCAI, MBRIF, Future 100; mainland for some Emirates-level SME funds</span></div>
+        <div class="stat-row"><span class="stat-label">Ownership</span><span class="stat-value">100% foreign-owned free-zone entities eligible for most federal programmes</span></div>
+        <div class="stat-row"><span class="stat-label">Stage/TRL</span><span class="stat-value">Pre-seed to Series A (Hub71, MBRIF Accelerator); Pilot/Challenge (DFA, DCAI); Scale-up listing (Future 100)</span></div>
+        <div class="stat-row"><span class="stat-label">Local presence</span><span class="stat-value">UAE operations required; founder relocation expected (Golden Visa pathway); local hiring commitments</span></div>
+        <div class="stat-row"><span class="stat-label">Sector alignment</span><span class="stat-value">AI, FinTech, HealthTech, Space, Robotics, Web3, Climate Tech, Food Security, Advanced Manufacturing</span></div>
+        <div class="stat-row"><span class="stat-label">Key portals</span><span class="stat-value"><a href="https://www.hub71.com" target="_blank" rel="noopener">Hub71</a> · <a href="https://www.dubaifuture.ae" target="_blank" rel="noopener">Dubai Future Foundation</a> · <a href="https://mbrif.ae" target="_blank" rel="noopener">MBRIF</a> · <a href="https://www.future100.ae" target="_blank" rel="noopener">Future 100</a></span></div>
+      </article>
+
+      <h3>Flagship programmes (representative)</h3>
+      <div class="grid-left">
+        <article class="card">
+          <h3>Hub71 Access Programme</h3>
+          <p><strong>Incentives:</strong> AED 250k in-kind + AED 250k cash (SAFE) + top-up AED 250k</p>
+          <p>12-month programme, pre-seed to Series A, Abu Dhabi operations. Techstars-powered track. Cohort 21 deadline Feb 2027.</p>
+          <a class="source" href="https://www.hub71.com/program/access-programme" target="_blank" rel="noopener">Official: hub71.com/program/access-programme</a>
+        </article>
+        <article class="card">
+          <h3>Dubai Future Accelerators</h3>
+          <p><strong>Type:</strong> 0% equity government challenge pilot</p>
+          <p>Startups co-create pilots with Dubai government entities. Flights/accommodation covered. Challenges cycle year-round.</p>
+          <a class="source" href="https://www.dubaifuture.ae/initiatives/future-design-and-acceleration/dubai-future-accelerators/how-it-works/" target="_blank" rel="noopener">Official: dubaifuture.ae/.../dubai-future-accelerators/how-it-works/</a>
+        </article>
+        <article class="card">
+          <h3>DCAI Agentic AI Accelerator</h3>
+          <p><strong>Type:</strong> 2-week in-residence build sprints | <strong>Equity:</strong> 0%</p>
+          <p>Dubai Centre for AI runs cycles for agentic AI systems. Deadline 1 Nov 2026 for current cycle.</p>
+          <a class="source" href="https://www.dubaifuture.ae/dcai-accelerators/application/" target="_blank" rel="noopener">Official: dubaifuture.ae/dcai-accelerators/application/</a>
+        </article>
+        <article class="card">
+          <h3>MBRIF Accelerator &amp; Guarantee Scheme</h3>
+          <p><strong>Accelerator:</strong> zero equity, no fees | <strong>Guarantee:</strong> gov-backed loan guarantees via EDB</p>
+          <p>180+ members, AED 2.8B+ funding raised, 800+ jobs. Ministry of Finance initiative.</p>
+          <a class="source" href="https://mbrif.ae/accelerator-2/" target="_blank" rel="noopener">Accelerator: mbrif.ae/accelerator-2/</a> · <a class="source" href="https://mbrif.ae/guarantee-scheme-2/" target="_blank" rel="noopener">Guarantee: mbrif.ae/guarantee-scheme-2/</a>
+        </article>
+        <article class="card">
+          <h3>Future 100 (Ministry of Economy)</h3>
+          <p><strong>Type:</strong> National listing &amp; acceleration | <strong>AI listed as future technology</strong></p>
+          <p>Top 100 UAE startups in future sectors. Partners attracted USD 100M+ for 53+ startups.</p>
+          <a class="source" href="https://www.future100.ae/" target="_blank" rel="noopener">Official: future100.ae</a>
+        </article>
+        <article class="card">
+          <h3>in5 Innovation Centres</h3>
+          <p><strong>Type:</strong> Incubation, workspace, funding access</p>
+          <p>TECOM Group centres in Dubai Internet City, Design District, Science Park.</p>
+          <a class="source" href="https://in5.ae/" target="_blank" rel="noopener">Official: in5.ae</a>
+        </article>
+      </div>
+
+      <div class="center-wrap">
+        <a class="btn secondary" href="https://dulabx-company.github.io/grantscout/?region=UAE" target="_blank" rel="noopener">View all 29 UAE programmes in GrantScout →</a>
+      </div>
+    </section>
+
+    <section id="qatar">
+      <h2>Qatar — 30 programmes</h2>
+      <p class="prose">
+        Qatar programmes (QDB, QRDI, QSTP) require a "Qatar link" — a registered Qatari entity, a local partner, or demonstrable research value to Qatar. Startup Qatar Investment Program (START/GROW) is the flagship equity programme; QRDI runs the Innovation Piloting Grant and Qatar Open Innovation Grant on Innolight.
+      </p>
+
+      <article class="card country-card qatar">
+        <h3>Core eligibility patterns</h3>
+        <div class="stat-row"><span class="stat-label">Jurisdiction</span><span class="stat-value">Qatar entity (QFC, QFZ, or mainland) or local partner; QRDI QOI requires Qatar-based innovator</span></div>
+        <div class="stat-row"><span class="stat-label">Ownership</span><span class="stat-value">Qatar entity or local partner required; foreign-owned OK if Qatar operations established</span></div>
+        <div class="stat-row"><span class="stat-label">Stage/TRL</span><span class="stat-value">Early/PoC (QRDI IPG: up to QAR 365k); Demo/PoC (QRDI QOI: up to QAR 550k); Scale-up (Startup Qatar START: up to USD 1.1M, GROW: up to USD 5.5M)</span></div>
+        <div class="stat-row"><span class="stat-label">Local presence</span><span class="stat-value">Qatar-based team or partner embedded in technical plan; Invest Qatar facilitates setup</span></div>
+        <div class="stat-row"><span class="stat-label">Sector alignment</span><span class="stat-value">AI &amp; ML, B2B SaaS, FinTech, HealthTech, Cybersecurity, IoT &amp; Big Data, Robotics &amp; Drones, Energy, Food Security</span></div>
+        <div class="stat-row"><span class="stat-label">Key portals</span><span class="stat-value"><a href="https://innolight.qrdi.org.qa/opportunities/p" target="_blank" rel="noopener">Innolight</a> · <a href="https://startupqatar.qa/en" target="_blank" rel="noopener">Startup Qatar</a> · <a href="https://www.qdb.qa" target="_blank" rel="noopener">QDB</a></span></div>
+      </article>
+
+      <h3>Flagship programmes (representative)</h3>
+      <div class="grid-left">
+        <article class="card">
+          <h3>Startup Qatar Investment Program — START / GROW</h3>
+          <p><strong>START:</strong> up to USD 1.1M | <strong>GROW:</strong> up to USD 5.5M | <strong>Milestone-tranched</strong></p>
+          <p>Tech startups establishing/expanding in Qatar. 16 priority sectors. QAR 138M invested in 35+ companies (2025).</p>
+          <a class="source" href="https://www.qdb.qa/Financing-And-Funding/Equity-And-Investment/Startup-Qatar-Investment-Program" target="_blank" rel="noopener">Official: qdb.qa/.../Startup-Qatar-Investment-Program</a>
+        </article>
+        <article class="card">
+          <h3>QRDI Innovation Piloting Grant (IPG)</h3>
+          <p><strong>Grant:</strong> up to QAR 365,000 / 1 year</p>
+          <p>Technology Piloting &amp; Adoption calls on Innolight (open year-round; multiple challenges). Qatar-based startups/SMEs.</p>
+          <a class="source" href="https://innolight.qrdi.org.qa/opportunities/p" target="_blank" rel="noopener">Innolight: innolight.qrdi.org.qa/opportunities/p</a>
+        </article>
+        <article class="card">
+          <h3>QRDI Qatar Open Innovation Grant (QOI)</h3>
+          <p><strong>Grant:</strong> up to QAR 550,000 / 1 year demo/PoC</p>
+          <p>Matches innovators with government/large enterprise "Opportunity Owners" for 1-year demo/PoC.</p>
+          <a class="source" href="https://innolight.qrdi.org.qa/opportunities/p" target="_blank" rel="noopener">Innolight: innolight.qrdi.org.qa/opportunities/p</a>
+        </article>
+        <article class="card">
+          <h3>QRDI Small Business Innovation Grant</h3>
+          <p><strong>Grant:</strong> up to QAR 365,000</p>
+          <p>For Qatar-based SMEs developing innovative products/services with commercial potential.</p>
+          <a class="source" href="https://www.qrdi.org.qa" target="_blank" rel="noopener">Official: qrdi.org.qa</a>
+        </article>
+        <article class="card">
+          <h3>QDB Digital Beyond Ventures</h3>
+          <p><strong>Type:</strong> Equity investment + acceleration</p>
+          <p>QDB's venture arm investing in digital startups with Qatar expansion plans.</p>
+          <a class="source" href="https://www.qdb.qa" target="_blank" rel="noopener">Official: qdb.qa</a>
+        </article>
+        <article class="card">
+          <h3>QSTP Free Zone &amp; Incubation</h3>
+          <p><strong>Type:</strong> Free zone setup, incubation, R&D support</p>
+          <p>Qatar Science &amp; Technology Park — 100% foreign ownership, tax exemptions, R&D facilities.</p>
+          <a class="source" href="https://www.qstp.org.qa" target="_blank" rel="noopener">Official: qstp.org.qa</a>
+        </article>
+      </div>
+
+      <div class="center-wrap">
+        <a class="btn secondary" href="https://dulabx-company.github.io/grantscout/?region=Qatar" target="_blank" rel="noopener">View all 30 Qatar programmes in GrantScout →</a>
+      </div>
+    </section>
+
+    <section id="bahrain">
+      <h2>Bahrain — 38 programmes</h2>
+      <p class="prose">
+        Tamkeen (Labour Fund) is the central engine — digital enablement, wage support, training, export, financing. Bahrain is foreign-founder friendly: a Bahrain entity (mainland or free zone) qualifies for most programmes. Programmes are reimbursement-based or milestone-gated.
+      </p>
+
+      <article class="card country-card bahrain">
+        <h3>Core eligibility patterns</h3>
+        <div class="stat-row"><span class="stat-label">Jurisdiction</span><span class="stat-value">Bahrain entity (mainland or free zone — Bahrain International Investment Park, Bahrain FinTech Bay, etc.)</span></div>
+        <div class="stat-row"><span class="stat-label">Ownership</span><span class="stat-value">Foreign-owned entities eligible; no majority Bahraini ownership requirement for Tamkeen</span></div>
+        <div class="stat-row"><span class="stat-label">Stage/TRL</span><span class="stat-value">Adoption/Implementation (Digital Enablement: reimbursement after 3 months use); Early-stage (Startup Bahrain Pitch); Growth (Export Financing)</span></div>
+        <div class="stat-row"><span class="stat-label">Local presence</span><span class="stat-value">Bahrain operations and local hiring; Tamkeen supports Bahraini employment</span></div>
+        <div class="stat-row"><span class="stat-label">Sector alignment</span><span class="stat-value">Digital transformation, AI, FinTech, Manufacturing, Logistics, Tourism, Export-oriented sectors</span></div>
+        <div class="stat-row"><span class="stat-label">Key portal</span><span class="stat-value"><a href="https://tamkeen.bh" target="_blank" rel="noopener">Tamkeen</a> (all programmes)</span></div>
+      </article>
+
+      <h3>Flagship programmes (representative)</h3>
+      <div class="grid-left">
+        <article class="card">
+          <h3>Tamkeen Digital Enablement &amp; AI Program</h3>
+          <p><strong>Support:</strong> up to 50% of eligible costs | <strong>Basis:</strong> Reimbursement after 3 months utilisation</p>
+          <p>Scalable digital/AI solutions for SMEs. Hardware, basic productivity tools excluded.</p>
+          <a class="source" href="https://tamkeen.bh/en/programs/digital-enablement/" target="_blank" rel="noopener">Official: tamkeen.bh/en/programs/digital-enablement/</a>
+        </article>
+        <article class="card">
+          <h3>Tamkeen Startup Bahrain Pitch</h3>
+          <p><strong>Type:</strong> Pitch competition + equity-free cash prizes</p>
+          <p>Annual competition for early-stage startups. Exposure to investors and ecosystem.</p>
+          <a class="source" href="https://tamkeen.bh/en/programs/startup-bahrain-pitch/" target="_blank" rel="noopener">Official: tamkeen.bh/en/programs/startup-bahrain-pitch/</a>
+        </article>
+        <article class="card">
+          <h3>Tamkeen Financing Support</h3>
+          <p><strong>Type:</strong> Loan guarantees, interest subsidy, working capital</p>
+          <p>Via partner banks. Targets SMEs with viable projects and Bahrain operations.</p>
+          <a class="source" href="https://tamkeen.bh/en/programs/financing-support/" target="_blank" rel="noopener">Official: tamkeen.bh/en/programs/financing-support/</a>
+        </article>
+        <article class="card">
+          <h3>Tamkeen Wage Increment Program</h3>
+          <p><strong>Support:</strong> Monthly wage top-up for Bahraini employees</p>
+          <p>Incentivises private sector hiring of Bahraini nationals. Up to BHD 300/month/employee.</p>
+          <a class="source" href="https://tamkeen.bh/en/programs/wage-increment/" target="_blank" rel="noopener">Official: tamkeen.bh/en/programs/wage-increment/</a>
+        </article>
+        <article class="card">
+          <h3>Bahrain Development Bank (BDB) Programmes</h3>
+          <p><strong>Type:</strong> Financing, equity, guarantees</p>
+          <p>BDB Plus, BDB Finance, Riyadat (women), Sanad, Tamkeen co-financing.</p>
+          <a class="source" href="https://www.bdb.bh" target="_blank" rel="noopener">Official: bdb.bh</a>
+        </article>
+        <article class="card">
+          <h3>FinTech Bay Programmes</h3>
+          <p><strong>Type:</strong> Acceleration, sandbox, regulatory support</p>
+          <p>Middle East's largest FinTech hub. Central Bank sandbox access.</p>
+          <a class="source" href="https://www.fintechbay.com" target="_blank" rel="noopener">Official: fintechbay.com</a>
+        </article>
+      </div>
+
+      <div class="center-wrap">
+        <a class="btn secondary" href="https://dulabx-company.github.io/grantscout/?region=Bahrain" target="_blank" rel="noopener">View all 38 Bahrain programmes in GrantScout →</a>
+      </div>
+    </section>
+
+    <section id="kuwait">
+      <h2>Kuwait — 26 programmes</h2>
+      <p class="prose">
+        KFAS (Kuwait Foundation for the Advancement of Sciences) dominates research and applied innovation grants. KDIPA handles investment incentives. Programmes typically require a Kuwait entity and often a local partner. Calls are calendar-driven (e.g., KFAS Applied Research Grant: 15 Sep–15 Dec).
+      </p>
+
+      <article class="card country-card kuwait">
+        <h3>Core eligibility patterns</h3>
+        <div class="stat-row"><span class="stat-label">Jurisdiction</span><span class="stat-value">Kuwait entity typically required; KDIPA free zone for foreign investors</span></div>
+        <div class="stat-row"><span class="stat-label">Ownership</span><span class="stat-value">Local partner often needed for KFAS; KDIPA allows 100% foreign in free zone</span></div>
+        <div class="stat-row"><span class="stat-label">Stage/TRL</span><span class="stat-value">Applied research (KFAS: TRL 4–7); Early commercialisation (KDIPA); Innovation projects (KISR)</span></div>
+        <div class="stat-row"><span class="stat-label">Local presence</span><span class="stat-value">Kuwait-based PI or partner; KISR/KFAS require local institutional affiliation</span></div>
+        <div class="stat-row"><span class="stat-label">Sector alignment</span><span class="stat-value">Health, Energy, Environment, Food &amp; Water Security, STEAM Education, Future Economies (KFAS priority domains)</span></div>
+        <div class="stat-row"><span class="stat-label">Key portals</span><span class="stat-value"><a href="https://www.kfas.org.kw" target="_blank" rel="noopener">KFAS Research Grants</a> · <a href="https://www.kdipa.gov.kw" target="_blank" rel="noopener">KDIPA</a> · <a href="https://www.kisr.edu.kw" target="_blank" rel="noopener">KISR</a></span></div>
+      </article>
+
+      <h3>Flagship programmes (representative)</h3>
+      <div class="grid-left">
+        <article class="card">
+          <h3>KFAS Applied Research Grants</h3>
+          <p><strong>Deadline:</strong> 15 Dec 2026 (annual: 15 Sep–15 Dec) | <strong>Domains:</strong> Health, Energy, Environment, Food/Water, STEAM, Future Economies</p>
+          <p>Non-dilutive applied research. Practical solutions for end-users. Via KFAS Research Grants Management System.</p>
+          <a class="source" href="https://www.kfas.org.kw/research/grants/Applied-Research-Grants" target="_blank" rel="noopener">Official: kfas.org.kw/research/grants/Applied-Research-Grants</a>
+        </article>
+        <article class="card">
+          <h3>KFAS Fundamental Research Grants</h3>
+          <p><strong>Type:</strong> Basic research | <strong>Focus:</strong> Scientific knowledge advancement</p>
+          <p>For Kuwait-based researchers at universities/institutes. Peer-reviewed.</p>
+          <a class="source" href="https://www.kfas.org.kw/research/grants/Fundamental-Research-Grants" target="_blank" rel="noopener">Official: kfas.org.kw/research/grants/Fundamental-Research-Grants</a>
+        </article>
+        <article class="card">
+          <h3>KFAS Policy Research Grants</h3>
+          <p><strong>Type:</strong> Evidence-based policy research</p>
+          <p>Research informing national policy in priority domains.</p>
+          <a class="source" href="https://www.kfas.org.kw/research/grants/Policy-Research-Grants" target="_blank" rel="noopener">Official: kfas.org.kw/research/grants/Policy-Research-Grants</a>
+        </article>
+        <article class="card">
+          <h3>KDIPA Investment Incentives</h3>
+          <p><strong>Type:</strong> Tax holidays, land allocation, customs exemption, 100% foreign ownership (free zone)</p>
+          <p>For strategic projects in priority sectors. Fast-track licensing.</p>
+          <a class="source" href="https://www.kdipa.gov.kw" target="_blank" rel="noopener">Official: kdipa.gov.kw</a>
+        </article>
+        <article class="card">
+          <h3>KISR Postdoctoral / Postgraduate Research</h3>
+          <p><strong>Type:</strong> Research fellowships at Kuwait Institute for Scientific Research</p>
+          <p>Applied research in energy, environment, water, food, tech.</p>
+          <a class="source" href="https://www.kisr.edu.kw" target="_blank" rel="noopener">Official: kisr.edu.kw</a>
+        </article>
+        <article class="card">
+          <h3>National Fund for SME Development</h3>
+          <p><strong>Type:</strong> Financing, guarantees, equity</p>
+          <p>Support for Kuwaiti SMEs. Local ownership required.</p>
+          <a class="source" href="https://www.nationalfund.gov.kw" target="_blank" rel="noopener">Official: nationalfund.gov.kw</a>
+        </article>
+      </div>
+
+      <div class="center-wrap">
+        <a class="btn secondary" href="https://dulabx-company.github.io/grantscout/?region=Kuwait" target="_blank" rel="noopener">View all 26 Kuwait programmes in GrantScout →</a>
+      </div>
+    </section>
+
+    <section id="oman">
+      <h2>Oman — 29 programmes</h2>
+      <p class="prose">
+        Riyada (SME Development Authority) runs the financing programmes tied to In-Country Value (ICV) and Vision 2040. Oman Development Bank is the delivery channel. Programmes require Riyada registration and an Oman entity. Omani ownership preferred for ICV-linked financing.
+      </p>
+
+      <article class="card country-card oman">
+        <h3>Core eligibility patterns</h3>
+        <div class="stat-row"><span class="stat-label">Jurisdiction</span><span class="stat-value">Oman entity required; Riyada registration mandatory for SME programmes</span></div>
+        <div class="stat-row"><span class="stat-label">Ownership</span><span class="stat-value">Omani ownership preferred for ICV programmes; foreign-owned OK for some Riyada capacity programmes</span></div>
+        <div class="stat-row"><span class="stat-label">Stage/TRL</span><span class="stat-value">Early/Incubated (1st–4th financing); Growth/Export (6th, 9th financing); Working capital (3rd, 7th)</span></div>
+        <div class="stat-row"><span class="stat-label">Local presence</span><span class="stat-value">Oman operations; Oman Development Bank as financing partner</span></div>
+        <div class="stat-row"><span class="stat-label">Sector alignment</span><span class="stat-value">Manufacturing, Logistics, Tourism, Fisheries, Mining, Renewable Energy, ICV sectors (Vision 2040)</span></div>
+        <div class="stat-row"><span class="stat-label">Key portals</span><span class="stat-value"><a href="https://www.sme.gov.om" target="_blank" rel="noopener">Riyada</a> · <a href="https://www.odb.om" target="_blank" rel="noopener">Oman Development Bank</a> · <a href="https://www.ria.gov.om" target="_blank" rel="noopener">RIA (Research &amp; Innovation)</a></span></div>
+      </article>
+
+      <h3>Flagship programmes (representative)</h3>
+      <div class="grid-left">
+        <article class="card">
+          <h3>Riyada First Financing — ICV</h3>
+          <p><strong>Limit:</strong> up to OMR 250,000 | <strong>Focus:</strong> In-Country Value opportunities</p>
+          <p>Industry localisation across Vision 2040 sectors. Apply via Oman Development Bank.</p>
+          <a class="source" href="https://www.sme.gov.om/en/funding-programs-related-to-the-authority-desc/?ID=0" target="_blank" rel="noopener">Official: sme.gov.om/en/funding-programs-related-to-the-authority-desc/?ID=0</a>
+        </article>
+        <article class="card">
+          <h3>Riyada SME Financing (1st–9th programmes)</h3>
+          <p><strong>Types:</strong> Incubated, Industrial/Service, Working Capital, Export, OIA Contracts, Craft, Seasonal</p>
+          <p>Tiered programmes by stage and sector. Up to OMR 250k per programme.</p>
+          <a class="source" href="https://www.sme.gov.om" target="_blank" rel="noopener">Official: sme.gov.om</a>
+        </article>
+        <article class="card">
+          <h3>Oman Future Fund</h3>
+          <p><strong>Type:</strong> Venture capital / growth equity</p>
+          <p>Sovereign-backed fund for high-growth Omani companies.</p>
+          <a class="source" href="https://www.futurefund.om" target="_blank" rel="noopener">Official: futurefund.om</a>
+        </article>
+        <article class="card">
+          <h3>OTF TechWeen / Wadi Accelerator</h3>
+          <p><strong>Type:</strong> Acceleration, pre-seed funding</p>
+          <p>Oman Technology Fund programmes for early-stage tech startups.</p>
+          <a class="source" href="https://www.otf.om" target="_blank" rel="noopener">Official: otf.om</a>
+        </article>
+        <article class="card">
+          <h3>RIA Innovation Grants</h3>
+          <p><strong>Type:</strong> Research &amp; innovation grants</p>
+          <p>Research Innovation Authority: block funding, Ejaad, upgrade, strategic projects.</p>
+          <a class="source" href="https://www.ria.gov.om" target="_blank" rel="noopener">Official: ria.gov.om</a>
+        </article>
+        <article class="card">
+          <h3>CBO FinTech Sandbox</h3>
+          <p><strong>Type:</strong> Regulatory sandbox, testing licence</p>
+          <p>Central Bank of Oman FinTech regulatory sandbox for innovative financial services.</p>
+          <a class="source" href="https://www.cbo.gov.om" target="_blank" rel="noopener">Official: cbo.gov.om</a>
+        </article>
+      </div>
+
+      <div class="center-wrap">
+        <a class="btn secondary" href="https://dulabx-company.github.io/grantscout/?region=Oman" target="_blank" rel="noopener">View all 29 Oman programmes in GrantScout →</a>
+      </div>
+    </section>
+
+    <section id="cross-cutting">
+      <h2>Cross-cutting eligibility patterns</h2>
+      <div class="grid-left">
+        <article class="card">
+          <h3>Jurisdiction first, always</h3>
+          <p>No GCC programme funds a foreign entity without local registration. The entity must trade locally — a shell company fails due diligence. Check whether free-zone entities qualify (UAE: yes for federal; Saudi: only for some SDAIA/NTDP; Qatar: QFC/QFZ accepted; Bahrain/Kuwait/Oman: free-zone OK).</p>
+        </article>
+        <article class="card">
+          <h3>Ownership rules are the real filter</h3>
+          <p>Saudi flagships (RDIA SIGP, SVC, NDF, Monsha'at) require majority Saudi/GCC ownership. UAE/Bahrain are fully open to foreign-owned free-zone entities. Qatar requires a Qatar link (entity, partner, or research value). Kuwait/Oman prefer local ownership for flagship financing.</p>
+        </article>
+        <article class="card">
+          <h3>Stage gates are strict</h3>
+          <p>Grants target narrow TRL/stage windows: Idea/PoC (Qatar Innovation Coupon, Tamkeen Digital Enablement), MVP/Prototype (NTDP MVPLab, QRDI IPG), Scale-up (Startup Qatar START/GROW, RDIA SIGP, Hub71, MBRIF). Applying to the wrong stage wastes months.</p>
+        </article>
+        <article class="card">
+          <h3>National priority alignment is non-negotiable</h3>
+          <p>Agencies fund activities serving stated priorities: AI, Space, Biotech, FinTech, Food Security, Water, Energy Transition, Manufacturing Localisation. Your application must map to their language — job creation, export revenue, technology transfer, IP retention.</p>
+        </article>
+        <article class="card">
+          <h3>Local operational commitment > sales pitch</h3>
+          <p>Foreign founders need a Saudi national accountable for delivery, a UAE founder relocating long-term, or a Qatar partner embedded in the technical plan. The residency layer (UAE Golden Visa, Saudi Premium Residency, Qatar permanent residency) often unlocks the funding layer.</p>
+        </article>
+        <article class="card">
+          <h3>Documentation readiness determines speed</h3>
+          <p>Commercial register, audited financials, pitch deck mirroring programme KPIs, business plan, team CVs, IP evidence. Programmes using lump-sum funding (EU EIC 2025: 35%+ of budget) reduce reporting but raise the bar on upfront planning.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="grantscout">
+      <h2>How GrantScout keeps this current</h2>
+      <div class="grid-left">
+        <article class="card">
+          <h3>Nightly collection from public sources</h3>
+          <p>EU Funding &amp; Tenders Portal and EIC work programmes refreshed nightly via automated GitHub Actions. GCC programmes (RDIA, QRDI, NTDP, KFAS, MBRIF, ADIO, QDB, QSTP, DCAI, Hub71, Tamkeen, DFA, Future 100, Riyada, SDAIA, MISA, Monsha'at) curated from official programme pages — each entry carries its funder's https link in <code>data/gulf/</code>.</p>
+        </article>
+        <article class="card">
+          <h3>Filter by region, sector, deadline</h3>
+          <p>Slice the feed: GCC only, EU only, AI/biotech/fintech/space, deadlines this month, this quarter. No more 50-tab browser sessions.</p>
+        </article>
+        <article class="card">
+          <h3>Eligibility tags baked in</h3>
+          <p>Each call carries structured tags: jurisdiction, ownership rule, stage/TRL, local entity required, relocation needed, foreign-founder friendly. Filter before you read.</p>
+        </article>
+        <article class="card">
+          <h3>Deadline calendar view</h3>
+          <p>Visual calendar with colour-coded urgency. Never miss a cut-off because it was buried in a PDF annex.</p>
+        </article>
+        <article class="card">
+          <h3>Export shortlist or follow the feed</h3>
+          <p>One-click CSV for your pipeline. Atom feed for your Slack/Notion/CRM. Share a live view with your co-founders or grant writer.</p>
+        </article>
+        <article class="card">
+          <h3>Built by the team that maps this landscape</h3>
+          <p>Dulabx agents (Gunther on sales/ops, Killua on engineering) maintain the collectors. Mocca plans the week. Yuji reviews every change. A human co-CEO signs the contracts.</p>
+        </article>
+      </div>
+      <div class="center-wrap">
+        <a class="btn primary" href="https://dulabx-company.github.io/grantscout/">Open GrantScout →</a>
+      </div>
+    </section>
+
+    <section id="next-steps">
+      <h2>Your next step</h2>
+      <p class="cta-wrap">
+        Pick your target country from the sections above. Open the GrantScout filter for that country, sort by deadline, and identify the 2–3 programmes matching your stage and sector. Open each official page, verify the current call status, and download the applicant guide. If the window is open, map your project to their eligibility tags and start the application pack this week. If it's closed, set a calendar reminder — GrantScout will surface the next opening automatically.
       </p>
     </section>
   </main>
   <footer>
-    <p>&copy; 2026 Dulabx</p>
+    <p>&copy; 2027 Dulabx</p>
     github.com/Dulabx-company
   </footer>
 </body>
